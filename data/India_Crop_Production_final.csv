@@ -1,0 +1,2001 @@
+State,District,Year,Season,Crop,Area,Production,Yield_Per_Hectare,Region,,Production_Category,Year Group,Yield Category
+Andhra Pradesh,KRISHNA,2006,Kharif,Cotton(lint),31586,85282,2.7,South,,High,Before 2010,Low Yield
+Andhra Pradesh,KRISHNA,2006,Rabi,Gram,321,612,1.91,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,KADAPA,2006,Kharif,Maize,123,439,3.57,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2006,Kharif,Maize,1735,4757,2.74,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2006,Rabi,Maize,3120,23640,7.58,South,,Medium,Before 2010,High Yield
+Andhra Pradesh,VISAKHAPATANAM,2006,Kharif,Maize,7042,9253,1.31,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2006,Rabi,Onion,189,4612,24.4,South,,Low,Before 2010,High Yield
+Andhra Pradesh,VIZIANAGARAM,2006,Rabi,Rice,1000,1803,1.8,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2006,Whole Year,Sugarcane,42589,2491286,58.5,South,,High,Before 2010,High Yield
+Andhra Pradesh,VISAKHAPATANAM,2006,Whole Year,Sunflower,213,171,0.8,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,KURNOOL,2006,Rabi,Wheat,670,176,0.26,South,,Low,Before 2010,Low Yield
+Assam,DHEMAJI,2006,Kharif,Arhar/Tur,33,25,0.76,East,,Low,Before 2010,Low Yield
+Assam,KARIMGANJ,2006,Whole Year,Banana,1610,20419,12.68,East,,Medium,Before 2010,High Yield
+Assam,DHUBRI,2006,Rabi,Gram,242,159,0.66,East,,Low,Before 2010,Low Yield
+Assam,GOLAGHAT,2006,Rabi,Gram,23,11,0.48,East,,Low,Before 2010,Low Yield
+Assam,BONGAIGAON,2006,Rabi,Gram,20,9,0.45,East,,Low,Before 2010,Low Yield
+Assam,CACHAR,2006,Kharif,Jute,49,474,9.67,East,,Low,Before 2010,High Yield
+Assam,CACHAR,2006,Kharif,Maize,105,52,0.5,East,,Low,Before 2010,Low Yield
+Assam,LAKHIMPUR,2006,Whole Year,Potato,4093,22320,5.45,East,,Medium,Before 2010,High Yield
+Assam,NAGAON,2006,Rabi,Rapeseed &Mustard,18315,9980,0.54,East,,Low,Before 2010,Low Yield
+Assam,KAMRUP,2006,Rabi,Rapeseed &Mustard,7218,3996,0.55,East,,Low,Before 2010,Low Yield
+Assam,NALBARI,2006,Rabi,Rapeseed &Mustard,5600,3276,0.58,East,,Low,Before 2010,Low Yield
+Assam,JORHAT,2006,Autumn,Rice,4228,2557,0.6,East,,Low,Before 2010,Low Yield
+Assam,GOLAGHAT,2006,Autumn,Rice,3947,6207,1.57,East,,Low,Before 2010,Low Yield
+Assam,DHEMAJI,2006,Whole Year,Sugarcane,102,4042,39.63,East,,Low,Before 2010,High Yield
+Assam,TINSUKIA,2006,Whole Year,Sugarcane,302,11969,39.63,East,,Medium,Before 2010,High Yield
+Assam,KARBI ANGLONG,2006,Rabi,Wheat,1330,1693,1.27,East,,Low,Before 2010,Low Yield
+Bihar,ROHTAS,2006,Rabi,Gram,4140,3974,0.96,East,,Low,Before 2010,Low Yield
+Bihar,BEGUSARAI,2006,Kharif,Jute,3,31,10.33,East,,Low,Before 2010,High Yield
+Bihar,PURNIA,2006,Rabi,Maize,11399,25750,2.26,East,,Medium,Before 2010,Low Yield
+Bihar,MADHEPURA,2006,Rabi,Maize,16579,47946,2.89,East,,Medium,Before 2010,Low Yield
+Bihar,MADHEPURA,2006,Summer,Maize,19483,57051,2.93,East,,High,Before 2010,Low Yield
+Bihar,MADHUBANI,2006,Kharif,Maize,650,1011,1.56,East,,Low,Before 2010,Low Yield
+Bihar,BHOJPUR,2006,Rabi,Maize,53,119,2.25,East,,Low,Before 2010,Low Yield
+Bihar,PURNIA,2006,Summer,Maize,17774,86824,4.88,East,,High,Before 2010,Low Yield
+Bihar,PURNIA,2006,Autumn,Rice,15085,11359,0.75,East,,Medium,Before 2010,Low Yield
+Bihar,KATIHAR,2006,Summer,Rice,33284,47014,1.41,East,,Medium,Before 2010,Low Yield
+Bihar,SUPAUL,2006,Rabi,Sunflower,6743,8378,1.24,East,,Low,Before 2010,Low Yield
+Bihar,GAYA,2006,Rabi,Sunflower,22,28,1.27,East,,Low,Before 2010,Low Yield
+Bihar,NALANDA,2006,Rabi,Wheat,82238,157209,1.91,East,,High,Before 2010,Low Yield
+Bihar,BHOJPUR,2006,Rabi,Wheat,75252,190165,2.53,East,,High,Before 2010,Low Yield
+Gujarat,DOHAD,2006,Kharif,Arhar/Tur,16200,17700,1.09,West,,Medium,Before 2010,Low Yield
+Gujarat,RAJKOT,2006,Kharif,Cotton(lint),310000,1538800,4.96,West,,High,Before 2010,Low Yield
+Gujarat,BHAVNAGAR,2006,Kharif,Cotton(lint),274600,1273500,4.64,West,,High,Before 2010,Low Yield
+Gujarat,JUNAGADH,2006,Kharif,Groundnut,374000,420700,1.12,West,,High,Before 2010,Low Yield
+Gujarat,BHARUCH,2006,Summer,Groundnut,1500,1400,0.93,West,,Low,Before 2010,Low Yield
+Gujarat,SURAT,2006,Whole Year,Onion,600,14100,23.5,West,,Medium,Before 2010,High Yield
+Gujarat,DOHAD,2006,Whole Year,Onion,600,13600,22.67,West,,Medium,Before 2010,High Yield
+Gujarat,SURENDRANAGAR,2006,Rabi,Rapeseed &Mustard,1400,1700,1.21,West,,Low,Before 2010,Low Yield
+Gujarat,JUNAGADH,2006,Rabi,Wheat,142300,521400,3.66,West,,High,Before 2010,Low Yield
+Haryana,SIRSA,2006,Whole Year,Potato,80,2100,26.25,North,,Low,Before 2010,High Yield
+Haryana,FARIDABAD,2006,Rabi,Rapeseed &Mustard,4220,6000,1.42,North,,Low,Before 2010,Low Yield
+Haryana,JIND,2006,Kharif,Rice,93719,248000,2.65,North,,High,Before 2010,Low Yield
+Haryana,KURUKSHETRA,2006,Kharif,Rice,108950,440000,4.04,North,,High,Before 2010,Low Yield
+Haryana,ROHTAK,2006,Whole Year,Sugarcane,12691,838000,66.03,North,,High,Before 2010,High Yield
+Haryana,BHIWANI,2006,Rabi,Wheat,133153,527000,3.96,North,,High,Before 2010,Low Yield
+Haryana,MAHENDRAGARH,2006,Rabi,Wheat,43627,175000,4.01,North,,High,Before 2010,Low Yield
+Karnataka,SHIMOGA,2006,Whole Year,Banana,4193,26416,6.3,South,,Medium,Before 2010,High Yield
+Karnataka,UDUPI,2006,Rabi,Gram,4,2,0.5,South,,Low,Before 2010,Low Yield
+Karnataka,DAVANGERE,2006,Rabi,Groundnut,2905,3781,1.3,South,,Low,Before 2010,Low Yield
+Karnataka,UDUPI,2006,Summer,Maize,6,19,3.17,South,,Low,Before 2010,Low Yield
+Karnataka,BELLARY,2006,Summer,Maize,1155,3701,3.2,South,,Low,Before 2010,Low Yield
+Karnataka,BELLARY,2006,Whole Year,Onion,3577,23238,6.5,South,,Medium,Before 2010,High Yield
+Karnataka,BELGAUM,2006,Whole Year,Potato,4951,26129,5.28,South,,Medium,Before 2010,High Yield
+Karnataka,GADAG,2006,Kharif,Rapeseed &Mustard,259,68,0.26,South,,Low,Before 2010,Low Yield
+Karnataka,MANDYA,2006,Rabi,Rice,13,37,2.85,South,,Low,Before 2010,Low Yield
+Karnataka,GULBARGA,2006,Kharif,Rice,47975,107324,2.24,South,,High,Before 2010,Low Yield
+Karnataka,MANDYA,2006,Kharif,Rice,56683,170969,3.02,South,,High,Before 2010,Low Yield
+Karnataka,BAGALKOT,2006,Kharif,Soyabean,3367,3215,0.95,South,,Low,Before 2010,Low Yield
+Karnataka,HAVERI,2006,Summer,Sunflower,2404,2124,0.88,South,,Low,Before 2010,Low Yield
+Karnataka,DHARWAD,2006,Rabi,Wheat,37675,22644,0.6,South,,Medium,Before 2010,Low Yield
+Kerala,PATHANAMTHITTA,2006,Summer,Rice,952,3128,3.29,South,,Low,Before 2010,Low Yield
+Kerala,KOTTAYAM,2006,Winter,Rice,4192,9896,2.36,South,,Low,Before 2010,Low Yield
+Kerala,PATHANAMTHITTA,2006,Winter,Rice,1434,3423,2.39,South,,Low,Before 2010,Low Yield
+Kerala,PATHANAMTHITTA,2006,Autumn,Rice,230,550,2.39,South,,Low,Before 2010,Low Yield
+Kerala,KOTTAYAM,2006,Autumn,Rice,4149,10767,2.6,South,,Medium,Before 2010,Low Yield
+Kerala,KOZHIKODE,2006,Summer,Rice,571,950,1.66,South,,Low,Before 2010,Low Yield
+Madhya Pradesh,HARDA,2006,Kharif,Arhar/Tur,4089,3632,0.89,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,NARSINGHPUR,2006,Kharif,Arhar/Tur,24487,29784,1.22,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,SIDHI,2006,Kharif,Arhar/Tur,32779,12865,0.39,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,RAISEN,2006,Kharif,Cotton(lint),22,12,0.55,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,DINDORI,2006,Rabi,Gram,6587,3591,0.55,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,KHARGONE,2006,Rabi,Gram,7497,4769,0.64,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,JHABUA,2006,Kharif,Maize,113563,67043,0.59,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,BHOPAL,2006,Kharif,Maize,2828,2474,0.87,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,MANDLA,2006,Kharif,Maize,18057,16072,0.89,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,JABALPUR,2006,Whole Year,Onion,197,6914,35.1,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,KATNI,2006,Whole Year,Onion,445,12188,27.39,Central,,Medium,Before 2010,High Yield
+Madhya Pradesh,BETUL,2006,Whole Year,Onion,387,7514,19.42,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,GWALIOR,2006,Whole Year,Onion,14,161,11.5,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,KHANDWA,2006,Rabi,Rapeseed &Mustard,14,11,0.79,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,HARDA,2006,Rabi,Rapeseed &Mustard,53,53,1,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,GUNA,2006,Kharif,Rice,790,673,0.85,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,NEEMUCH,2006,Kharif,Rice,29,14,0.48,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,RAJGARH,2006,Whole Year,Sugarcane,85,2420,28.47,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,BALAGHAT,2006,Whole Year,Sugarcane,701,28030,39.99,Central,,Medium,Before 2010,High Yield
+Madhya Pradesh,DHAR,2006,Whole Year,Sugarcane,631,13990,22.17,Central,,Medium,Before 2010,High Yield
+Madhya Pradesh,JABALPUR,2006,Kharif,Sunflower,176,49,0.28,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,BURHANPUR,2006,Kharif,Sunflower,4,2,0.5,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,DATIA,2006,Rabi,Wheat,97516,169236,1.74,Central,,High,Before 2010,Low Yield
+Maharashtra,NANDURBAR,2006,Kharif,Arhar/Tur,24400,9900,0.41,West,,Low,Before 2010,Low Yield
+Maharashtra,YAVATMAL,2006,Kharif,Arhar/Tur,113800,111500,0.98,West,,High,Before 2010,Low Yield
+Maharashtra,AURANGABAD,2006,Rabi,Gram,52100,44900,0.86,West,,Medium,Before 2010,Low Yield
+Maharashtra,NANDURBAR,2006,Kharif,Groundnut,9900,7900,0.8,West,,Low,Before 2010,Low Yield
+Maharashtra,AKOLA,2006,Rabi,Rapeseed &Mustard,400,100,0.25,West,,Low,Before 2010,Low Yield
+Maharashtra,THANE,2006,Rabi,Rapeseed &Mustard,200,100,0.5,West,,Low,Before 2010,Low Yield
+Maharashtra,NASHIK,2006,Kharif,Sunflower,300,200,0.67,West,,Low,Before 2010,Low Yield
+Maharashtra,SOLAPUR,2006,Summer,Sunflower,400,200,0.5,West,,Low,Before 2010,Low Yield
+Odisha,KENDUJHAR,2006,Autumn,Groundnut,192,141.3,0.74,East,,Low,Before 2010,Low Yield
+Odisha,GAJAPATI,2006,Autumn,Groundnut,66,53.3,0.81,East,,Low,Before 2010,Low Yield
+Odisha,KALAHANDI,2006,Autumn,Groundnut,877,574.4,0.65,East,,Low,Before 2010,Low Yield
+Odisha,BALANGIR,2006,Summer,Groundnut,733,738.1,1.01,East,,Low,Before 2010,Low Yield
+Odisha,RAYAGADA,2006,Winter,Groundnut,60,42.1,0.7,East,,Low,Before 2010,Low Yield
+Odisha,SUNDARGARH,2006,Autumn,Groundnut,665,700.2,1.05,East,,Low,Before 2010,Low Yield
+Odisha,NABARANGPUR,2006,Autumn,Maize,23181,50274.6,2.17,East,,High,Before 2010,Low Yield
+Odisha,SAMBALPUR,2006,Winter,Potato,320,2560.3,8,East,,Low,Before 2010,High Yield
+Odisha,SONEPUR,2006,Winter,Rapeseed &Mustard,31,6.1,0.2,East,,Low,Before 2010,Low Yield
+Odisha,JHARSUGUDA,2006,Autumn,Rice,29000,41000,1.41,East,,Medium,Before 2010,Low Yield
+Odisha,KENDRAPARA,2006,Summer,Rice,3000,6000,2,East,,Low,Before 2010,Low Yield
+Punjab,FIROZEPUR,2006,Rabi,Gram,1300,1300,1,North,,Low,Before 2010,Low Yield
+Punjab,NAWANSHAHR,2006,Kharif,Maize,18000,68000,3.78,North,,High,Before 2010,Low Yield
+Punjab,SANGRUR,2006,Kharif,Maize,1000,3000,3,North,,Low,Before 2010,Low Yield
+Punjab,SANGRUR,2006,Kharif,Rice,362000,1637000,4.52,North,,High,Before 2010,Low Yield
+Rajasthan,DAUSA,2006,Kharif,Arhar/Tur,36,26,0.72,North,,Low,Before 2010,Low Yield
+Rajasthan,KOTA,2006,Kharif,Arhar/Tur,37,19,0.51,North,,Low,Before 2010,Low Yield
+Rajasthan,ALWAR,2006,Kharif,Cotton(lint),7230,3034,0.42,North,,Low,Before 2010,Low Yield
+Rajasthan,BANSWARA,2006,Rabi,Gram,15118,14957,0.99,North,,Medium,Before 2010,Low Yield
+Rajasthan,JODHPUR,2006,Rabi,Gram,60,52,0.87,North,,Low,Before 2010,Low Yield
+Rajasthan,RAJSAMAND,2006,Kharif,Groundnut,3281,3839,1.17,North,,Low,Before 2010,Low Yield
+Rajasthan,JAISALMER,2006,Whole Year,Onion,33,15,0.45,North,,Low,Before 2010,Low Yield
+Rajasthan,DHOLPUR,2006,Whole Year,Potato,2697,34016,12.61,North,,Medium,Before 2010,High Yield
+Rajasthan,PALI,2006,Rabi,Rapeseed &Mustard,71347,71485,1,North,,High,Before 2010,Low Yield
+Rajasthan,KARAULI,2006,Kharif,Soyabean,6,7,1.17,North,,Low,Before 2010,Low Yield
+Rajasthan,TONK,2006,Whole Year,Sugarcane,97,4520,46.6,North,,Low,Before 2010,High Yield
+Rajasthan,BIKANER,2006,Whole Year,Sugarcane,1,58,58,North,,Low,Before 2010,High Yield
+Rajasthan,CHITTORGARH,2006,Whole Year,Sugarcane,1375,78526,57.11,North,,High,Before 2010,High Yield
+Rajasthan,GANGANAGAR,2006,Rabi,Wheat,192667,686227,3.56,North,,High,Before 2010,Low Yield
+Rajasthan,BHARATPUR,2006,Rabi,Wheat,147831,491178,3.32,North,,High,Before 2010,Low Yield
+Rajasthan,CHURU,2006,Rabi,Wheat,15743,26817,1.7,North,,Medium,Before 2010,Low Yield
+Rajasthan,JHALAWAR,2006,Rabi,Wheat,72456,235175,3.25,North,,High,Before 2010,Low Yield
+Tamil Nadu,THANJAVUR,2006,Whole Year,Arhar/Tur,30,22,0.73,South,,Low,Before 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2006,Whole Year,Banana,2432,130317,53.58,South,,High,Before 2010,High Yield
+Tamil Nadu,KANCHIPURAM,2006,Whole Year,Banana,406,21755,53.58,South,,Medium,Before 2010,High Yield
+Tamil Nadu,TUTICORIN,2006,Whole Year,Banana,10252,685773,66.89,South,,High,Before 2010,High Yield
+Tamil Nadu,SIVAGANGA,2006,Whole Year,Banana,624,33436,53.58,South,,Medium,Before 2010,High Yield
+Tamil Nadu,THENI,2006,Whole Year,Cotton(lint),1860,5255,2.83,South,,Low,Before 2010,Low Yield
+Tamil Nadu,KRISHNAGIRI,2006,Whole Year,Potato,242,3611,14.92,South,,Low,Before 2010,High Yield
+Tamil Nadu,NAGAPATTINAM,2006,Kharif,Rice,165714,630607,3.81,South,,High,Before 2010,Low Yield
+Tamil Nadu,RAMANATHAPURAM,2006,Kharif,Rice,130422,223190,1.71,South,,High,Before 2010,Low Yield
+Tamil Nadu,THIRUVALLUR,2006,Whole Year,Sugarcane,8436,1143424,135.54,South,,High,Before 2010,High Yield
+Tamil Nadu,THIRUVALLUR,2006,Whole Year,Sunflower,168,307,1.83,South,,Low,Before 2010,Low Yield
+Tamil Nadu,THENI,2006,Whole Year,Sunflower,74,135,1.82,South,,Low,Before 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2006,Kharif,Arhar/Tur,4437,2899,0.65,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,PRATAPGARH,2006,Kharif,Arhar/Tur,6816,5395,0.79,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HAMIRPUR,2006,Kharif,Arhar/Tur,20377,12841,0.63,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,BUDAUN,2006,Rabi,Gram,334,244,0.73,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SONBHADRA,2006,Rabi,Gram,8903,7355,0.83,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,JALAUN,2006,Rabi,Gram,56153,36923,0.66,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,CHITRAKOOT,2006,Rabi,Gram,38478,15796,0.41,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,SAHARANPUR,2006,Kharif,Groundnut,3008,2578,0.86,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SITAPUR,2006,Kharif,Maize,13169,12616,0.96,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,AGRA,2006,Summer,Maize,5,6,1.2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,MAU,2006,Kharif,Maize,421,437,1.04,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FAIZABAD,2006,Summer,Maize,1524,2021,1.33,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2006,Kharif,Maize,518,485,0.94,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,GONDA,2006,Summer,Maize,1095,1452,1.33,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SHAHJAHANPUR,2006,Summer,Onion,171,1991,11.64,North,,Low,Before 2010,High Yield
+Uttar Pradesh,UNNAO,2006,Summer,Onion,102,1188,11.65,North,,Low,Before 2010,High Yield
+Uttar Pradesh,KUSHI NAGAR,2006,Rabi,Onion,23,441,19.17,North,,Low,Before 2010,High Yield
+Uttar Pradesh,KANPUR DEHAT,2006,Summer,Onion,152,1770,11.64,North,,Low,Before 2010,High Yield
+Uttar Pradesh,MIRZAPUR,2006,Rabi,Onion,210,4028,19.18,North,,Low,Before 2010,High Yield
+Uttar Pradesh,BANDA,2006,Summer,Onion,44,512,11.64,North,,Low,Before 2010,High Yield
+Uttar Pradesh,BAREILLY,2006,Summer,Onion,66,769,11.65,North,,Low,Before 2010,High Yield
+Uttar Pradesh,KUSHI NAGAR,2006,Rabi,Rapeseed &Mustard,10368,7538,0.73,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KAUSHAMBI,2006,Kharif,Rice,44367,67260,1.52,North,,High,Before 2010,Low Yield
+Uttar Pradesh,GHAZIABAD,2006,Kharif,Rice,21606,49326,2.28,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,MORADABAD,2006,Kharif,Rice,138207,289405,2.09,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BUDAUN,2006,Kharif,Rice,87564,161030,1.84,North,,High,Before 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2006,Kharif,Soyabean,7,7,1,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KHERI,2006,Kharif,Soyabean,15,14,0.93,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HAMIRPUR,2006,Kharif,Soyabean,129,126,0.98,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SHAHJAHANPUR,2006,Kharif,Sugarcane,50232,2858804,56.91,North,,High,Before 2010,High Yield
+Uttar Pradesh,BASTI,2006,Kharif,Sugarcane,39063,2074870,53.12,North,,High,Before 2010,High Yield
+Uttar Pradesh,SULTANPUR,2006,Kharif,Sugarcane,10423,565510,54.26,North,,High,Before 2010,High Yield
+Uttar Pradesh,MIRZAPUR,2006,Kharif,Sugarcane,1756,76035,43.3,North,,High,Before 2010,High Yield
+Uttar Pradesh,CHITRAKOOT,2006,Kharif,Sugarcane,421,17962,42.67,North,,Medium,Before 2010,High Yield
+Uttar Pradesh,FIROZABAD,2006,Summer,Sunflower,137,205,1.5,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,RAE BARELI,2006,Rabi,Wheat,184220,431415,2.34,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2006,Rabi,Wheat,178444,672912,3.77,North,,High,Before 2010,Low Yield
+Uttar Pradesh,FAIZABAD,2006,Rabi,Wheat,78887,211812,2.69,North,,High,Before 2010,Low Yield
+West Bengal,PURULIA,2006,Whole Year,Groundnut,1095,1082,0.99,East,,Low,Before 2010,Low Yield
+West Bengal,DARJEELING,2006,Kharif,Jute,2481,31435,12.67,East,,Medium,Before 2010,High Yield
+West Bengal,NADIA,2006,Kharif,Maize,4466,10390,2.33,East,,Medium,Before 2010,Low Yield
+West Bengal,MEDINIPUR WEST,2006,Whole Year,Potato,79435,843729,10.62,East,,High,Before 2010,High Yield
+West Bengal,MURSHIDABAD,2006,Rabi,Rapeseed &Mustard,77448,71277,0.92,East,,High,Before 2010,Low Yield
+West Bengal,BANKURA,2006,Winter,Rice,336129,945567,2.81,East,,High,Before 2010,Low Yield
+West Bengal,MURSHIDABAD,2006,Summer,Rice,137322,475669,3.46,East,,High,Before 2010,Low Yield
+West Bengal,COOCHBEHAR,2006,Rabi,Wheat,12879,25192,1.96,East,,Medium,Before 2010,Low Yield
+West Bengal,MEDINIPUR EAST,2006,Rabi,Wheat,523,1215,2.32,East,,Low,Before 2010,Low Yield
+West Bengal,JALPAIGURI,2006,Rabi,Wheat,16112,33116,2.06,East,,Medium,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2007,Kharif,Arhar/Tur,3000,2000,0.67,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2007,Rabi,Groundnut,21000,28000,1.33,South,,Medium,Before 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2007,Kharif,Maize,2000,6000,3,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,KURNOOL,2007,Kharif,Onion,14000,248000,17.71,South,,High,Before 2010,High Yield
+Andhra Pradesh,CHITTOOR,2007,Kharif,Rice,15000,42000,2.8,South,,Medium,Before 2010,Low Yield
+Andhra Pradesh,PRAKASAM,2007,Kharif,Rice,47000,173000,3.68,South,,High,Before 2010,Low Yield
+Andhra Pradesh,PRAKASAM,2007,Rabi,Rice,80000,287000,3.59,South,,High,Before 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2007,Whole Year,Sugarcane,17000,1488000,87.53,South,,High,Before 2010,High Yield
+Andhra Pradesh,PRAKASAM,2007,Kharif,Sunflower,3000,2000,0.67,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,WEST GODAVARI,2007,Rabi,Sunflower,2000,3000,1.5,South,,Low,Before 2010,Low Yield
+Assam,DHUBRI,2007,Whole Year,Banana,926,14163,15.29,East,,Medium,Before 2010,High Yield
+Assam,BARPETA,2007,Whole Year,Banana,2300,34615,15.05,East,,Medium,Before 2010,High Yield
+Assam,NAGAON,2007,Kharif,Cotton(lint),16,6,0.38,East,,Low,Before 2010,Low Yield
+Assam,BONGAIGAON,2007,Rabi,Gram,23,11,0.48,East,,Low,Before 2010,Low Yield
+Assam,DHUBRI,2007,Whole Year,Onion,637,1656,2.6,East,,Low,Before 2010,Low Yield
+Assam,KOKRAJHAR,2007,Whole Year,Potato,3091,24894,8.05,East,,Medium,Before 2010,High Yield
+Assam,KAMRUP METRO,2007,Rabi,Rapeseed &Mustard,1093,685,0.63,East,,Low,Before 2010,Low Yield
+Assam,BONGAIGAON,2007,Rabi,Rapeseed &Mustard,7050,3320,0.47,East,,Low,Before 2010,Low Yield
+Assam,SONITPUR,2007,Rabi,Rapeseed &Mustard,19895,9781,0.49,East,,Low,Before 2010,Low Yield
+Assam,DHEMAJI,2007,Winter,Rice,63270,81220,1.28,East,,High,Before 2010,Low Yield
+Assam,GOALPARA,2007,Summer,Rice,18100,52019,2.87,East,,High,Before 2010,Low Yield
+Assam,SIVASAGAR,2007,Winter,Rice,93249,157967,1.69,East,,High,Before 2010,Low Yield
+Assam,UDALGURI,2007,Whole Year,Sugarcane,793,26232,33.08,East,,Medium,Before 2010,High Yield
+Assam,GOLAGHAT,2007,Whole Year,Sugarcane,1865,68555,36.76,East,,High,Before 2010,High Yield
+Bihar,SAHARSA,2007,Kharif,Arhar/Tur,2,3,1.5,East,,Low,Before 2010,Low Yield
+Bihar,MUZAFFARPUR,2007,Kharif,Arhar/Tur,390,453,1.16,East,,Low,Before 2010,Low Yield
+Bihar,GOPALGANJ,2007,Rabi,Gram,43,97,2.26,East,,Low,Before 2010,Low Yield
+Bihar,NAWADA,2007,Kharif,Groundnut,256,184,0.72,East,,Low,Before 2010,Low Yield
+Bihar,AURANGABAD,2007,Autumn,Maize,500,729,1.46,East,,Low,Before 2010,Low Yield
+Bihar,LAKHISARAI,2007,Rabi,Maize,486,2450,5.04,East,,Low,Before 2010,High Yield
+Bihar,NALANDA,2007,Autumn,Maize,4222,2998,0.71,East,,Low,Before 2010,Low Yield
+Bihar,PURBI CHAMPARAN,2007,Summer,Maize,4846,10746,2.22,East,,Medium,Before 2010,Low Yield
+Bihar,SIWAN,2007,Whole Year,Onion,263,2291,8.71,East,,Low,Before 2010,High Yield
+Bihar,PURBI CHAMPARAN,2007,Whole Year,Potato,7083,37045,5.23,East,,Medium,Before 2010,High Yield
+Bihar,KATIHAR,2007,Whole Year,Potato,7068,52989,7.5,East,,High,Before 2010,High Yield
+Bihar,SIWAN,2007,Whole Year,Potato,3862,33530,8.68,East,,Medium,Before 2010,High Yield
+Bihar,KAIMUR (BHABUA),2007,Rabi,Rapeseed &Mustard,1381,949,0.69,East,,Low,Before 2010,Low Yield
+Bihar,BHOJPUR,2007,Rabi,Rapeseed &Mustard,1840,2456,1.33,East,,Low,Before 2010,Low Yield
+Bihar,SITAMARHI,2007,Autumn,Rice,23650,10184,0.43,East,,Medium,Before 2010,Low Yield
+Bihar,VAISHALI,2007,Whole Year,Sugarcane,135,5127,37.98,East,,Low,Before 2010,High Yield
+Bihar,MUZAFFARPUR,2007,Whole Year,Sugarcane,1409,53512,37.98,East,,High,Before 2010,High Yield
+Bihar,SIWAN,2007,Rabi,Sunflower,23,35,1.52,East,,Low,Before 2010,Low Yield
+Bihar,AURANGABAD,2007,Rabi,Wheat,64344,121554,1.89,East,,High,Before 2010,Low Yield
+Bihar,GAYA,2007,Rabi,Wheat,59211,141548,2.39,East,,High,Before 2010,Low Yield
+Bihar,SAMASTIPUR,2007,Rabi,Wheat,51533,136565,2.65,East,,High,Before 2010,Low Yield
+Gujarat,PATAN,2007,Kharif,Arhar/Tur,1200,1400,1.17,West,,Low,Before 2010,Low Yield
+Gujarat,BHAVNAGAR,2007,Kharif,Cotton(lint),304400,1469300,4.83,West,,High,Before 2010,Low Yield
+Gujarat,SURENDRANAGAR,2007,Kharif,Groundnut,17700,41500,2.34,West,,Medium,Before 2010,Low Yield
+Gujarat,AHMADABAD,2007,Kharif,Groundnut,100,200,2,West,,Low,Before 2010,Low Yield
+Gujarat,MAHESANA,2007,Kharif,Maize,100,100,1,West,,Low,Before 2010,Low Yield
+Gujarat,VALSAD,2007,Kharif,Rice,57500,127700,2.22,West,,High,Before 2010,Low Yield
+Gujarat,BHARUCH,2007,Kharif,Rice,11400,16800,1.47,West,,Medium,Before 2010,Low Yield
+Gujarat,DOHAD,2007,Rabi,Wheat,65300,146500,2.24,West,,High,Before 2010,Low Yield
+Gujarat,AMRELI,2007,Rabi,Wheat,46700,181700,3.89,West,,High,Before 2010,Low Yield
+Haryana,AMBALA,2007,Kharif,Maize,2574,8000,3.11,North,,Low,Before 2010,Low Yield
+Karnataka,DAVANGERE,2007,Whole Year,Banana,1452,20560,14.16,South,,Medium,Before 2010,High Yield
+Karnataka,BAGALKOT,2007,Whole Year,Cotton(lint),2660,3791,1.43,South,,Low,Before 2010,Low Yield
+Karnataka,HAVERI,2007,Whole Year,Cotton(lint),78900,152978,1.94,South,,High,Before 2010,Low Yield
+Karnataka,BELLARY,2007,Whole Year,Cotton(lint),26604,48546,1.82,South,,Medium,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2007,Rabi,Gram,10428,4549,0.44,South,,Low,Before 2010,Low Yield
+Karnataka,RAICHUR,2007,Kharif,Groundnut,15476,9497,0.61,South,,Low,Before 2010,Low Yield
+Karnataka,GADAG,2007,Rabi,Groundnut,5985,3957,0.66,South,,Low,Before 2010,Low Yield
+Karnataka,BIJAPUR,2007,Rabi,Maize,7451,21787,2.92,South,,Medium,Before 2010,Low Yield
+Karnataka,UTTAR KANNAD,2007,Summer,Maize,52,168,3.23,South,,Low,Before 2010,Low Yield
+Karnataka,RAMANAGARA,2007,Rabi,Maize,60,214,3.57,South,,Low,Before 2010,Low Yield
+Karnataka,BELGAUM,2007,Rabi,Onion,644,3388,5.26,South,,Low,Before 2010,High Yield
+Karnataka,DHARWAD,2007,Kharif,Onion,43194,260937,6.04,South,,High,Before 2010,High Yield
+Karnataka,DAVANGERE,2007,Summer,Onion,32,270,8.44,South,,Low,Before 2010,High Yield
+Karnataka,GADAG,2007,Rabi,Onion,168,1415,8.42,South,,Low,Before 2010,High Yield
+Karnataka,KODAGU,2007,Kharif,Potato,85,280,3.29,South,,Low,Before 2010,Low Yield
+Karnataka,BIDAR,2007,Kharif,Rapeseed &Mustard,37,13,0.35,South,,Low,Before 2010,Low Yield
+Karnataka,TUMKUR,2007,Kharif,Rapeseed &Mustard,916,255,0.28,South,,Low,Before 2010,Low Yield
+Karnataka,RAICHUR,2007,Kharif,Rice,96323,286365,2.97,South,,High,Before 2010,Low Yield
+Karnataka,GULBARGA,2007,Kharif,Soyabean,418,341,0.82,South,,Low,Before 2010,Low Yield
+Karnataka,DHARWAD,2007,Whole Year,Sugarcane,3722,240441,64.6,South,,High,Before 2010,High Yield
+Karnataka,KOLAR,2007,Kharif,Sunflower,49,37,0.76,South,,Low,Before 2010,Low Yield
+Karnataka,GADAG,2007,Kharif,Sunflower,13059,4236,0.32,South,,Low,Before 2010,Low Yield
+Karnataka,BENGALURU URBAN,2007,Kharif,Sunflower,9,7,0.78,South,,Low,Before 2010,Low Yield
+Karnataka,BAGALKOT,2007,Kharif,Sunflower,22559,13004,0.58,South,,Medium,Before 2010,Low Yield
+Kerala,KOLLAM,2007,Whole Year,Banana,2053,13165,6.41,South,,Medium,Before 2010,High Yield
+Kerala,IDUKKI,2007,Whole Year,Sugarcane,2105,128260,60.93,South,,High,Before 2010,High Yield
+Kerala,PATHANAMTHITTA,2007,Whole Year,Sugarcane,45,440,9.78,South,,Low,Before 2010,High Yield
+Madhya Pradesh,KHANDWA,2007,Whole Year,Banana,20,1282,64.1,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,JHABUA,2007,Kharif,Cotton(lint),33891,4551,0.13,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,SHEOPUR,2007,Rabi,Gram,5915,6585,1.11,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,GWALIOR,2007,Rabi,Gram,15668,17219,1.1,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,MORENA,2007,Kharif,Groundnut,76,59,0.78,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,PANNA,2007,Kharif,Maize,2004,1154,0.58,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,BHIND,2007,Whole Year,Potato,811,6603,8.14,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,RAISEN,2007,Whole Year,Potato,166,2409,14.51,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,RATLAM,2007,Rabi,Rapeseed &Mustard,9441,13220,1.4,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,HOSHANGABAD,2007,Kharif,Rice,16540,26753,1.62,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,JABALPUR,2007,Kharif,Soyabean,5584,3504,0.63,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,SHAJAPUR,2007,Kharif,Soyabean,331425,308888,0.93,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,INDORE,2007,Kharif,Soyabean,226047,315336,1.4,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,JHABUA,2007,Whole Year,Sugarcane,14,440,31.43,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,HARDA,2007,Rabi,Wheat,125786,412619,3.28,Central,,High,Before 2010,Low Yield
+Maharashtra,BEED,2007,Kharif,Arhar/Tur,511,318,0.62,West,,Low,Before 2010,Low Yield
+Maharashtra,AMRAVATI,2007,Kharif,Arhar/Tur,848,908,1.07,West,,Low,Before 2010,Low Yield
+Maharashtra,NASHIK,2007,Kharif,Arhar/Tur,105,75,0.71,West,,Low,Before 2010,Low Yield
+Maharashtra,CHANDRAPUR,2007,Kharif,Cotton(lint),500,1042,2.08,West,,Low,Before 2010,Low Yield
+Maharashtra,HINGOLI,2007,Rabi,Gram,353,301,0.85,West,,Low,Before 2010,Low Yield
+Maharashtra,SINDHUDURG,2007,Summer,Groundnut,35,80,2.29,West,,Low,Before 2010,Low Yield
+Maharashtra,WARDHA,2007,Kharif,Groundnut,11,8,0.73,West,,Low,Before 2010,Low Yield
+Maharashtra,AHMEDNAGAR,2007,Rabi,Maize,125,274,2.19,West,,Low,Before 2010,Low Yield
+Maharashtra,GONDIA,2007,Kharif,Maize,1,3,3,West,,Low,Before 2010,Low Yield
+Maharashtra,YAVATMAL,2007,Kharif,Maize,2,6,3,West,,Low,Before 2010,Low Yield
+Maharashtra,OSMANABAD,2007,Kharif,Rice,166,69,0.42,West,,Low,Before 2010,Low Yield
+Maharashtra,BEED,2007,Kharif,Rice,15,7,0.47,West,,Low,Before 2010,Low Yield
+Maharashtra,SATARA,2007,Rabi,Sunflower,5,4,0.8,West,,Low,Before 2010,Low Yield
+Maharashtra,YAVATMAL,2007,Kharif,Sunflower,1,1,1,West,,Low,Before 2010,Low Yield
+Maharashtra,AKOLA,2007,Summer,Sunflower,16,17,1.06,West,,Low,Before 2010,Low Yield
+Maharashtra,WASHIM,2007,Rabi,Sunflower,3,2,0.67,West,,Low,Before 2010,Low Yield
+Maharashtra,NANDED,2007,Rabi,Wheat,227,345,1.52,West,,Low,Before 2010,Low Yield
+Odisha,NAYAGARH,2007,Winter,Groundnut,252,331.1,1.31,East,,Low,Before 2010,Low Yield
+Odisha,MALKANGIRI,2007,Winter,Groundnut,236,449.3,1.9,East,,Low,Before 2010,Low Yield
+Odisha,ANUGUL,2007,Winter,Groundnut,56,59.5,1.06,East,,Low,Before 2010,Low Yield
+Odisha,SAMBALPUR,2007,Winter,Groundnut,16,11.8,0.74,East,,Low,Before 2010,Low Yield
+Odisha,DEOGARH,2007,Winter,Rapeseed &Mustard,352,79.9,0.23,East,,Low,Before 2010,Low Yield
+Odisha,KALAHANDI,2007,Winter,Rice,150000,204000,1.36,East,,High,Before 2010,Low Yield
+Odisha,NABARANGPUR,2007,Summer,Rice,2000,3000,1.5,East,,Low,Before 2010,Low Yield
+Odisha,MAYURBHANJ,2007,Summer,Rice,9000,16000,1.78,East,,Medium,Before 2010,Low Yield
+Odisha,KALAHANDI,2007,Summer,Rice,52000,86000,1.65,East,,High,Before 2010,Low Yield
+Punjab,BARNALA,2007,Rabi,Gram,1000,1000,1,North,,Low,Before 2010,Low Yield
+Punjab,FARIDKOT,2007,Kharif,Rice,87000,351000,4.03,North,,High,Before 2010,Low Yield
+Rajasthan,DAUSA,2007,Kharif,Arhar/Tur,44,27,0.61,North,,Low,Before 2010,Low Yield
+Rajasthan,SIKAR,2007,Kharif,Cotton(lint),161,64,0.4,North,,Low,Before 2010,Low Yield
+Rajasthan,BANSWARA,2007,Kharif,Cotton(lint),11365,3219,0.28,North,,Low,Before 2010,Low Yield
+Rajasthan,RAJSAMAND,2007,Kharif,Cotton(lint),4473,1776,0.4,North,,Low,Before 2010,Low Yield
+Rajasthan,HANUMANGARH,2007,Whole Year,Onion,28,15,0.54,North,,Low,Before 2010,Low Yield
+Rajasthan,SAWAI MADHOPUR,2007,Whole Year,Onion,113,452,4,North,,Low,Before 2010,Low Yield
+Rajasthan,JHUNJHUNU,2007,Whole Year,Onion,1955,39100,20,North,,Medium,Before 2010,High Yield
+Rajasthan,HANUMANGARH,2007,Kharif,Rice,18169,76206,4.19,North,,High,Before 2010,Low Yield
+Tamil Nadu,KANCHIPURAM,2007,Whole Year,Banana,339,16184,47.74,South,,Medium,Before 2010,High Yield
+Tamil Nadu,KANNIYAKUMARI,2007,Whole Year,Cotton(lint),10,17,1.7,South,,Low,Before 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2007,Whole Year,Gram,5,2,0.4,South,,Low,Before 2010,Low Yield
+Tamil Nadu,THIRUVALLUR,2007,Whole Year,Groundnut,16141,56173,3.48,South,,High,Before 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2007,Whole Year,Groundnut,34324,56984,1.66,South,,High,Before 2010,Low Yield
+Tamil Nadu,THANJAVUR,2007,Whole Year,Groundnut,15950,22555,1.41,South,,Medium,Before 2010,Low Yield
+Tamil Nadu,VIRUDHUNAGAR,2007,Whole Year,Groundnut,7692,9098,1.18,South,,Low,Before 2010,Low Yield
+Tamil Nadu,VIRUDHUNAGAR,2007,Whole Year,Onion,1276,6811,5.34,South,,Low,Before 2010,High Yield
+Tamil Nadu,THANJAVUR,2007,Kharif,Rice,150228,479643,3.19,South,,High,Before 2010,Low Yield
+Tamil Nadu,TIRUCHIRAPPALLI,2007,Kharif,Rice,61289,227332,3.71,South,,High,Before 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2007,Kharif,Rice,12205,45300,3.71,South,,Medium,Before 2010,Low Yield
+Tamil Nadu,PUDUKKOTTAI,2007,Whole Year,Sugarcane,8760,997492,113.87,South,,High,Before 2010,High Yield
+Tamil Nadu,THIRUVARUR,2007,Whole Year,Sugarcane,2281,245295,107.54,South,,High,Before 2010,High Yield
+Tamil Nadu,THANJAVUR,2007,Whole Year,Sugarcane,15507,1675345,108.04,South,,High,Before 2010,High Yield
+Tamil Nadu,MADURAI,2007,Whole Year,Sunflower,447,410,0.92,South,,Low,Before 2010,Low Yield
+Uttar Pradesh,GHAZIPUR,2007,Kharif,Arhar/Tur,6045,6270,1.04,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,MAHARAJGANJ,2007,Kharif,Arhar/Tur,862,517,0.6,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,LUCKNOW,2007,Rabi,Gram,2900,2862,0.99,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2007,Summer,Maize,300,431,1.44,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2007,Kharif,Maize,48518,93058,1.92,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BANDA,2007,Kharif,Maize,17,24,1.41,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BUDAUN,2007,Summer,Maize,185,266,1.44,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,UNNAO,2007,Summer,Maize,193,278,1.44,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,MAU,2007,Summer,Maize,189,272,1.44,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BUDAUN,2007,Kharif,Maize,10855,18074,1.67,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,MEERUT,2007,Kharif,Maize,449,883,1.97,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,CHITRAKOOT,2007,Kharif,Maize,8,12,1.5,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FARRUKHABAD,2007,Kharif,Maize,39462,70400,1.78,North,,High,Before 2010,Low Yield
+Uttar Pradesh,GAUTAM BUDDHA NAGAR,2007,Kharif,Maize,1057,2078,1.97,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AMROHA,2007,Kharif,Maize,1424,1891,1.33,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2007,Rabi,Onion,13,182,14,North,,Low,Before 2010,High Yield
+Uttar Pradesh,HAMIRPUR,2007,Rabi,Onion,83,1160,13.98,North,,Low,Before 2010,High Yield
+Uttar Pradesh,BALRAMPUR,2007,Summer,Onion,105,2011,19.15,North,,Low,Before 2010,High Yield
+Uttar Pradesh,SULTANPUR,2007,Rabi,Onion,270,3773,13.97,North,,Low,Before 2010,High Yield
+Uttar Pradesh,MUZAFFARNAGAR,2007,Rabi,Onion,56,783,13.98,North,,Low,Before 2010,High Yield
+Uttar Pradesh,GONDA,2007,Rabi,Onion,157,2194,13.97,North,,Low,Before 2010,High Yield
+Uttar Pradesh,ALLAHABAD,2007,Rabi,Onion,282,3941,13.98,North,,Low,Before 2010,High Yield
+Uttar Pradesh,ETAH,2007,Rabi,Potato,11546,308509,26.72,North,,High,Before 2010,High Yield
+Uttar Pradesh,LUCKNOW,2007,Rabi,Rapeseed &Mustard,1662,1591,0.96,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FARRUKHABAD,2007,Kharif,Rice,13047,29734,2.28,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,JHANSI,2007,Kharif,Rice,3994,3047,0.76,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,CHANDAULI,2007,Kharif,Rice,94847,247456,2.61,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BUDAUN,2007,Kharif,Rice,88595,163724,1.85,North,,High,Before 2010,Low Yield
+Uttar Pradesh,RAE BARELI,2007,Kharif,Rice,135591,287182,2.12,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BAREILLY,2007,Summer,Rice,381,737,1.93,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2007,Kharif,Soyabean,154,103,0.67,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2007,Kharif,Sugarcane,3994,206442,51.69,North,,High,Before 2010,High Yield
+Uttar Pradesh,DEORIA,2007,Kharif,Sugarcane,10875,546012,50.21,North,,High,Before 2010,High Yield
+Uttar Pradesh,BIJNOR,2007,Kharif,Sugarcane,220174,12737506,57.85,North,,High,Before 2010,High Yield
+Uttar Pradesh,GORAKHPUR,2007,Kharif,Sugarcane,2046,107390,52.49,North,,High,Before 2010,High Yield
+Uttar Pradesh,BUDAUN,2007,Kharif,Sugarcane,27902,1622111,58.14,North,,High,Before 2010,High Yield
+Uttar Pradesh,BUDAUN,2007,Summer,Sunflower,7,20,2.86,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2007,Summer,Sunflower,3684,4413,1.2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2007,Rabi,Wheat,73305,255343,3.48,North,,High,Before 2010,Low Yield
+Uttar Pradesh,GORAKHPUR,2007,Rabi,Wheat,186639,512996,2.75,North,,High,Before 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2007,Rabi,Wheat,119298,394367,3.31,North,,High,Before 2010,Low Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2007,Rabi,Wheat,167141,375232,2.25,North,,High,Before 2010,Low Yield
+Uttar Pradesh,MUZAFFARNAGAR,2007,Rabi,Wheat,130570,429967,3.29,North,,High,Before 2010,Low Yield
+Uttar Pradesh,DEORIA,2007,Rabi,Wheat,146212,402668,2.75,North,,High,Before 2010,Low Yield
+West Bengal,NADIA,2007,Rabi,Arhar/Tur,9,10,1.11,East,,Low,Before 2010,Low Yield
+West Bengal,BANKURA,2007,Kharif,Groundnut,95,93,0.98,East,,Low,Before 2010,Low Yield
+West Bengal,PURULIA,2007,Summer,Groundnut,3,6,2,East,,Low,Before 2010,Low Yield
+West Bengal,24 PARAGANAS SOUTH,2007,Summer,Maize,305,634,2.08,East,,Low,Before 2010,Low Yield
+West Bengal,JALPAIGURI,2007,Rabi,Rapeseed &Mustard,9088,6039,0.66,East,,Low,Before 2010,Low Yield
+West Bengal,24 PARAGANAS NORTH,2007,Summer,Rice,95528,294718,3.09,East,,High,Before 2010,Low Yield
+West Bengal,DINAJPUR DAKSHIN,2007,Summer,Rice,42674,122512,2.87,East,,High,Before 2010,Low Yield
+West Bengal,HOWRAH,2007,Whole Year,Sugarcane,40,4417,110.42,East,,Low,Before 2010,High Yield
+Andhra Pradesh,KURNOOL,2008,Whole Year,Banana,2227,59036,26.51,South,,High,Before 2010,High Yield
+Andhra Pradesh,KRISHNA,2008,Kharif,Cotton(lint),36669,131459,3.59,South,,High,Before 2010,Low Yield
+Andhra Pradesh,KRISHNA,2008,Rabi,Gram,931,1621,1.74,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2008,Rabi,Groundnut,16879,24897,1.48,South,,Medium,Before 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2008,Rabi,Groundnut,17250,46506,2.7,South,,Medium,Before 2010,Low Yield
+Andhra Pradesh,KRISHNA,2008,Kharif,Groundnut,4121,11848,2.88,South,,Medium,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2008,Kharif,Groundnut,3368,3759,1.12,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2008,Kharif,Groundnut,35,42,1.2,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,KADAPA,2008,Kharif,Maize,623,2909,4.67,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2008,Whole Year,Potato,95,857,9.02,South,,Low,Before 2010,High Yield
+Andhra Pradesh,SPSR NELLORE,2008,Kharif,Rice,65233,233795,3.58,South,,High,Before 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2008,Rabi,Rice,2667,6190,2.32,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2008,Whole Year,Sugarcane,38998,2201279,56.45,South,,High,Before 2010,High Yield
+Andhra Pradesh,CHITTOOR,2008,Whole Year,Sugarcane,26916,2263880,84.11,South,,High,Before 2010,High Yield
+Assam,CACHAR,2008,Kharif,Cotton(lint),95,35,0.37,East,,Low,Before 2010,Low Yield
+Assam,SONITPUR,2008,Kharif,Cotton(lint),1,1,1,East,,Low,Before 2010,Low Yield
+Assam,NALBARI,2008,Rabi,Gram,12,6,0.5,East,,Low,Before 2010,Low Yield
+Assam,NAGAON,2008,Rabi,Gram,68,30,0.44,East,,Low,Before 2010,Low Yield
+Assam,GOLAGHAT,2008,Kharif,Maize,151,82,0.54,East,,Low,Before 2010,Low Yield
+Assam,BONGAIGAON,2008,Kharif,Maize,175,105,0.6,East,,Low,Before 2010,Low Yield
+Assam,SONITPUR,2008,Whole Year,Onion,329,1518,4.61,East,,Low,Before 2010,Low Yield
+Assam,DHEMAJI,2008,Whole Year,Potato,4510,16810,3.73,East,,Medium,Before 2010,Low Yield
+Assam,KARBI ANGLONG,2008,Rabi,Rapeseed &Mustard,17112,9035,0.53,East,,Low,Before 2010,Low Yield
+Assam,UDALGURI,2008,Autumn,Rice,24870,28900,1.16,East,,Medium,Before 2010,Low Yield
+Assam,KAMRUP METRO,2008,Summer,Rice,7960,15880,1.99,East,,Medium,Before 2010,Low Yield
+Assam,GOALPARA,2008,Autumn,Rice,15800,20569,1.3,East,,Medium,Before 2010,Low Yield
+Assam,MARIGAON,2008,Winter,Rice,37920,51320,1.35,East,,High,Before 2010,Low Yield
+Assam,DHEMAJI,2008,Autumn,Rice,7202,4935,0.69,East,,Low,Before 2010,Low Yield
+Assam,NAGAON,2008,Autumn,Rice,18656,27553,1.48,East,,Medium,Before 2010,Low Yield
+Assam,LAKHIMPUR,2008,Winter,Rice,91240,56370,0.62,East,,High,Before 2010,Low Yield
+Bihar,SAMASTIPUR,2008,Rabi,Gram,32,30,0.94,East,,Low,Before 2010,Low Yield
+Bihar,JEHANABAD,2008,Rabi,Gram,2151,1837,0.85,East,,Low,Before 2010,Low Yield
+Bihar,PASHCHIM CHAMPARAN,2008,Rabi,Gram,82,76,0.93,East,,Low,Before 2010,Low Yield
+Bihar,VAISHALI,2008,Kharif,Jute,22,176,8,East,,Low,Before 2010,High Yield
+Bihar,BEGUSARAI,2008,Autumn,Maize,38775,44479,1.15,East,,Medium,Before 2010,Low Yield
+Bihar,SHEOHAR,2008,Rabi,Maize,703,1171,1.67,East,,Low,Before 2010,Low Yield
+Bihar,KATIHAR,2008,Autumn,Maize,11319,18548,1.64,East,,Medium,Before 2010,Low Yield
+Bihar,PATNA,2008,Summer,Maize,3178,10326,3.25,East,,Medium,Before 2010,Low Yield
+Bihar,BHAGALPUR,2008,Whole Year,Onion,127,1182,9.31,East,,Low,Before 2010,High Yield
+Bihar,PATNA,2008,Kharif,Potato,2567,14786,5.76,East,,Medium,Before 2010,High Yield
+Bihar,ARWAL,2008,Kharif,Potato,814,6105,7.5,East,,Low,Before 2010,High Yield
+Bihar,JAMUI,2008,Rabi,Rapeseed &Mustard,197,321,1.63,East,,Low,Before 2010,Low Yield
+Bihar,GOPALGANJ,2008,Rabi,Rapeseed &Mustard,2434,2084,0.86,East,,Low,Before 2010,Low Yield
+Bihar,PURNIA,2008,Summer,Rice,19116,31102,1.63,East,,Medium,Before 2010,Low Yield
+Bihar,NALANDA,2008,Autumn,Rice,50,67,1.34,East,,Low,Before 2010,Low Yield
+Bihar,SUPAUL,2008,Summer,Rice,4567,6367,1.39,East,,Low,Before 2010,Low Yield
+Bihar,KISHANGANJ,2008,Winter,Rice,67638,67085,0.99,East,,High,Before 2010,Low Yield
+Bihar,SUPAUL,2008,Autumn,Rice,28512,27920,0.98,East,,Medium,Before 2010,Low Yield
+Bihar,BANKA,2008,Whole Year,Sugarcane,1697,65103,38.36,East,,High,Before 2010,High Yield
+Bihar,DARBHANGA,2008,Rabi,Wheat,79760,184301,2.31,East,,High,Before 2010,Low Yield
+Bihar,BUXAR,2008,Rabi,Wheat,77606,221389,2.85,East,,High,Before 2010,Low Yield
+Bihar,KISHANGANJ,2008,Rabi,Wheat,22063,26467,1.2,East,,Medium,Before 2010,Low Yield
+Gujarat,TAPI,2008,Kharif,Arhar/Tur,14600,8300,0.57,West,,Low,Before 2010,Low Yield
+Gujarat,SURAT,2008,Kharif,Arhar/Tur,15400,17300,1.12,West,,Medium,Before 2010,Low Yield
+Gujarat,BHAVNAGAR,2008,Kharif,Arhar/Tur,900,800,0.89,West,,Low,Before 2010,Low Yield
+Gujarat,VADODARA,2008,Rabi,Gram,2700,2700,1,West,,Low,Before 2010,Low Yield
+Gujarat,NAVSARI,2008,Kharif,Groundnut,100,100,1,West,,Low,Before 2010,Low Yield
+Gujarat,ANAND,2008,Kharif,Maize,800,1200,1.5,West,,Low,Before 2010,Low Yield
+Gujarat,GANDHINAGAR,2008,Whole Year,Potato,5700,118700,20.82,West,,High,Before 2010,High Yield
+Gujarat,AMRELI,2008,Rabi,Wheat,39300,112000,2.85,West,,High,Before 2010,Low Yield
+Gujarat,NAVSARI,2008,Rabi,Wheat,300,600,2,West,,Low,Before 2010,Low Yield
+Gujarat,KACHCHH,2008,Rabi,Wheat,20100,55200,2.75,West,,High,Before 2010,Low Yield
+Haryana,FATEHABAD,2008,Whole Year,Sugarcane,845,73000,86.39,North,,High,Before 2010,High Yield
+Haryana,ROHTAK,2008,Whole Year,Sugarcane,7145,384000,53.74,North,,High,Before 2010,High Yield
+Haryana,PANCHKULA,2008,Rabi,Wheat,15511,39000,2.51,North,,Medium,Before 2010,Low Yield
+Haryana,ROHTAK,2008,Rabi,Wheat,103232,448000,4.34,North,,High,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Kharif,Arhar/Tur,9533,4284,0.45,South,,Low,Before 2010,Low Yield
+Karnataka,GULBARGA,2008,Whole Year,Cotton(lint),50976,185757,3.64,South,,High,Before 2010,Low Yield
+Karnataka,DHARWAD,2008,Rabi,Gram,49498,35892,0.73,South,,Medium,Before 2010,Low Yield
+Karnataka,BIDAR,2008,Summer,Maize,33,69,2.09,South,,Low,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Kharif,Maize,64726,77388,1.2,South,,High,Before 2010,Low Yield
+Karnataka,BANGALORE RURAL,2008,Rabi,Maize,85,268,3.15,South,,Low,Before 2010,Low Yield
+Karnataka,HAVERI,2008,Rabi,Maize,2207,6508,2.95,South,,Low,Before 2010,Low Yield
+Karnataka,KOPPAL,2008,Rabi,Maize,3263,8790,2.69,South,,Low,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Summer,Maize,438,1378,3.15,South,,Low,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Kharif,Onion,14810,85458,5.77,South,,High,Before 2010,High Yield
+Karnataka,DAVANGERE,2008,Kharif,Onion,6120,53123,8.68,South,,High,Before 2010,High Yield
+Karnataka,GULBARGA,2008,Kharif,Potato,4,8,2,South,,Low,Before 2010,Low Yield
+Karnataka,BENGALURU URBAN,2008,Rabi,Rapeseed &Mustard,423,170,0.4,South,,Low,Before 2010,Low Yield
+Karnataka,HAVERI,2008,Summer,Rice,4715,15131,3.21,South,,Medium,Before 2010,Low Yield
+Karnataka,DAKSHIN KANNAD,2008,Kharif,Rice,32845,83311.34,2.54,South,,High,Before 2010,Low Yield
+Karnataka,BIDAR,2008,Kharif,Rice,5503,4077.72,0.74,South,,Low,Before 2010,Low Yield
+Karnataka,BANGALORE RURAL,2008,Summer,Rice,439,1326,3.02,South,,Low,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Summer,Rice,2850,5981,2.1,South,,Low,Before 2010,Low Yield
+Karnataka,BELGAUM,2008,Whole Year,Sugarcane,114181,9654004,84.55,South,,High,Before 2010,High Yield
+Karnataka,MANDYA,2008,Whole Year,Sugarcane,22257,2643019,118.75,South,,High,Before 2010,High Yield
+Karnataka,BIJAPUR,2008,Whole Year,Sugarcane,20604,1096133,53.2,South,,High,Before 2010,High Yield
+Karnataka,MYSORE,2008,Kharif,Sunflower,1845,1065,0.58,South,,Low,Before 2010,Low Yield
+Karnataka,CHITRADURGA,2008,Rabi,Sunflower,12391,4959,0.4,South,,Low,Before 2010,Low Yield
+Karnataka,BANGALORE RURAL,2008,Kharif,Sunflower,32,11,0.34,South,,Low,Before 2010,Low Yield
+Kerala,KANNUR,2008,Autumn,Rice,3723,6541,1.76,South,,Low,Before 2010,Low Yield
+Madhya Pradesh,KHARGONE,2008,Kharif,Arhar/Tur,14746,6645,0.45,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,BETUL,2008,Rabi,Gram,34252,21331,0.62,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,BURHANPUR,2008,Rabi,Gram,2489,2064,0.83,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,RAJGARH,2008,Kharif,Groundnut,1157,1054,0.91,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,GUNA,2008,Kharif,Groundnut,106,148,1.4,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,VIDISHA,2008,Kharif,Groundnut,467,603,1.29,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,RATLAM,2008,Kharif,Maize,53554,107634,2.01,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,RAJGARH,2008,Whole Year,Onion,1412,15437,10.93,Central,,Medium,Before 2010,High Yield
+Madhya Pradesh,HARDA,2008,Whole Year,Onion,226,3390,15,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,ALIRAJPUR,2008,Whole Year,Onion,84,832,9.9,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,GUNA,2008,Whole Year,Potato,80,930,11.62,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,BARWANI,2008,Kharif,Soyabean,31171,13750,0.44,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,NEEMUCH,2008,Whole Year,Sugarcane,2,60,30,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,CHHINDWARA,2008,Whole Year,Sugarcane,5871,382900,65.22,Central,,High,Before 2010,High Yield
+Madhya Pradesh,SAGAR,2008,Rabi,Wheat,150051,188219,1.25,Central,,High,Before 2010,Low Yield
+Maharashtra,CHANDRAPUR,2008,Kharif,Arhar/Tur,27900,16900,0.61,West,,Medium,Before 2010,Low Yield
+Maharashtra,OSMANABAD,2008,Rabi,Gram,102100,71400,0.7,West,,High,Before 2010,Low Yield
+Maharashtra,AKOLA,2008,Rabi,Gram,59000,13600,0.23,West,,Medium,Before 2010,Low Yield
+Maharashtra,SANGLI,2008,Kharif,Groundnut,20600,14100,0.68,West,,Medium,Before 2010,Low Yield
+Maharashtra,SANGLI,2008,Rabi,Maize,133,344,2.59,West,,Low,Before 2010,Low Yield
+Maharashtra,SANGLI,2008,Rabi,Rapeseed &Mustard,500,100,0.2,West,,Low,Before 2010,Low Yield
+Maharashtra,AURANGABAD,2008,Whole Year,Sugarcane,17500,1315700,75.18,West,,High,Before 2010,High Yield
+Maharashtra,NANDED,2008,Kharif,Sugarcane,19200,1113900,58.02,West,,High,Before 2010,High Yield
+Maharashtra,LATUR,2008,Kharif,Sunflower,13100,6900,0.53,West,,Low,Before 2010,Low Yield
+Maharashtra,OSMANABAD,2008,Rabi,Sunflower,41500,28300,0.68,West,,Medium,Before 2010,Low Yield
+Maharashtra,JALNA,2008,Kharif,Sunflower,1500,700,0.47,West,,Low,Before 2010,Low Yield
+Maharashtra,DHULE,2008,Rabi,Wheat,21300,36500,1.71,West,,Medium,Before 2010,Low Yield
+Maharashtra,LATUR,2008,Rabi,Wheat,28600,33500,1.17,West,,Medium,Before 2010,Low Yield
+Maharashtra,YAVATMAL,2008,Rabi,Wheat,38000,41200,1.08,West,,Medium,Before 2010,Low Yield
+Maharashtra,WARDHA,2008,Rabi,Wheat,19200,25000,1.3,West,,Medium,Before 2010,Low Yield
+Odisha,KENDUJHAR,2008,Summer,Groundnut,21,16.9,0.8,East,,Low,Before 2010,Low Yield
+Odisha,SAMBALPUR,2008,Summer,Groundnut,37,56.8,1.54,East,,Low,Before 2010,Low Yield
+Odisha,SUNDARGARH,2008,Autumn,Groundnut,954,990.3,1.04,East,,Low,Before 2010,Low Yield
+Odisha,PURI,2008,Winter,Groundnut,4,3.5,0.88,East,,Low,Before 2010,Low Yield
+Odisha,KANDHAMAL,2008,Autumn,Maize,3583,3819.5,1.07,East,,Low,Before 2010,Low Yield
+Odisha,DEOGARH,2008,Winter,Maize,4,5.9,1.48,East,,Low,Before 2010,Low Yield
+Odisha,CUTTACK,2008,Autumn,Maize,5,5.4,1.08,East,,Low,Before 2010,Low Yield
+Odisha,MAYURBHANJ,2008,Winter,Potato,48,439.9,9.16,East,,Low,Before 2010,High Yield
+Odisha,BALANGIR,2008,Winter,Potato,70,526.4,7.52,East,,Low,Before 2010,High Yield
+Odisha,BALESHWAR,2008,Winter,Rapeseed &Mustard,922,244.3,0.26,East,,Low,Before 2010,Low Yield
+Odisha,CUTTACK,2008,Winter,Rapeseed &Mustard,147,28.8,0.2,East,,Low,Before 2010,Low Yield
+Odisha,KALAHANDI,2008,Winter,Rice,145000,170000,1.17,East,,High,Before 2010,Low Yield
+Odisha,DHENKANAL,2008,Winter,Sugarcane,305,19382.1,63.55,East,,Medium,Before 2010,High Yield
+Odisha,NUAPADA,2008,Winter,Sugarcane,8,390,48.75,East,,Low,Before 2010,High Yield
+Odisha,BALESHWAR,2008,Summer,Wheat,263,196.9,0.75,East,,Low,Before 2010,Low Yield
+Punjab,PATIALA,2008,Rabi,Wheat,242000,1137000,4.7,North,,High,Before 2010,Low Yield
+Punjab,MOGA,2008,Rabi,Wheat,117000,873000,7.46,North,,High,Before 2010,High Yield
+Rajasthan,BUNDI,2008,Kharif,Maize,32697,73577,2.25,North,,High,Before 2010,Low Yield
+Rajasthan,CHITTORGARH,2008,Kharif,Maize,166361,466162,2.8,North,,High,Before 2010,Low Yield
+Rajasthan,HANUMANGARH,2008,Whole Year,Onion,3,48,16,North,,Low,Before 2010,High Yield
+Rajasthan,JALORE,2008,Whole Year,Potato,32,64,2,North,,Low,Before 2010,Low Yield
+Rajasthan,BANSWARA,2008,Rabi,Rapeseed &Mustard,70,89,1.27,North,,Low,Before 2010,Low Yield
+Rajasthan,DUNGARPUR,2008,Rabi,Wheat,18296,24530,1.34,North,,Medium,Before 2010,Low Yield
+Tamil Nadu,VILLUPURAM,2008,Whole Year,Banana,1348,59922,44.45,South,,High,Before 2010,High Yield
+Tamil Nadu,SALEM,2008,Whole Year,Banana,3630,161363,44.45,South,,High,Before 2010,High Yield
+Tamil Nadu,THE NILGIRIS,2008,Whole Year,Cotton(lint),6,7,1.17,South,,Low,Before 2010,Low Yield
+Tamil Nadu,TUTICORIN,2008,Whole Year,Cotton(lint),3634,3923,1.08,South,,Low,Before 2010,Low Yield
+Tamil Nadu,TIRUCHIRAPPALLI,2008,Whole Year,Cotton(lint),10976,5338,0.49,South,,Low,Before 2010,Low Yield
+Tamil Nadu,RAMANATHAPURAM,2008,Whole Year,Cotton(lint),1097,682,0.62,South,,Low,Before 2010,Low Yield
+Tamil Nadu,PERAMBALUR,2008,Whole Year,Groundnut,2388,35641,14.93,South,,Medium,Before 2010,High Yield
+Tamil Nadu,TIRUNELVELI,2008,Whole Year,Groundnut,2773,4866,1.75,South,,Low,Before 2010,Low Yield
+Tamil Nadu,TUTICORIN,2008,Whole Year,Maize,12650,57210,4.52,South,,High,Before 2010,Low Yield
+Tamil Nadu,SALEM,2008,Whole Year,Maize,33410,96374,2.88,South,,High,Before 2010,Low Yield
+Tamil Nadu,TIRUNELVELI,2008,Whole Year,Onion,2127,33295,15.65,South,,Medium,Before 2010,High Yield
+Tamil Nadu,TUTICORIN,2008,Kharif,Rice,22401,108163,4.83,South,,High,Before 2010,Low Yield
+Tamil Nadu,PERAMBALUR,2008,Whole Year,Sugarcane,3688,952805,258.35,South,,High,Before 2010,High Yield
+Tamil Nadu,TIRUCHIRAPPALLI,2008,Whole Year,Sunflower,2410,4148,1.72,South,,Low,Before 2010,Low Yield
+Tamil Nadu,KARUR,2008,Whole Year,Sunflower,4749,6166,1.3,South,,Low,Before 2010,Low Yield
+Uttar Pradesh,UNNAO,2008,Kharif,Arhar/Tur,3067,5433,1.77,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2008,Kharif,Arhar/Tur,3056,2003,0.66,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HAMIRPUR,2008,Kharif,Arhar/Tur,11084,8896,0.8,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2008,Kharif,Arhar/Tur,5140,10603,2.06,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,ETAH,2008,Summer,Banana,10,381,38.1,North,,Low,Before 2010,High Yield
+Uttar Pradesh,MAU,2008,Rabi,Gram,1438,1976,1.37,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,MAINPURI,2008,Rabi,Gram,1134,1141,1.01,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FATEHPUR,2008,Rabi,Gram,45523,54824,1.2,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BASTI,2008,Rabi,Gram,1610,1591,0.99,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KAUSHAMBI,2008,Rabi,Gram,9076,11346,1.25,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,UNNAO,2008,Rabi,Gram,4055,4656,1.15,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,GORAKHPUR,2008,Kharif,Groundnut,3082,3085,1,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,MAHARAJGANJ,2008,Kharif,Groundnut,1205,1079,0.9,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2008,Kharif,Groundnut,204,146,0.72,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,ALIGARH,2008,Kharif,Groundnut,9,7,0.78,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AZAMGARH,2008,Summer,Maize,393,588,1.5,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2008,Summer,Maize,41,61,1.49,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,KUSHI NAGAR,2008,Rabi,Maize,459,1205,2.63,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HARDOI,2008,Kharif,Rice,161906,339517,2.1,North,,High,Before 2010,Low Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2008,Kharif,Rice,171877,405973,2.36,North,,High,Before 2010,Low Yield
+Uttar Pradesh,PILIBHIT,2008,Kharif,Rice,154385,345822,2.24,North,,High,Before 2010,Low Yield
+Uttar Pradesh,ALIGARH,2008,Kharif,Rice,47544,102410,2.15,North,,High,Before 2010,Low Yield
+Uttar Pradesh,HATHRAS,2008,Summer,Rice,4,8,2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BALLIA,2008,Summer,Sunflower,33,61,1.85,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BIJNOR,2008,Summer,Sunflower,1,2,2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HARDOI,2008,Summer,Sunflower,279,555,1.99,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2008,Summer,Sunflower,15,28,1.87,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SHAHJAHANPUR,2008,Rabi,Wheat,253928,915410,3.6,North,,High,Before 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2008,Rabi,Wheat,155561,440377,2.83,North,,High,Before 2010,Low Yield
+West Bengal,MURSHIDABAD,2008,Rabi,Arhar/Tur,83,165,1.99,East,,Low,Before 2010,Low Yield
+West Bengal,JALPAIGURI,2008,Rabi,Arhar/Tur,18,14,0.78,East,,Low,Before 2010,Low Yield
+West Bengal,PURULIA,2008,Summer,Groundnut,3,6,2,East,,Low,Before 2010,Low Yield
+West Bengal,BIRBHUM,2008,Rabi,Groundnut,31,48,1.55,East,,Low,Before 2010,Low Yield
+West Bengal,MURSHIDABAD,2008,Autumn,Maize,355,879,2.48,East,,Low,Before 2010,Low Yield
+West Bengal,24 PARAGANAS SOUTH,2008,Summer,Maize,290,606,2.09,East,,Low,Before 2010,Low Yield
+West Bengal,BANKURA,2008,Autumn,Maize,302,367,1.22,East,,Low,Before 2010,Low Yield
+West Bengal,BIRBHUM,2008,Whole Year,Potato,18702,140142,7.49,East,,High,Before 2010,High Yield
+West Bengal,BARDHAMAN,2008,Summer,Rice,233697,661427,2.83,East,,High,Before 2010,Low Yield
+West Bengal,PURULIA,2008,Kharif,Sunflower,148,86,0.58,East,,Low,Before 2010,Low Yield
+West Bengal,MEDINIPUR WEST,2008,Kharif,Sunflower,265,345,1.3,East,,Low,Before 2010,Low Yield
+West Bengal,MALDAH,2008,Kharif,Sunflower,75,53,0.71,East,,Low,Before 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2009,Rabi,Arhar/Tur,262,56,0.21,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,SPSR NELLORE,2009,Kharif,Arhar/Tur,1846,1222,0.66,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,KADAPA,2009,Kharif,Arhar/Tur,12353,2088,0.17,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2009,Kharif,Arhar/Tur,707,468,0.66,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2009,Whole Year,Banana,1404,32323,23.02,South,,Medium,Before 2010,High Yield
+Andhra Pradesh,KADAPA,2009,Whole Year,Banana,5985,381424,63.73,South,,High,Before 2010,High Yield
+Andhra Pradesh,CHITTOOR,2009,Whole Year,Banana,769,40826,53.09,South,,Medium,Before 2010,High Yield
+Andhra Pradesh,ANANTAPUR,2009,Rabi,Gram,92936,107248,1.15,South,,High,Before 2010,Low Yield
+Andhra Pradesh,KURNOOL,2009,Rabi,Groundnut,23915,53617,2.24,South,,High,Before 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2009,Rabi,Groundnut,1013,2530,2.5,South,,Low,Before 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2009,Kharif,Rice,177058,371822,2.1,South,,High,Before 2010,Low Yield
+Andhra Pradesh,KADAPA,2009,Rabi,Wheat,61,79,1.3,South,,Low,Before 2010,Low Yield
+Assam,BONGAIGAON,2009,Rabi,Banana,638,7940,12.45,East,,Low,Before 2010,High Yield
+Assam,KARIMGANJ,2009,Whole Year,Banana,1169,14872,12.72,East,,Medium,Before 2010,High Yield
+Assam,DIBRUGARH,2009,Whole Year,Banana,502,7075,14.09,East,,Low,Before 2010,High Yield
+Assam,KAMRUP,2009,Kharif,Jute,3077,44012,14.3,East,,Medium,Before 2010,High Yield
+Assam,BONGAIGAON,2009,Kharif,Maize,172,105,0.61,East,,Low,Before 2010,Low Yield
+Assam,KAMRUP METRO,2009,Whole Year,Onion,66,196,2.97,East,,Low,Before 2010,Low Yield
+Assam,BARPETA,2009,Rabi,Rapeseed &Mustard,14241,7359,0.52,East,,Low,Before 2010,Low Yield
+Assam,SONITPUR,2009,Winter,Rice,109672,176703,1.61,East,,High,Before 2010,Low Yield
+Assam,LAKHIMPUR,2009,Summer,Rice,15572,11320,0.73,East,,Medium,Before 2010,Low Yield
+Assam,CHIRANG,2009,Winter,Rice,33708,52037,1.54,East,,High,Before 2010,Low Yield
+Assam,KARIMGANJ,2009,Winter,Rice,64633,161518,2.5,East,,High,Before 2010,Low Yield
+Assam,KAMRUP,2009,Summer,Rice,34853,88386,2.54,East,,High,Before 2010,Low Yield
+Assam,KAMRUP,2009,Whole Year,Sugarcane,921,32300,35.07,East,,Medium,Before 2010,High Yield
+Assam,DIMA HASAO,2009,Rabi,Wheat,41,45,1.1,East,,Low,Before 2010,Low Yield
+Bihar,SAHARSA,2009,Kharif,Arhar/Tur,8,11,1.38,East,,Low,Before 2010,Low Yield
+Bihar,PURNIA,2009,Rabi,Gram,35,20,0.57,East,,Low,Before 2010,Low Yield
+Bihar,PATNA,2009,Rabi,Gram,6819,7139,1.05,East,,Low,Before 2010,Low Yield
+Bihar,MADHEPURA,2009,Summer,Maize,22640,61373,2.71,East,,High,Before 2010,Low Yield
+Bihar,BHOJPUR,2009,Rabi,Maize,68,92,1.35,East,,Low,Before 2010,Low Yield
+Bihar,GAYA,2009,Rabi,Rapeseed &Mustard,1376,1958,1.42,East,,Low,Before 2010,Low Yield
+Bihar,MUNGER,2009,Rabi,Rapeseed &Mustard,295,383,1.3,East,,Low,Before 2010,Low Yield
+Bihar,PURBI CHAMPARAN,2009,Rabi,Rapeseed &Mustard,1525,354,0.23,East,,Low,Before 2010,Low Yield
+Bihar,GOPALGANJ,2009,Autumn,Rice,60987,53444,0.88,East,,High,Before 2010,Low Yield
+Bihar,SAHARSA,2009,Autumn,Rice,24659,26306,1.07,East,,Medium,Before 2010,Low Yield
+Bihar,MUZAFFARPUR,2009,Summer,Rice,235,343,1.46,East,,Low,Before 2010,Low Yield
+Bihar,MUNGER,2009,Winter,Rice,29454,30874,1.05,East,,Medium,Before 2010,Low Yield
+Bihar,BHOJPUR,2009,Winter,Rice,106010,141405,1.33,East,,High,Before 2010,Low Yield
+Bihar,SUPAUL,2009,Autumn,Rice,26306,25538,0.97,East,,Medium,Before 2010,Low Yield
+Bihar,KHAGARIA,2009,Rabi,Sunflower,1074,1509,1.41,East,,Low,Before 2010,Low Yield
+Bihar,BEGUSARAI,2009,Rabi,Sunflower,6,8,1.33,East,,Low,Before 2010,Low Yield
+Bihar,PURNIA,2009,Rabi,Wheat,42230,89106,2.11,East,,High,Before 2010,Low Yield
+Bihar,GOPALGANJ,2009,Rabi,Wheat,83878,169769,2.02,East,,High,Before 2010,Low Yield
+Bihar,SAMASTIPUR,2009,Rabi,Wheat,60483,165560,2.74,East,,High,Before 2010,Low Yield
+Gujarat,RAJKOT,2009,Kharif,Arhar/Tur,600,500,0.83,West,,Low,Before 2010,Low Yield
+Gujarat,VALSAD,2009,Kharif,Arhar/Tur,4700,2800,0.6,West,,Low,Before 2010,Low Yield
+Gujarat,MAHESANA,2009,Kharif,Groundnut,3100,2900,0.94,West,,Low,Before 2010,Low Yield
+Gujarat,DOHAD,2009,Kharif,Groundnut,600,500,0.83,West,,Low,Before 2010,Low Yield
+Gujarat,JUNAGADH,2009,Kharif,Groundnut,397900,352300,0.89,West,,High,Before 2010,Low Yield
+Gujarat,JUNAGADH,2009,Rabi,Onion,7400,198100,26.77,West,,High,Before 2010,High Yield
+Gujarat,SABAR KANTHA,2009,Rabi,Rapeseed &Mustard,7800,12400,1.59,West,,Medium,Before 2010,Low Yield
+Gujarat,SURAT,2009,Summer,Rice,6200,20300,3.27,West,,Medium,Before 2010,Low Yield
+Haryana,REWARI,2009,Kharif,Arhar/Tur,71,100,1.41,North,,Low,Before 2010,Low Yield
+Haryana,HISAR,2009,Whole Year,Sugarcane,757,55000,72.66,North,,High,Before 2010,High Yield
+Haryana,PANCHKULA,2009,Rabi,Wheat,15675,38000,2.42,North,,Medium,Before 2010,Low Yield
+Haryana,KARNAL,2009,Rabi,Wheat,171412,773000,4.51,North,,High,Before 2010,Low Yield
+Karnataka,DHARWAD,2009,Whole Year,Banana,371,8228,22.18,South,,Low,Before 2010,High Yield
+Karnataka,CHITRADURGA,2009,Whole Year,Cotton(lint),10513,14749,1.4,South,,Medium,Before 2010,Low Yield
+Karnataka,BAGALKOT,2009,Whole Year,Cotton(lint),2824,4402,1.56,South,,Low,Before 2010,Low Yield
+Karnataka,KOPPAL,2009,Whole Year,Cotton(lint),17514,7430,0.42,South,,Low,Before 2010,Low Yield
+Karnataka,KOPPAL,2009,Kharif,Gram,6518,1319,0.2,South,,Low,Before 2010,Low Yield
+Karnataka,TUMKUR,2009,Kharif,Gram,22435,11168,0.5,South,,Medium,Before 2010,Low Yield
+Karnataka,CHIKBALLAPUR,2009,Kharif,Groundnut,21082,9752,0.46,South,,Low,Before 2010,Low Yield
+Karnataka,DHARWAD,2009,Kharif,Groundnut,38033,35666,0.94,South,,Medium,Before 2010,Low Yield
+Karnataka,GULBARGA,2009,Rabi,Groundnut,50491,35207,0.7,South,,Medium,Before 2010,Low Yield
+Karnataka,BIJAPUR,2009,Kharif,Maize,47123,63432,1.35,South,,High,Before 2010,Low Yield
+Karnataka,RAICHUR,2009,Rabi,Maize,109,287,2.63,South,,Low,Before 2010,Low Yield
+Karnataka,UTTAR KANNAD,2009,Summer,Maize,180,487,2.71,South,,Low,Before 2010,Low Yield
+Karnataka,BELGAUM,2009,Rabi,Maize,39852,101513,2.55,South,,High,Before 2010,Low Yield
+Karnataka,GULBARGA,2009,Rabi,Maize,352,621,1.76,South,,Low,Before 2010,Low Yield
+Karnataka,RAICHUR,2009,Summer,Onion,291,2225,7.65,South,,Low,Before 2010,High Yield
+Karnataka,CHIKMAGALUR,2009,Summer,Onion,2,15,7.5,South,,Low,Before 2010,High Yield
+Karnataka,BENGALURU URBAN,2009,Rabi,Rapeseed &Mustard,373,109,0.29,South,,Low,Before 2010,Low Yield
+Karnataka,HAVERI,2009,Summer,Rice,6059,12652,2.09,South,,Medium,Before 2010,Low Yield
+Karnataka,BELGAUM,2009,Whole Year,Sugarcane,147298,14972842,101.65,South,,High,Before 2010,High Yield
+Karnataka,CHAMARAJANAGAR,2009,Whole Year,Sugarcane,8511,719605,84.55,South,,High,Before 2010,High Yield
+Karnataka,GULBARGA,2009,Whole Year,Sugarcane,11995,763482,63.65,South,,High,Before 2010,High Yield
+Karnataka,RAICHUR,2009,Whole Year,Sugarcane,30,2879,95.97,South,,Low,Before 2010,High Yield
+Karnataka,DAKSHIN KANNAD,2009,Whole Year,Sugarcane,16,1535,95.94,South,,Low,Before 2010,High Yield
+Karnataka,BIDAR,2009,Whole Year,Sugarcane,25686,1805726,70.3,South,,High,Before 2010,High Yield
+Karnataka,TUMKUR,2009,Rabi,Sunflower,128,81,0.63,South,,Low,Before 2010,Low Yield
+Karnataka,BELLARY,2009,Kharif,Sunflower,24040,8523,0.35,South,,Low,Before 2010,Low Yield
+Karnataka,MYSORE,2009,Kharif,Sunflower,2313,1151,0.5,South,,Low,Before 2010,Low Yield
+Karnataka,DAVANGERE,2009,Kharif,Sunflower,7031,3991,0.57,South,,Low,Before 2010,Low Yield
+Karnataka,BIDAR,2009,Kharif,Sunflower,5912,1805,0.31,South,,Low,Before 2010,Low Yield
+Kerala,PALAKKAD,2009,Whole Year,Banana,10593,80068,7.56,South,,High,Before 2010,High Yield
+Kerala,PALAKKAD,2009,Autumn,Rice,45200,112866,2.5,South,,High,Before 2010,Low Yield
+Madhya Pradesh,BURHANPUR,2009,Whole Year,Cotton(lint),45001,5522,0.12,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,UJJAIN,2009,Whole Year,Cotton(lint),4,1,0.25,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,BARWANI,2009,Whole Year,Gram,4163,2063,0.5,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,GUNA,2009,Whole Year,Groundnut,120,145,1.21,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,BARWANI,2009,Whole Year,Groundnut,13105,9671,0.74,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,SHIVPURI,2009,Whole Year,Maize,26445,36346,1.37,Central,,Medium,Before 2010,Low Yield
+Madhya Pradesh,JHABUA,2009,Whole Year,Onion,242,2560,10.58,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,BETUL,2009,Whole Year,Onion,554,9067,16.37,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,KATNI,2009,Whole Year,Potato,661,4738,7.17,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,SINGRAULI,2009,Whole Year,Potato,1103,13644,12.37,Central,,Medium,Before 2010,High Yield
+Madhya Pradesh,SEHORE,2009,Whole Year,Rapeseed &Mustard,77,92,1.19,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,SHAHDOL,2009,Whole Year,Soyabean,3371,2131,0.63,Central,,Low,Before 2010,Low Yield
+Madhya Pradesh,CHHINDWARA,2009,Whole Year,Soyabean,157217,265973,1.69,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,NEEMUCH,2009,Whole Year,Sugarcane,1,40,40,Central,,Low,Before 2010,High Yield
+Madhya Pradesh,BHIND,2009,Whole Year,Wheat,84642,214197,2.53,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,UJJAIN,2009,Whole Year,Wheat,128916,318571,2.47,Central,,High,Before 2010,Low Yield
+Madhya Pradesh,BHOPAL,2009,Whole Year,Wheat,72028,147055,2.04,Central,,High,Before 2010,Low Yield
+Maharashtra,CHANDRAPUR,2009,Kharif,Arhar/Tur,31400,36600,1.17,West,,Medium,Before 2010,Low Yield
+Maharashtra,NANDURBAR,2009,Kharif,Cotton(lint),54500,107500,1.97,West,,High,Before 2010,Low Yield
+Maharashtra,YAVATMAL,2009,Kharif,Cotton(lint),392100,506600,1.29,West,,High,Before 2010,Low Yield
+Maharashtra,JALGAON,2009,Rabi,Gram,57300,65600,1.14,West,,High,Before 2010,Low Yield
+Maharashtra,RAIGAD,2009,Rabi,Gram,2000,1300,0.65,West,,Low,Before 2010,Low Yield
+Maharashtra,JALGAON,2009,Rabi,Maize,9400,28000,2.98,West,,Medium,Before 2010,Low Yield
+Maharashtra,JALNA,2009,Kharif,Soyabean,39300,45600,1.16,West,,Medium,Before 2010,Low Yield
+Maharashtra,LATUR,2009,Kharif,Sugarcane,39900,3031400,75.97,West,,High,Before 2010,High Yield
+Maharashtra,AURANGABAD,2009,Kharif,Sugarcane,13600,1154500,84.89,West,,High,Before 2010,High Yield
+Maharashtra,NANDURBAR,2009,Rabi,Sunflower,400,200,0.5,West,,Low,Before 2010,Low Yield
+Maharashtra,JALNA,2009,Kharif,Sunflower,3500,1900,0.54,West,,Low,Before 2010,Low Yield
+Odisha,BALESHWAR,2009,Summer,Groundnut,2257,1936.5,0.86,East,,Low,Before 2010,Low Yield
+Odisha,MALKANGIRI,2009,Summer,Groundnut,1316,2693.9,2.05,East,,Low,Before 2010,Low Yield
+Odisha,BHADRAK,2009,Autumn,Jute,81,673,8.31,East,,Low,Before 2010,High Yield
+Odisha,KENDRAPARA,2009,Autumn,Jute,417,3931,9.43,East,,Low,Before 2010,High Yield
+Odisha,JAJAPUR,2009,Autumn,Jute,530,4152,7.83,East,,Low,Before 2010,High Yield
+Odisha,NAYAGARH,2009,Summer,Maize,5,17.6,3.52,East,,Low,Before 2010,Low Yield
+Odisha,GANJAM,2009,Summer,Maize,9,12.2,1.36,East,,Low,Before 2010,Low Yield
+Odisha,DHENKANAL,2009,Winter,Rapeseed &Mustard,197,31.3,0.16,East,,Low,Before 2010,Low Yield
+Odisha,KENDRAPARA,2009,Winter,Rapeseed &Mustard,125,27.9,0.22,East,,Low,Before 2010,Low Yield
+Odisha,MAYURBHANJ,2009,Winter,Rice,279000,403000,1.44,East,,High,Before 2010,Low Yield
+Odisha,KENDRAPARA,2009,Summer,Rice,2000,4000,2,East,,Low,Before 2010,Low Yield
+Odisha,KENDUJHAR,2009,Winter,Sugarcane,13,374.4,28.8,East,,Low,Before 2010,High Yield
+Odisha,SUNDARGARH,2009,Summer,Wheat,1046,1733.2,1.66,East,,Low,Before 2010,Low Yield
+Punjab,LUDHIANA,2009,Kharif,Cotton(lint),2000,8000,4,North,,Low,Before 2010,Low Yield
+Punjab,HOSHIARPUR,2009,Kharif,Maize,67000,240000,3.58,North,,High,Before 2010,Low Yield
+Punjab,MANSA,2009,Rabi,Rapeseed &Mustard,2000,3000,1.5,North,,Low,Before 2010,Low Yield
+Punjab,S.A.S NAGAR,2009,Rabi,Wheat,53000,238000,4.49,North,,High,Before 2010,Low Yield
+Rajasthan,KARAULI,2009,Kharif,Arhar/Tur,332,332,1,North,,Low,Before 2010,Low Yield
+Rajasthan,JALORE,2009,Kharif,Cotton(lint),692,238,0.34,North,,Low,Before 2010,Low Yield
+Rajasthan,GANGANAGAR,2009,Kharif,Cotton(lint),163732,52042,0.32,North,,High,Before 2010,Low Yield
+Rajasthan,HANUMANGARH,2009,Kharif,Groundnut,4468,4858,1.09,North,,Low,Before 2010,Low Yield
+Rajasthan,JAISALMER,2009,Kharif,Groundnut,9241,8563,0.93,North,,Low,Before 2010,Low Yield
+Rajasthan,PALI,2009,Kharif,Maize,20393,7525,0.37,North,,Low,Before 2010,Low Yield
+Rajasthan,JODHPUR,2009,Kharif,Maize,17,18,1.06,North,,Low,Before 2010,Low Yield
+Rajasthan,BHILWARA,2009,Whole Year,Onion,23,50,2.17,North,,Low,Before 2010,Low Yield
+Rajasthan,JODHPUR,2009,Whole Year,Onion,15698,133234,8.49,North,,High,Before 2010,High Yield
+Rajasthan,TONK,2009,Whole Year,Onion,63,185,2.94,North,,Low,Before 2010,Low Yield
+Rajasthan,BHILWARA,2009,Whole Year,Potato,3,4,1.33,North,,Low,Before 2010,Low Yield
+Rajasthan,UDAIPUR,2009,Kharif,Rice,4253,2594,0.61,North,,Low,Before 2010,Low Yield
+Rajasthan,TONK,2009,Kharif,Soyabean,86,101,1.17,North,,Low,Before 2010,Low Yield
+Rajasthan,PRATAPGARH,2009,Rabi,Wheat,47698,158095,3.31,North,,High,Before 2010,Low Yield
+Tamil Nadu,TIRUPPUR,2009,Whole Year,Arhar/Tur,135,46,0.34,South,,Low,Before 2010,Low Yield
+Tamil Nadu,THANJAVUR,2009,Whole Year,Arhar/Tur,153,117,0.76,South,,Low,Before 2010,Low Yield
+Tamil Nadu,VILLUPURAM,2009,Whole Year,Banana,1151,49489,43,South,,Medium,Before 2010,High Yield
+Tamil Nadu,NAMAKKAL,2009,Whole Year,Gram,75,35,0.47,South,,Low,Before 2010,Low Yield
+Tamil Nadu,COIMBATORE,2009,Whole Year,Groundnut,7201,12651,1.76,South,,Medium,Before 2010,Low Yield
+Tamil Nadu,PERAMBALUR,2009,Whole Year,Onion,7403,66985,9.05,South,,High,Before 2010,High Yield
+Tamil Nadu,NAMAKKAL,2009,Whole Year,Rapeseed &Mustard,7,2,0.29,South,,Low,Before 2010,Low Yield
+Tamil Nadu,MADURAI,2009,Kharif,Rice,50986,203616,3.99,South,,High,Before 2010,Low Yield
+Tamil Nadu,TUTICORIN,2009,Kharif,Rice,19549,96675,4.95,South,,High,Before 2010,Low Yield
+Tamil Nadu,VELLORE,2009,Whole Year,Sugarcane,14329,1094112,76.36,South,,High,Before 2010,High Yield
+Tamil Nadu,RAMANATHAPURAM,2009,Whole Year,Sunflower,77,102,1.32,South,,Low,Before 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2009,Summer,Banana,2,83,41.5,North,,Low,Before 2010,High Yield
+Uttar Pradesh,GORAKHPUR,2009,Summer,Banana,768,31581,41.12,North,,Medium,Before 2010,High Yield
+Uttar Pradesh,FAIZABAD,2009,Summer,Banana,15,617,41.13,North,,Low,Before 2010,High Yield
+Uttar Pradesh,BAHRAICH,2009,Summer,Banana,72,2961,41.12,North,,Low,Before 2010,High Yield
+Uttar Pradesh,MEERUT,2009,Rabi,Gram,92,76,0.83,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,HARDOI,2009,Rabi,Gram,620,543,0.88,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FARRUKHABAD,2009,Rabi,Gram,674,820,1.22,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FIROZABAD,2009,Kharif,Groundnut,47,32,0.68,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,JHANSI,2009,Kharif,Groundnut,20993,8586,0.41,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,SULTANPUR,2009,Kharif,Groundnut,32,22,0.69,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,FIROZABAD,2009,Summer,Maize,804,1170,1.46,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,GHAZIABAD,2009,Kharif,Maize,2049,3899,1.9,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AZAMGARH,2009,Kharif,Maize,6397,10395,1.62,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2009,Kharif,Maize,17259,23783,1.38,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2009,Kharif,Maize,48794,92855,1.9,North,,High,Before 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2009,Summer,Onion,122,1714,14.05,North,,Low,Before 2010,High Yield
+Uttar Pradesh,MATHURA,2009,Rabi,Onion,11,189,17.18,North,,Low,Before 2010,High Yield
+Uttar Pradesh,HATHRAS,2009,Summer,Onion,7,97,13.86,North,,Low,Before 2010,High Yield
+Uttar Pradesh,CHANDAULI,2009,Summer,Onion,16,311,19.44,North,,Low,Before 2010,High Yield
+Uttar Pradesh,KANNAUJ,2009,Rabi,Potato,44727,1060746,23.72,North,,High,Before 2010,High Yield
+Uttar Pradesh,AGRA,2009,Rabi,Rapeseed &Mustard,59168,85069,1.44,North,,High,Before 2010,Low Yield
+Uttar Pradesh,KHERI,2009,Rabi,Rapeseed &Mustard,32559,25369,0.78,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,BIJNOR,2009,Rabi,Rapeseed &Mustard,2437,2615,1.07,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,AURAIYA,2009,Rabi,Rapeseed &Mustard,14834,19957,1.35,North,,Medium,Before 2010,Low Yield
+Uttar Pradesh,HARDOI,2009,Kharif,Rice,123955,279271,2.25,North,,High,Before 2010,Low Yield
+Uttar Pradesh,RAMPUR,2009,Kharif,Sugarcane,19403,1079117,55.62,North,,High,Before 2010,High Yield
+Uttar Pradesh,MATHURA,2009,Kharif,Sugarcane,5487,237060,43.2,North,,High,Before 2010,High Yield
+Uttar Pradesh,KUSHI NAGAR,2009,Kharif,Sugarcane,67018,3534261,52.74,North,,High,Before 2010,High Yield
+Uttar Pradesh,BASTI,2009,Summer,Sunflower,35,77,2.2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,GHAZIABAD,2009,Summer,Sunflower,2,4,2,North,,Low,Before 2010,Low Yield
+Uttar Pradesh,ALLAHABAD,2009,Rabi,Wheat,208376,445788,2.14,North,,High,Before 2010,Low Yield
+Uttar Pradesh,MATHURA,2009,Rabi,Wheat,191200,616046,3.22,North,,High,Before 2010,Low Yield
+West Bengal,PURULIA,2009,Rabi,Groundnut,6511,11394,1.75,East,,Medium,Before 2010,Low Yield
+West Bengal,HOWRAH,2009,Kharif,Jute,2996,54610,18.23,East,,High,Before 2010,High Yield
+West Bengal,HOWRAH,2009,Summer,Maize,88,105,1.19,East,,Low,Before 2010,Low Yield
+West Bengal,JALPAIGURI,2009,Summer,Maize,7899,16225,2.05,East,,Medium,Before 2010,Low Yield
+West Bengal,HOOGHLY,2009,Rabi,Potato,91290,3434459,37.62,East,,High,Before 2010,High Yield
+West Bengal,BIRBHUM,2009,Summer,Rice,54678,149905,2.74,East,,High,Before 2010,Low Yield
+West Bengal,PURULIA,2009,Summer,Rice,374,795,2.13,East,,Low,Before 2010,Low Yield
+West Bengal,PURULIA,2009,Autumn,Rice,162,134,0.83,East,,Low,Before 2010,Low Yield
+West Bengal,24 PARAGANAS NORTH,2009,Winter,Rice,127578,331194,2.6,East,,High,Before 2010,Low Yield
+West Bengal,PURULIA,2009,Rabi,Wheat,1652,2666,1.61,East,,Low,Before 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2010,Rabi,Arhar/Tur,10,1,0.1,South,,Low,After 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2010,Kharif,Arhar/Tur,689,349,0.51,South,,Low,After 2010,Low Yield
+Andhra Pradesh,KRISHNA,2010,Kharif,Arhar/Tur,4012,1809,0.45,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VIZIANAGARAM,2010,Kharif,Arhar/Tur,2460,1245,0.51,South,,Low,After 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2010,Rabi,Groundnut,19993,34068,1.7,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2010,Rabi,Maize,4565,41619,9.12,South,,Medium,After 2010,High Yield
+Andhra Pradesh,VISAKHAPATANAM,2010,Kharif,Onion,60,1192,19.87,South,,Low,After 2010,High Yield
+Andhra Pradesh,KURNOOL,2010,Kharif,Soyabean,130,221,1.7,South,,Low,After 2010,Low Yield
+Andhra Pradesh,GUNTUR,2010,Whole Year,Sunflower,24,30,1.25,South,,Low,After 2010,Low Yield
+Andhra Pradesh,KADAPA,2010,Rabi,Wheat,20,26,1.3,South,,Low,After 2010,Low Yield
+Assam,TINSUKIA,2010,Whole Year,Banana,1860,25510,13.72,East,,Medium,After 2010,High Yield
+Assam,BARPETA,2010,Rabi,Banana,1979,29697,15.01,East,,Medium,After 2010,High Yield
+Assam,BONGAIGAON,2010,Kharif,Cotton(lint),1,1,1,East,,Low,After 2010,Low Yield
+Assam,LAKHIMPUR,2010,Kharif,Cotton(lint),10,4,0.4,East,,Low,After 2010,Low Yield
+Assam,KARIMGANJ,2010,Rabi,Gram,5,2,0.4,East,,Low,After 2010,Low Yield
+Assam,BONGAIGAON,2010,Kharif,Jute,2153,24657,11.45,East,,Medium,After 2010,High Yield
+Assam,GOLAGHAT,2010,Kharif,Maize,174,94,0.54,East,,Low,After 2010,Low Yield
+Assam,NAGAON,2010,Whole Year,Onion,608,1314,2.16,East,,Low,After 2010,Low Yield
+Assam,JORHAT,2010,Whole Year,Onion,162,356,2.2,East,,Low,After 2010,Low Yield
+Assam,KOKRAJHAR,2010,Whole Year,Onion,335,938,2.8,East,,Low,After 2010,Low Yield
+Assam,SIVASAGAR,2010,Whole Year,Potato,1028,7536,7.33,East,,Low,After 2010,High Yield
+Assam,LAKHIMPUR,2010,Whole Year,Potato,4588,24417,5.32,East,,Medium,After 2010,High Yield
+Assam,DIMA HASAO,2010,Rabi,Rapeseed &Mustard,2886,918,0.32,East,,Low,After 2010,Low Yield
+Assam,HAILAKANDI,2010,Summer,Rice,4050,7574,1.87,East,,Low,After 2010,Low Yield
+Assam,KARIMGANJ,2010,Summer,Rice,5980,12175,2.04,East,,Medium,After 2010,Low Yield
+Assam,DHEMAJI,2010,Autumn,Rice,8915,6964,0.78,East,,Low,After 2010,Low Yield
+Assam,KARIMGANJ,2010,Whole Year,Sugarcane,285,8186,28.72,East,,Low,After 2010,High Yield
+Assam,CHIRANG,2010,Whole Year,Sugarcane,92,3330,36.2,East,,Low,After 2010,High Yield
+Assam,LAKHIMPUR,2010,Rabi,Wheat,83,45,0.54,East,,Low,After 2010,Low Yield
+Bihar,MUNGER,2010,Kharif,Arhar/Tur,187,312,1.67,East,,Low,After 2010,Low Yield
+Bihar,BEGUSARAI,2010,Rabi,Gram,15,14,0.93,East,,Low,After 2010,Low Yield
+Bihar,ROHTAS,2010,Kharif,Groundnut,35,36,1.03,East,,Low,After 2010,Low Yield
+Bihar,MADHEPURA,2010,Kharif,Jute,4892,22884,4.68,East,,Medium,After 2010,Low Yield
+Bihar,SHEIKHPURA,2010,Summer,Maize,50,193,3.86,East,,Low,After 2010,Low Yield
+Bihar,SIWAN,2010,Autumn,Maize,12324,21913,1.78,East,,Medium,After 2010,Low Yield
+Bihar,PURNIA,2010,Rabi,Maize,11530,19128,1.66,East,,Medium,After 2010,Low Yield
+Bihar,MUZAFFARPUR,2010,Autumn,Maize,1977,2716,1.37,East,,Low,After 2010,Low Yield
+Bihar,SITAMARHI,2010,Rabi,Maize,976,6169,6.32,East,,Low,After 2010,High Yield
+Bihar,BEGUSARAI,2010,Rabi,Maize,16654,59455,3.57,East,,High,After 2010,Low Yield
+Bihar,SUPAUL,2010,Summer,Maize,7406,42040,5.68,East,,Medium,After 2010,High Yield
+Bihar,MADHEPURA,2010,Rabi,Rapeseed &Mustard,1212,1410,1.16,East,,Low,After 2010,Low Yield
+Bihar,SAMASTIPUR,2010,Rabi,Rapeseed &Mustard,1674,2407,1.44,East,,Low,After 2010,Low Yield
+Bihar,PASHCHIM CHAMPARAN,2010,Rabi,Rapeseed &Mustard,16116,13312,0.83,East,,Medium,After 2010,Low Yield
+Bihar,GOPALGANJ,2010,Autumn,Rice,62233,62637,1.01,East,,High,After 2010,Low Yield
+Bihar,LAKHISARAI,2010,Rabi,Wheat,49743,87684,1.76,East,,High,After 2010,Low Yield
+Bihar,BUXAR,2010,Rabi,Wheat,82831,242903,2.93,East,,High,After 2010,Low Yield
+Bihar,BHOJPUR,2010,Rabi,Wheat,77138,200441,2.6,East,,High,After 2010,Low Yield
+Gujarat,NAVSARI,2010,Whole Year,Banana,100,10300,103,West,,Medium,After 2010,High Yield
+Gujarat,JUNAGADH,2010,Whole Year,Banana,100,4800,48,West,,Low,After 2010,High Yield
+Gujarat,BANAS KANTHA,2010,Rabi,Gram,900,1200,1.33,West,,Low,After 2010,Low Yield
+Gujarat,BANAS KANTHA,2010,Kharif,Groundnut,27300,36000,1.32,West,,Medium,After 2010,Low Yield
+Gujarat,AMRELI,2010,Summer,Groundnut,4000,7100,1.78,West,,Low,After 2010,Low Yield
+Gujarat,KHEDA,2010,Summer,Groundnut,200,300,1.5,West,,Low,After 2010,Low Yield
+Gujarat,SURENDRANAGAR,2010,Kharif,Groundnut,23600,43200,1.83,West,,Medium,After 2010,Low Yield
+Gujarat,KACHCHH,2010,Whole Year,Onion,1600,46300,28.94,West,,Medium,After 2010,High Yield
+Gujarat,KHEDA,2010,Kharif,Soyabean,500,400,0.8,West,,Low,After 2010,Low Yield
+Gujarat,JAMNAGAR,2010,Rabi,Wheat,60400,219900,3.64,West,,High,After 2010,Low Yield
+Haryana,ROHTAK,2010,Kharif,Arhar/Tur,6953,8000,1.15,North,,Low,After 2010,Low Yield
+Haryana,REWARI,2010,Rabi,Rapeseed &Mustard,62452,125000,2,North,,High,After 2010,Low Yield
+Haryana,MEWAT,2010,Kharif,Rice,6177,17000,2.75,North,,Medium,After 2010,Low Yield
+Haryana,PANCHKULA,2010,Kharif,Rice,9070,30000,3.31,North,,Medium,After 2010,Low Yield
+Haryana,SONIPAT,2010,Whole Year,Sugarcane,5733,50000,8.72,North,,Medium,After 2010,High Yield
+Haryana,PALWAL,2010,Rabi,Wheat,97589,449000,4.6,North,,High,After 2010,Low Yield
+Karnataka,BIDAR,2010,Kharif,Arhar/Tur,72728,65568,0.9,South,,High,After 2010,Low Yield
+Karnataka,HASSAN,2010,Kharif,Cotton(lint),106,234,2.21,South,,Low,After 2010,Low Yield
+Karnataka,BIJAPUR,2010,Kharif,Groundnut,32521,13183,0.41,South,,Medium,After 2010,Low Yield
+Karnataka,GADAG,2010,Rabi,Groundnut,10826,10141,0.94,South,,Medium,After 2010,Low Yield
+Karnataka,SHIMOGA,2010,Kharif,Groundnut,530,751,1.42,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2010,Kharif,Groundnut,37042,28233,0.76,South,,Medium,After 2010,Low Yield
+Karnataka,TUMKUR,2010,Rabi,Maize,518,1138,2.2,South,,Low,After 2010,Low Yield
+Karnataka,RAICHUR,2010,Summer,Maize,316,1075,3.4,South,,Low,After 2010,Low Yield
+Karnataka,DHARWAD,2010,Summer,Maize,780,2210,2.83,South,,Low,After 2010,Low Yield
+Karnataka,TUMKUR,2010,Summer,Maize,399,1062,2.66,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2010,Kharif,Maize,118380,429355,3.63,South,,High,After 2010,Low Yield
+Karnataka,BIJAPUR,2010,Kharif,Onion,8831,34925,3.95,South,,Medium,After 2010,Low Yield
+Karnataka,MANDYA,2010,Kharif,Potato,86,653,7.59,South,,Low,After 2010,High Yield
+Karnataka,BENGALURU URBAN,2010,Kharif,Potato,59,448,7.59,South,,Low,After 2010,High Yield
+Karnataka,DAVANGERE,2010,Rabi,Rapeseed &Mustard,16,5,0.31,South,,Low,After 2010,Low Yield
+Karnataka,KODAGU,2010,Summer,Rice,140,399,2.85,South,,Low,After 2010,Low Yield
+Karnataka,MYSORE,2010,Kharif,Rice,106382,337247,3.17,South,,High,After 2010,Low Yield
+Karnataka,DAKSHIN KANNAD,2010,Kharif,Rice,32408,80253,2.48,South,,High,After 2010,Low Yield
+Karnataka,HASSAN,2010,Summer,Rice,5170,13364,2.58,South,,Medium,After 2010,Low Yield
+Karnataka,YADGIR,2010,Summer,Rice,39552,81236,2.05,South,,High,After 2010,Low Yield
+Karnataka,CHAMARAJANAGAR,2010,Summer,Rice,2126,6635,3.12,South,,Low,After 2010,Low Yield
+Karnataka,YADGIR,2010,Whole Year,Sugarcane,135,13082,96.9,South,,Medium,After 2010,High Yield
+Karnataka,BIJAPUR,2010,Whole Year,Sugarcane,41377,3459117,83.6,South,,High,After 2010,High Yield
+Kerala,THRISSUR,2010,Winter,Rice,10863.98,26843.21,2.47,South,,Medium,After 2010,Low Yield
+Kerala,KOTTAYAM,2010,Winter,Rice,1536.12,3469.17,2.26,South,,Low,After 2010,Low Yield
+Kerala,WAYANAD,2010,Summer,Rice,1834.85,5266.37,2.87,South,,Low,After 2010,Low Yield
+Kerala,PALAKKAD,2010,Whole Year,Sugarcane,567.79,46783.71,82.4,South,,Medium,After 2010,High Yield
+Madhya Pradesh,PANNA,2010,Kharif,Arhar/Tur,11700,1926,0.16,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,INDORE,2010,Kharif,Arhar/Tur,580,219,0.38,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,ALIRAJPUR,2010,Kharif,Cotton(lint),5348,3381,0.63,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BETUL,2010,Kharif,Groundnut,5535,8068,1.46,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,JHABUA,2010,Kharif,Maize,67317,76417,1.14,Central,,High,After 2010,Low Yield
+Madhya Pradesh,RATLAM,2010,Whole Year,Onion,1340,42209,31.5,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,VIDISHA,2010,Whole Year,Onion,97,1043,10.75,Central,,Low,After 2010,High Yield
+Madhya Pradesh,NARSINGHPUR,2010,Whole Year,Potato,901,13766,15.28,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,SATNA,2010,Whole Year,Potato,3410,16264,4.77,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,ANUPPUR,2010,Kharif,Rice,97568,63043,0.65,Central,,High,After 2010,Low Yield
+Madhya Pradesh,NARSINGHPUR,2010,Kharif,Rice,12545,19469,1.55,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,SHAJAPUR,2010,Kharif,Rice,112,83,0.74,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,GWALIOR,2010,Whole Year,Sugarcane,1999,74780,37.41,Central,,High,After 2010,High Yield
+Madhya Pradesh,MANDLA,2010,Whole Year,Sugarcane,1277,31850,24.94,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,RAISEN,2010,Whole Year,Sugarcane,1472,24050,16.34,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,MORENA,2010,Rabi,Wheat,95981,221759,2.31,Central,,High,After 2010,Low Yield
+Maharashtra,JALNA,2010,Kharif,Arhar/Tur,53100,54000,1.02,West,,High,After 2010,Low Yield
+Maharashtra,HINGOLI,2010,Kharif,Cotton(lint),81900,133300,1.63,West,,High,After 2010,Low Yield
+Maharashtra,SANGLI,2010,Rabi,Gram,37200,34400,0.92,West,,Medium,After 2010,Low Yield
+Maharashtra,JALNA,2010,Rabi,Maize,2700,8100,3,West,,Low,After 2010,Low Yield
+Maharashtra,SINDHUDURG,2010,Rabi,Maize,300,900,3,West,,Low,After 2010,Low Yield
+Maharashtra,SATARA,2010,Kharif,Maize,12200,17200,1.41,West,,Medium,After 2010,Low Yield
+Maharashtra,NANDURBAR,2010,Kharif,Maize,28400,72000,2.54,West,,High,After 2010,Low Yield
+Maharashtra,AMRAVATI,2010,Kharif,Maize,1600,4000,2.5,West,,Low,After 2010,Low Yield
+Maharashtra,THANE,2010,Rabi,Maize,100,300,3,West,,Low,After 2010,Low Yield
+Maharashtra,SANGLI,2010,Rabi,Rapeseed &Mustard,400,200,0.5,West,,Low,After 2010,Low Yield
+Maharashtra,PARBHANI,2010,Kharif,Soyabean,107900,165200,1.53,West,,High,After 2010,Low Yield
+Maharashtra,BEED,2010,Kharif,Soyabean,70400,96600,1.37,West,,High,After 2010,Low Yield
+Maharashtra,BEED,2010,Kharif,Sugarcane,58800,3874900,65.9,West,,High,After 2010,High Yield
+Maharashtra,NANDED,2010,Kharif,Sugarcane,13700,827500,60.4,West,,High,After 2010,High Yield
+Odisha,JHARSUGUDA,2010,Autumn,Groundnut,420,315,0.75,East,,Low,After 2010,Low Yield
+Odisha,ANUGUL,2010,Summer,Maize,9,12.3,1.37,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2010,Autumn,Maize,17,20.5,1.21,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2010,Winter,Rapeseed &Mustard,1370,232.9,0.17,East,,Low,After 2010,Low Yield
+Odisha,BOUDH,2010,Autumn,Rice,7000,5000,0.71,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2010,Autumn,Rice,8000,8000,1,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2010,Winter,Rice,100000,166000,1.66,East,,High,After 2010,Low Yield
+Odisha,BARGARH,2010,Winter,Rice,177000,370000,2.09,East,,High,After 2010,Low Yield
+Odisha,KENDUJHAR,2010,Winter,Sugarcane,32,2380.8,74.4,East,,Low,After 2010,High Yield
+Punjab,S.A.S NAGAR,2010,Kharif,Arhar/Tur,200,200,1,North,,Low,After 2010,Low Yield
+Punjab,HOSHIARPUR,2010,Kharif,Maize,63000,241000,3.83,North,,High,After 2010,Low Yield
+Punjab,NAWANSHAHR,2010,Rabi,Wheat,74000,348000,4.7,North,,High,After 2010,Low Yield
+Punjab,BATHINDA,2010,Rabi,Wheat,253000,1166000,4.61,North,,High,After 2010,Low Yield
+Rajasthan,BHILWARA,2010,Kharif,Arhar/Tur,2,2,1,North,,Low,After 2010,Low Yield
+Rajasthan,SIKAR,2010,Kharif,Arhar/Tur,1,1,1,North,,Low,After 2010,Low Yield
+Rajasthan,JHUNJHUNU,2010,Kharif,Cotton(lint),15,6,0.4,North,,Low,After 2010,Low Yield
+Rajasthan,BARMER,2010,Rabi,Gram,1072,962,0.9,North,,Low,After 2010,Low Yield
+Rajasthan,SIKAR,2010,Rabi,Gram,84841,94121,1.11,North,,High,After 2010,Low Yield
+Rajasthan,UDAIPUR,2010,Kharif,Maize,179380,245463,1.37,North,,High,After 2010,Low Yield
+Rajasthan,JALORE,2010,Kharif,Maize,41,74,1.8,North,,Low,After 2010,Low Yield
+Rajasthan,BARMER,2010,Whole Year,Potato,1,1,1,North,,Low,After 2010,Low Yield
+Rajasthan,JODHPUR,2010,Rabi,Rapeseed &Mustard,78487,85521,1.09,North,,High,After 2010,Low Yield
+Rajasthan,PRATAPGARH,2010,Kharif,Soyabean,101124,136652,1.35,North,,High,After 2010,Low Yield
+Rajasthan,AJMER,2010,Whole Year,Sugarcane,18,1206,67,North,,Low,After 2010,High Yield
+Rajasthan,KARAULI,2010,Rabi,Wheat,86163,365854,4.25,North,,High,After 2010,Low Yield
+Tamil Nadu,THENI,2010,Kharif,Arhar/Tur,1560,2521,1.62,South,,Low,After 2010,Low Yield
+Tamil Nadu,VIRUDHUNAGAR,2010,Kharif,Cotton(lint),7904,14022,1.77,South,,Medium,After 2010,Low Yield
+Tamil Nadu,THE NILGIRIS,2010,Kharif,Cotton(lint),5,9,1.8,South,,Low,After 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2010,Rabi,Gram,66,31,0.47,South,,Low,After 2010,Low Yield
+Tamil Nadu,THIRUVARUR,2010,Kharif,Groundnut,1892,9537,5.04,South,,Low,After 2010,High Yield
+Tamil Nadu,RAMANATHAPURAM,2010,Kharif,Rice,131397,253999,1.93,South,,High,After 2010,Low Yield
+Tamil Nadu,DHARMAPURI,2010,Whole Year,Sugarcane,18351,1611784,87.83,South,,High,After 2010,High Yield
+Tamil Nadu,THANJAVUR,2010,Whole Year,Sugarcane,8817,1184908,134.39,South,,High,After 2010,High Yield
+Uttar Pradesh,HAMIRPUR,2010,Kharif,Arhar/Tur,19913,18004,0.9,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,GONDA,2010,Kharif,Arhar/Tur,6040,2426,0.4,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FIROZABAD,2010,Kharif,Arhar/Tur,1308,894,0.68,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BANDA,2010,Kharif,Arhar/Tur,21178,17082,0.81,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,KUSHI NAGAR,2010,Kharif,Cotton(lint),5,1,0.2,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2010,Rabi,Gram,494,440,0.89,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MORADABAD,2010,Rabi,Gram,25,22,0.88,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2010,Rabi,Gram,14,13,0.93,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2010,Kharif,Groundnut,806,796,0.99,North,,Low,After 2010,Low Yield
+Uttar Pradesh,ETAH,2010,Kharif,Groundnut,123,121,0.98,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FATEHPUR,2010,Kharif,Groundnut,333,329,0.99,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KASGANJ,2010,Summer,Maize,2502,3668,1.47,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AZAMGARH,2010,Rabi,Maize,2,6,3,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SITAPUR,2010,Rabi,Maize,7,21,3,North,,Low,After 2010,Low Yield
+Uttar Pradesh,GORAKHPUR,2010,Summer,Maize,263,385,1.46,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BIJNOR,2010,Kharif,Maize,4,5,1.25,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MAHOBA,2010,Rabi,Onion,34,626,18.41,North,,Low,After 2010,High Yield
+Uttar Pradesh,CHITRAKOOT,2010,Rabi,Onion,100,1840,18.4,North,,Low,After 2010,High Yield
+Uttar Pradesh,BUDAUN,2010,Rabi,Potato,15245,343317,22.52,North,,High,After 2010,High Yield
+Uttar Pradesh,AMROHA,2010,Rabi,Rapeseed &Mustard,2779,3007,1.08,North,,Low,After 2010,Low Yield
+Uttar Pradesh,LALITPUR,2010,Rabi,Rapeseed &Mustard,8609,5062,0.59,North,,Low,After 2010,Low Yield
+Uttar Pradesh,UNNAO,2010,Rabi,Rapeseed &Mustard,13430,12064,0.9,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,BARABANKI,2010,Rabi,Rapeseed &Mustard,15409,16041,1.04,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,SITAPUR,2010,Kharif,Rice,156947,310441,1.98,North,,High,After 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2010,Kharif,Rice,74827,168885,2.26,North,,High,After 2010,Low Yield
+Uttar Pradesh,CHANDAULI,2010,Kharif,Rice,98325,270984,2.76,North,,High,After 2010,Low Yield
+Uttar Pradesh,MEERUT,2010,Kharif,Sugarcane,129711,8560407,66,North,,High,After 2010,High Yield
+Uttar Pradesh,GHAZIABAD,2010,Kharif,Sugarcane,56546,3043758,53.83,North,,High,After 2010,High Yield
+Uttar Pradesh,SANT RAVIDAS NAGAR,2010,Kharif,Sugarcane,1084,57990,53.5,North,,High,After 2010,High Yield
+Uttar Pradesh,BULANDSHAHR,2010,Kharif,Sugarcane,52578,3026390,57.56,North,,High,After 2010,High Yield
+Uttar Pradesh,BAREILLY,2010,Kharif,Sugarcane,75026,4268979,56.9,North,,High,After 2010,High Yield
+Uttar Pradesh,BAHRAICH,2010,Rabi,Wheat,159722,463983,2.9,North,,High,After 2010,Low Yield
+Uttar Pradesh,MATHURA,2010,Rabi,Wheat,192631,722174,3.75,North,,High,After 2010,Low Yield
+Uttar Pradesh,SHAHJAHANPUR,2010,Rabi,Wheat,249556,898651,3.6,North,,High,After 2010,Low Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2010,Rabi,Wheat,159332,499984,3.14,North,,High,After 2010,Low Yield
+West Bengal,JALPAIGURI,2010,Rabi,Arhar/Tur,10,11,1.1,East,,Low,After 2010,Low Yield
+West Bengal,NADIA,2010,Rabi,Gram,6147,5241,0.85,East,,Low,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2010,Summer,Groundnut,123,185,1.5,East,,Low,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2010,Rabi,Groundnut,39,58,1.49,East,,Low,After 2010,Low Yield
+West Bengal,BANKURA,2010,Autumn,Maize,151,316,2.09,East,,Low,After 2010,Low Yield
+West Bengal,PURULIA,2010,Summer,Maize,258,391,1.52,East,,Low,After 2010,Low Yield
+West Bengal,24 PARAGANAS NORTH,2010,Autumn,Maize,9,23,2.56,East,,Low,After 2010,Low Yield
+West Bengal,COOCHBEHAR,2010,Summer,Maize,4391,26465,6.03,East,,Medium,After 2010,High Yield
+West Bengal,HOWRAH,2010,Rabi,Potato,8885,323929,36.46,East,,High,After 2010,High Yield
+West Bengal,24 PARAGANAS NORTH,2010,Whole Year,Sugarcane,824,66901,81.19,East,,High,After 2010,High Yield
+West Bengal,PURULIA,2010,Whole Year,Sugarcane,303,11541,38.09,East,,Medium,After 2010,High Yield
+West Bengal,24 PARAGANAS SOUTH,2010,Rabi,Wheat,2549,6519,2.56,East,,Low,After 2010,Low Yield
+Andhra Pradesh,KURNOOL,2011,Rabi,Arhar/Tur,760,201,0.26,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VIZIANAGARAM,2011,Kharif,Arhar/Tur,1401,743,0.53,South,,Low,After 2010,Low Yield
+Andhra Pradesh,KRISHNA,2011,Kharif,Cotton(lint),59845,122506,2.05,South,,High,After 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2011,Rabi,Gram,68483,38008,0.55,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2011,Kharif,Groundnut,14272,18154,1.27,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2011,Rabi,Maize,5320,41278,7.76,South,,Medium,After 2010,High Yield
+Andhra Pradesh,CHITTOOR,2011,Kharif,Rice,17342,55719,3.21,South,,High,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2011,Rabi,Rice,33764,113211,3.35,South,,High,After 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2011,Kharif,Rice,109505,166766,1.52,South,,High,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2011,Whole Year,Sunflower,1342,927,0.69,South,,Low,After 2010,Low Yield
+Andhra Pradesh,GUNTUR,2011,Whole Year,Sunflower,1,1,1,South,,Low,After 2010,Low Yield
+Andhra Pradesh,KADAPA,2011,Rabi,Wheat,17,22,1.29,South,,Low,After 2010,Low Yield
+Assam,CACHAR,2011,Kharif,Arhar/Tur,115,87,0.76,East,,Low,After 2010,Low Yield
+Assam,NAGAON,2011,Whole Year,Banana,2821,37399,13.26,East,,Medium,After 2010,High Yield
+Assam,NAGAON,2011,Rabi,Gram,99,43,0.43,East,,Low,After 2010,Low Yield
+Assam,DIMA HASAO,2011,Rabi,Gram,7,2,0.29,East,,Low,After 2010,Low Yield
+Assam,TINSUKIA,2011,Rabi,Gram,7,5,0.71,East,,Low,After 2010,Low Yield
+Assam,LAKHIMPUR,2011,Kharif,Jute,143,1062,7.43,East,,Low,After 2010,High Yield
+Assam,BONGAIGAON,2011,Rabi,Rapeseed &Mustard,7211,4978,0.69,East,,Low,After 2010,Low Yield
+Assam,KARBI ANGLONG,2011,Rabi,Rapeseed &Mustard,19337,8652,0.45,East,,Low,After 2010,Low Yield
+Assam,MARIGAON,2011,Winter,Rice,42745,80418,1.88,East,,High,After 2010,Low Yield
+Assam,KAMRUP METRO,2011,Winter,Rice,20500,40122,1.96,East,,Medium,After 2010,Low Yield
+Assam,BARPETA,2011,Summer,Rice,51708,174318,3.37,East,,High,After 2010,Low Yield
+Assam,TINSUKIA,2011,Winter,Rice,58355,106084,1.82,East,,High,After 2010,Low Yield
+Assam,MARIGAON,2011,Summer,Rice,43516,122715,2.82,East,,High,After 2010,Low Yield
+Assam,JORHAT,2011,Whole Year,Sugarcane,464,14809,31.92,East,,Medium,After 2010,High Yield
+Assam,CACHAR,2011,Rabi,Wheat,70,85,1.21,East,,Low,After 2010,Low Yield
+Assam,BONGAIGAON,2011,Rabi,Wheat,5125,6680,1.3,East,,Low,After 2010,Low Yield
+Assam,TINSUKIA,2011,Rabi,Wheat,34,41,1.21,East,,Low,After 2010,Low Yield
+Assam,KAMRUP METRO,2011,Rabi,Wheat,141,170,1.21,East,,Low,After 2010,Low Yield
+Assam,BARPETA,2011,Rabi,Wheat,6924,7634,1.1,East,,Low,After 2010,Low Yield
+Assam,LAKHIMPUR,2011,Rabi,Wheat,79,83,1.05,East,,Low,After 2010,Low Yield
+Assam,DHEMAJI,2011,Rabi,Wheat,397,203,0.51,East,,Low,After 2010,Low Yield
+Bihar,GOPALGANJ,2011,Kharif,Arhar/Tur,529,687,1.3,East,,Low,After 2010,Low Yield
+Bihar,SITAMARHI,2011,Rabi,Gram,17,22,1.29,East,,Low,After 2010,Low Yield
+Bihar,PURNIA,2011,Rabi,Gram,256,179,0.7,East,,Low,After 2010,Low Yield
+Bihar,NALANDA,2011,Rabi,Maize,1023,3274,3.2,East,,Low,After 2010,Low Yield
+Bihar,GOPALGANJ,2011,Autumn,Maize,6775,13228,1.95,East,,Medium,After 2010,Low Yield
+Bihar,SAMASTIPUR,2011,Rabi,Rapeseed &Mustard,7578,17740,2.34,East,,Medium,After 2010,Low Yield
+Bihar,MADHEPURA,2011,Summer,Rice,914,1495,1.64,East,,Low,After 2010,Low Yield
+Bihar,BEGUSARAI,2011,Summer,Rice,256,449,1.75,East,,Low,After 2010,Low Yield
+Bihar,MADHUBANI,2011,Summer,Rice,2067,3772,1.82,East,,Low,After 2010,Low Yield
+Bihar,PURBI CHAMPARAN,2011,Rabi,Sunflower,14,21,1.5,East,,Low,After 2010,Low Yield
+Bihar,KHAGARIA,2011,Rabi,Sunflower,936,1361,1.45,East,,Low,After 2010,Low Yield
+Bihar,BUXAR,2011,Rabi,Wheat,81678,248254,3.04,East,,High,After 2010,Low Yield
+Gujarat,SABAR KANTHA,2011,Kharif,Arhar/Tur,11000,12400,1.13,West,,Medium,After 2010,Low Yield
+Gujarat,NAVSARI,2011,Kharif,Arhar/Tur,3300,900,0.27,West,,Low,After 2010,Low Yield
+Gujarat,SURENDRANAGAR,2011,Kharif,Cotton(lint),477200,1714900,3.59,West,,High,After 2010,Low Yield
+Gujarat,BANAS KANTHA,2011,Rabi,Gram,300,400,1.33,West,,Low,After 2010,Low Yield
+Gujarat,VADODARA,2011,Rabi,Gram,3600,4100,1.14,West,,Low,After 2010,Low Yield
+Gujarat,AHMADABAD,2011,Kharif,Groundnut,200,300,1.5,West,,Low,After 2010,Low Yield
+Gujarat,ANAND,2011,Whole Year,Potato,4000,87300,21.82,West,,High,After 2010,High Yield
+Gujarat,ANAND,2011,Summer,Rice,2800,6300,2.25,West,,Low,After 2010,Low Yield
+Gujarat,JUNAGADH,2011,Whole Year,Sugarcane,12800,923000,72.11,West,,High,After 2010,High Yield
+Gujarat,NARMADA,2011,Whole Year,Sugarcane,10000,704000,70.4,West,,High,After 2010,High Yield
+Gujarat,MAHESANA,2011,Rabi,Wheat,73100,230400,3.15,West,,High,After 2010,Low Yield
+Gujarat,PORBANDAR,2011,Rabi,Wheat,25200,73100,2.9,West,,High,After 2010,Low Yield
+Haryana,MAHENDRAGARH,2011,Kharif,Arhar/Tur,93,100,1.08,North,,Low,After 2010,Low Yield
+Haryana,FATEHABAD,2011,Kharif,Groundnut,102,100,0.98,North,,Low,After 2010,Low Yield
+Haryana,KURUKSHETRA,2011,Kharif,Maize,844,3000,3.55,North,,Low,After 2010,Low Yield
+Haryana,KURUKSHETRA,2011,Whole Year,Onion,651,11800,18.13,North,,Medium,After 2010,High Yield
+Haryana,MAHENDRAGARH,2011,Whole Year,Onion,17,200,11.76,North,,Low,After 2010,High Yield
+Haryana,SIRSA,2011,Rabi,Wheat,299053,1602000,5.36,North,,High,After 2010,High Yield
+Haryana,REWARI,2011,Rabi,Wheat,48291,240000,4.97,North,,High,After 2010,Low Yield
+Karnataka,DHARWAD,2011,Kharif,Arhar/Tur,2897,1841,0.64,South,,Low,After 2010,Low Yield
+Karnataka,KODAGU,2011,Whole Year,Banana,1941,13760,7.09,South,,Medium,After 2010,High Yield
+Karnataka,BENGALURU URBAN,2011,Whole Year,Banana,281,7021,24.99,South,,Low,After 2010,High Yield
+Karnataka,HASSAN,2011,Rabi,Groundnut,210,203,0.97,South,,Low,After 2010,Low Yield
+Karnataka,CHITRADURGA,2011,Rabi,Groundnut,3440,3480,1.01,South,,Low,After 2010,Low Yield
+Karnataka,CHAMARAJANAGAR,2011,Rabi,Groundnut,16,13,0.81,South,,Low,After 2010,Low Yield
+Karnataka,BAGALKOT,2011,Rabi,Groundnut,22893,25946,1.13,South,,Medium,After 2010,Low Yield
+Karnataka,BIJAPUR,2011,Kharif,Groundnut,21544,6184,0.29,South,,Low,After 2010,Low Yield
+Karnataka,HAVERI,2011,Rabi,Maize,6870,24040,3.5,South,,Medium,After 2010,Low Yield
+Karnataka,GADAG,2011,Kharif,Maize,62334,131926,2.12,South,,High,After 2010,Low Yield
+Karnataka,GULBARGA,2011,Kharif,Potato,100,826,8.26,South,,Low,After 2010,High Yield
+Karnataka,GULBARGA,2011,Rabi,Rapeseed &Mustard,6,2,0.33,South,,Low,After 2010,Low Yield
+Karnataka,GADAG,2011,Kharif,Rice,1063,2933,2.76,South,,Low,After 2010,Low Yield
+Karnataka,RAICHUR,2011,Rabi,Sunflower,18367,4563,0.25,South,,Low,After 2010,Low Yield
+Karnataka,YADGIR,2011,Rabi,Sunflower,2662,577,0.22,South,,Low,After 2010,Low Yield
+Kerala,PATHANAMTHITTA,2011,Autumn,Rice,45.42,96.02,2.11,South,,Low,After 2010,Low Yield
+Kerala,ALAPPUZHA,2011,Autumn,Rice,9966.03,30522.44,3.06,South,,Medium,After 2010,Low Yield
+Kerala,KANNUR,2011,Autumn,Rice,2516.78,5093.77,2.02,South,,Low,After 2010,Low Yield
+Madhya Pradesh,UJJAIN,2011,Kharif,Arhar/Tur,1428,785,0.55,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,KATNI,2011,Kharif,Arhar/Tur,8070,3685,0.46,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,DHAR,2011,Whole Year,Banana,476,17850,37.5,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,PANNA,2011,Rabi,Gram,84957,84173,0.99,Central,,High,After 2010,Low Yield
+Madhya Pradesh,SINGRAULI,2011,Rabi,Gram,13326,8093,0.61,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BHOPAL,2011,Rabi,Gram,33026,49695,1.5,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,SATNA,2011,Rabi,Gram,72840,40202,0.55,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,JABALPUR,2011,Rabi,Gram,62474,81166,1.3,Central,,High,After 2010,Low Yield
+Madhya Pradesh,BALAGHAT,2011,Kharif,Groundnut,751,890,1.19,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BARWANI,2011,Kharif,Maize,35197,49728,1.41,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,JHABUA,2011,Kharif,Maize,68191,54624,0.8,Central,,High,After 2010,Low Yield
+Madhya Pradesh,SAGAR,2011,Whole Year,Onion,3563,65132,18.28,Central,,High,After 2010,High Yield
+Madhya Pradesh,BHIND,2011,Whole Year,Onion,127,677,5.33,Central,,Low,After 2010,High Yield
+Madhya Pradesh,DINDORI,2011,Whole Year,Potato,13,65,5,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BALAGHAT,2011,Whole Year,Potato,382,5694,14.91,Central,,Low,After 2010,High Yield
+Madhya Pradesh,JHABUA,2011,Whole Year,Potato,14,144,10.29,Central,,Low,After 2010,High Yield
+Madhya Pradesh,INDORE,2011,Whole Year,Potato,21930,311346,14.2,Central,,High,After 2010,High Yield
+Madhya Pradesh,RATLAM,2011,Rabi,Rapeseed &Mustard,5040,11292,2.24,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,HARDA,2011,Kharif,Rice,266,932,3.5,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BHIND,2011,Kharif,Soyabean,17,14,0.82,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BETUL,2011,Kharif,Soyabean,206858,262469,1.27,Central,,High,After 2010,Low Yield
+Madhya Pradesh,DINDORI,2011,Kharif,Soyabean,8901,4966,0.56,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,DEWAS,2011,Whole Year,Sugarcane,159,3330,20.94,Central,,Low,After 2010,High Yield
+Madhya Pradesh,NEEMUCH,2011,Rabi,Wheat,43071,132142,3.07,Central,,High,After 2010,Low Yield
+Maharashtra,BULDHANA,2011,Kharif,Cotton(lint),256900,321700,1.25,West,,High,After 2010,Low Yield
+Maharashtra,BHANDARA,2011,Rabi,Gram,8000,5600,0.7,West,,Low,After 2010,Low Yield
+Maharashtra,SATARA,2011,Kharif,Groundnut,42300,59500,1.41,West,,High,After 2010,Low Yield
+Maharashtra,SINDHUDURG,2011,Summer,Groundnut,2900,5900,2.03,West,,Low,After 2010,Low Yield
+Maharashtra,RAIGAD,2011,Rabi,Rapeseed &Mustard,100,40,0.4,West,,Low,After 2010,Low Yield
+Maharashtra,NAGPUR,2011,Rabi,Rapeseed &Mustard,500,200,0.4,West,,Low,After 2010,Low Yield
+Maharashtra,AHMEDNAGAR,2011,Kharif,Rice,7900,7800,0.99,West,,Low,After 2010,Low Yield
+Maharashtra,GADCHIROLI,2011,Kharif,Rice,152200,182300,1.2,West,,High,After 2010,Low Yield
+Maharashtra,WARDHA,2011,Whole Year,Sugarcane,3700,244300,66.03,West,,High,After 2010,High Yield
+Maharashtra,OSMANABAD,2011,Rabi,Sunflower,17600,12600,0.72,West,,Medium,After 2010,Low Yield
+Maharashtra,OSMANABAD,2011,Summer,Sunflower,300,200,0.67,West,,Low,After 2010,Low Yield
+Maharashtra,PARBHANI,2011,Kharif,Sunflower,2800,1600,0.57,West,,Low,After 2010,Low Yield
+Maharashtra,AKOLA,2011,Rabi,Wheat,16700,36600,2.19,West,,Medium,After 2010,Low Yield
+Odisha,SUNDARGARH,2011,Summer,Groundnut,510,959.3,1.88,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2011,Winter,Groundnut,63,74.9,1.19,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2011,Autumn,Maize,63634,149158.1,2.34,East,,High,After 2010,Low Yield
+Odisha,RAYAGADA,2011,Autumn,Maize,3877,4720.3,1.22,East,,Low,After 2010,Low Yield
+Odisha,GANJAM,2011,Winter,Maize,7,11.4,1.63,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2011,Winter,Rapeseed &Mustard,236,43,0.18,East,,Low,After 2010,Low Yield
+Odisha,PURI,2011,Winter,Rapeseed &Mustard,13,1.7,0.13,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2011,Winter,Rapeseed &Mustard,243,22.6,0.09,East,,Low,After 2010,Low Yield
+Punjab,PATIALA,2011,Kharif,Cotton(lint),1000,3000,3,North,,Low,After 2010,Low Yield
+Punjab,FARIDKOT,2011,Kharif,Cotton(lint),17000,52000,3.06,North,,High,After 2010,Low Yield
+Punjab,AMRITSAR,2011,Kharif,Maize,1000,6000,6,North,,Low,After 2010,High Yield
+Punjab,KAPURTHALA,2011,Kharif,Rice,118000,433000,3.67,North,,High,After 2010,Low Yield
+Punjab,JALANDHAR,2011,Whole Year,Sugarcane,9,599000,66555.56,North,,High,After 2010,High Yield
+Punjab,AMRITSAR,2011,Rabi,Wheat,190000,945000,4.97,North,,High,After 2010,Low Yield
+Punjab,MANSA,2011,Rabi,Wheat,170000,841000,4.95,North,,High,After 2010,Low Yield
+Tamil Nadu,THANJAVUR,2011,Whole Year,Arhar/Tur,30,26,0.87,South,,Low,After 2010,Low Yield
+Tamil Nadu,TIRUCHIRAPPALLI,2011,Whole Year,Banana,8767,483495,55.15,South,,High,After 2010,High Yield
+Tamil Nadu,TUTICORIN,2011,Whole Year,Banana,9586,621672,64.85,South,,High,After 2010,High Yield
+Tamil Nadu,VILLUPURAM,2011,Whole Year,Banana,1282,56016,43.69,South,,High,After 2010,High Yield
+Tamil Nadu,VELLORE,2011,Kharif,Cotton(lint),6995,13714,1.96,South,,Medium,After 2010,Low Yield
+Tamil Nadu,TIRUCHIRAPPALLI,2011,Kharif,Cotton(lint),14056,36772,2.62,South,,Medium,After 2010,Low Yield
+Tamil Nadu,KARUR,2011,Rabi,Cotton(lint),18,50,2.78,South,,Low,After 2010,Low Yield
+Tamil Nadu,MADURAI,2011,Rabi,Groundnut,1688,3676,2.18,South,,Low,After 2010,Low Yield
+Tamil Nadu,SALEM,2011,Rabi,Maize,12866,82507,6.41,South,,High,After 2010,High Yield
+Tamil Nadu,RAMANATHAPURAM,2011,Rabi,Maize,391,2600,6.65,South,,Low,After 2010,High Yield
+Tamil Nadu,ARIYALUR,2011,Whole Year,Onion,26,329,12.65,South,,Low,After 2010,High Yield
+Tamil Nadu,DHARMAPURI,2011,Whole Year,Onion,644,7634,11.85,South,,Low,After 2010,High Yield
+Tamil Nadu,TIRUNELVELI,2011,Kharif,Rice,86725,459399,5.3,South,,High,After 2010,High Yield
+Tamil Nadu,CUDDALORE,2011,Kharif,Rice,120983,248242,2.05,South,,High,After 2010,Low Yield
+Tamil Nadu,KANCHIPURAM,2011,Kharif,Rice,90419,395412,4.37,South,,High,After 2010,Low Yield
+Tamil Nadu,MADURAI,2011,Whole Year,Sunflower,184,331,1.8,South,,Low,After 2010,Low Yield
+Uttar Pradesh,JAUNPUR,2011,Kharif,Arhar/Tur,13236,12280,0.93,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,KHERI,2011,Kharif,Arhar/Tur,756,677,0.9,North,,Low,After 2010,Low Yield
+Uttar Pradesh,UNNAO,2011,Kharif,Arhar/Tur,2851,3202,1.12,North,,Low,After 2010,Low Yield
+Uttar Pradesh,PILIBHIT,2011,Kharif,Arhar/Tur,20,18,0.9,North,,Low,After 2010,Low Yield
+Uttar Pradesh,GORAKHPUR,2011,Summer,Banana,667,29141,43.69,North,,Medium,After 2010,High Yield
+Uttar Pradesh,DEORIA,2011,Rabi,Gram,126,136,1.08,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SANT RAVIDAS NAGAR,2011,Rabi,Gram,725,739,1.02,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MAINPURI,2011,Rabi,Gram,853,1327,1.56,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SONBHADRA,2011,Kharif,Maize,15902,13771,0.87,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,UNNAO,2011,Kharif,Maize,30832,31541,1.02,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,SHRAVASTI,2011,Summer,Maize,124,205,1.65,North,,Low,After 2010,Low Yield
+Uttar Pradesh,HAMIRPUR,2011,Kharif,Maize,6,7,1.17,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2011,Kharif,Maize,423,421,1,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MUZAFFARNAGAR,2011,Summer,Maize,15,25,1.67,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KHERI,2011,Summer,Maize,1316,2175,1.65,North,,Low,After 2010,Low Yield
+Uttar Pradesh,RAE BARELI,2011,Summer,Maize,1,2,2,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BASTI,2011,Rabi,Maize,22,53,2.41,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BAGHPAT,2011,Rabi,Onion,49,1121,22.88,North,,Low,After 2010,High Yield
+Uttar Pradesh,KANPUR DEHAT,2011,Summer,Onion,204,2312,11.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,GONDA,2011,Summer,Onion,581,5324,9.16,North,,Low,After 2010,High Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2011,Summer,Onion,221,2394,10.83,North,,Low,After 2010,High Yield
+Uttar Pradesh,CHANDAULI,2011,Summer,Onion,27,440,16.3,North,,Low,After 2010,High Yield
+Uttar Pradesh,RAMPUR,2011,Rabi,Potato,1992,52012,26.11,North,,High,After 2010,High Yield
+Uttar Pradesh,ETAWAH,2011,Rabi,Potato,13708,267265,19.5,North,,High,After 2010,High Yield
+Uttar Pradesh,JHANSI,2011,Rabi,Potato,642,14176,22.08,North,,Medium,After 2010,High Yield
+Uttar Pradesh,BANDA,2011,Rabi,Rapeseed &Mustard,2013,1015,0.5,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AGRA,2011,Rabi,Rapeseed &Mustard,53177,91051,1.71,North,,High,After 2010,Low Yield
+Uttar Pradesh,BIJNOR,2011,Rabi,Rapeseed &Mustard,2019,2302,1.14,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MAINPURI,2011,Summer,Rice,21,55,2.62,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2011,Kharif,Rice,159686,352427,2.21,North,,High,After 2010,Low Yield
+Uttar Pradesh,AMETHI,2011,Kharif,Rice,122203,272146,2.23,North,,High,After 2010,Low Yield
+Uttar Pradesh,BANDA,2011,Kharif,Soyabean,146,183,1.25,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2011,Kharif,Sugarcane,3737,209586,56.08,North,,High,After 2010,High Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2011,Rabi,Wheat,157619,537638,3.41,North,,High,After 2010,Low Yield
+Uttar Pradesh,SANT KABEER NAGAR,2011,Rabi,Wheat,91629,266457,2.91,North,,High,After 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2011,Rabi,Wheat,122856,486582,3.96,North,,High,After 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2011,Rabi,Wheat,118006,396146,3.36,North,,High,After 2010,Low Yield
+Uttar Pradesh,SITAPUR,2011,Rabi,Wheat,215859,682114,3.16,North,,High,After 2010,Low Yield
+Uttar Pradesh,JHANSI,2011,Rabi,Wheat,178532,558556,3.13,North,,High,After 2010,Low Yield
+West Bengal,BANKURA,2011,Kharif,Jute,24,450,18.75,East,,Low,After 2010,High Yield
+West Bengal,MALDAH,2011,Rabi,Maize,5463,13576,2.49,East,,Medium,After 2010,Low Yield
+West Bengal,BIRBHUM,2011,Autumn,Maize,154,242,1.57,East,,Low,After 2010,Low Yield
+West Bengal,PURULIA,2011,Summer,Maize,459,749,1.63,East,,Low,After 2010,Low Yield
+West Bengal,JALPAIGURI,2011,Rabi,Rapeseed &Mustard,10030,6516,0.65,East,,Low,After 2010,Low Yield
+West Bengal,MEDINIPUR EAST,2011,Rabi,Rapeseed &Mustard,7434,5422,0.73,East,,Low,After 2010,Low Yield
+West Bengal,MALDAH,2011,Winter,Rice,144564,386068,2.67,East,,High,After 2010,Low Yield
+West Bengal,BANKURA,2011,Whole Year,Sugarcane,12,2114,176.17,East,,Low,After 2010,High Yield
+West Bengal,MEDINIPUR WEST,2011,Kharif,Sunflower,430,740,1.72,East,,Low,After 2010,Low Yield
+West Bengal,COOCHBEHAR,2011,Rabi,Wheat,10652,23582,2.21,East,,Medium,After 2010,Low Yield
+West Bengal,DINAJPUR UTTAR,2011,Rabi,Wheat,36936,89166,2.41,East,,High,After 2010,Low Yield
+Andhra Pradesh,WEST GODAVARI,2012,Kharif,Cotton(lint),6425,21732,3.38,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2012,Kharif,Cotton(lint),9952,33661,3.38,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,SPSR NELLORE,2012,Rabi,Groundnut,6543,20179,3.08,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2012,Rabi,Groundnut,904,2197,2.43,South,,Low,After 2010,Low Yield
+Andhra Pradesh,KADAPA,2012,Rabi,Maize,2201,15596,7.09,South,,Medium,After 2010,High Yield
+Andhra Pradesh,SPSR NELLORE,2012,Kharif,Onion,71,1356,19.1,South,,Low,After 2010,High Yield
+Andhra Pradesh,CHITTOOR,2012,Rabi,Onion,193,2745,14.22,South,,Low,After 2010,High Yield
+Andhra Pradesh,CHITTOOR,2012,Kharif,Potato,240,3618,15.08,South,,Low,After 2010,High Yield
+Andhra Pradesh,KRISHNA,2012,Rabi,Rice,11365,42244,3.72,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,KADAPA,2012,Rabi,Soyabean,6,11,1.83,South,,Low,After 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2012,Kharif,Sunflower,6121,5197,0.85,South,,Low,After 2010,Low Yield
+Assam,DARRANG,2012,Kharif,Arhar/Tur,188,122,0.65,East,,Low,After 2010,Low Yield
+Assam,TINSUKIA,2012,Kharif,Arhar/Tur,96,80,0.83,East,,Low,After 2010,Low Yield
+Assam,JORHAT,2012,Whole Year,Banana,1967,30478,15.49,East,,Medium,After 2010,High Yield
+Assam,MARIGAON,2012,Whole Year,Banana,1953,31873,16.32,East,,Medium,After 2010,High Yield
+Assam,DARRANG,2012,Whole Year,Banana,1626,23788,14.63,East,,Medium,After 2010,High Yield
+Assam,KAMRUP METRO,2012,Kharif,Cotton(lint),2,1,0.5,East,,Low,After 2010,Low Yield
+Assam,BARPETA,2012,Rabi,Gram,99,47,0.47,East,,Low,After 2010,Low Yield
+Assam,TINSUKIA,2012,Kharif,Jute,9,77,8.56,East,,Low,After 2010,High Yield
+Assam,JORHAT,2012,Kharif,Jute,55,472,8.58,East,,Low,After 2010,High Yield
+Assam,BONGAIGAON,2012,Kharif,Maize,206,160,0.78,East,,Low,After 2010,Low Yield
+Assam,DHEMAJI,2012,Kharif,Maize,269,332,1.23,East,,Low,After 2010,Low Yield
+Assam,BARPETA,2012,Kharif,Maize,63,55,0.87,East,,Low,After 2010,Low Yield
+Assam,LAKHIMPUR,2012,Whole Year,Onion,215,633,2.94,East,,Low,After 2010,Low Yield
+Assam,UDALGURI,2012,Whole Year,Potato,6531,31688,4.85,East,,Medium,After 2010,Low Yield
+Assam,GOALPARA,2012,Rabi,Rapeseed &Mustard,5000,2433,0.49,East,,Low,After 2010,Low Yield
+Assam,KAMRUP,2012,Whole Year,Sugarcane,916,36472,39.82,East,,Medium,After 2010,High Yield
+Assam,BONGAIGAON,2012,Whole Year,Sugarcane,208,7407,35.61,East,,Low,After 2010,High Yield
+Assam,BARPETA,2012,Rabi,Wheat,6318,8969,1.42,East,,Low,After 2010,Low Yield
+Bihar,GAYA,2012,Kharif,Arhar/Tur,1057,1566,1.48,East,,Low,After 2010,Low Yield
+Bihar,NAWADA,2012,Kharif,Arhar/Tur,1085,1299,1.2,East,,Low,After 2010,Low Yield
+Bihar,GAYA,2012,Rabi,Gram,3973,8971,2.26,East,,Low,After 2010,Low Yield
+Bihar,SAMASTIPUR,2012,Rabi,Gram,19,27,1.42,East,,Low,After 2010,Low Yield
+Bihar,ARARIA,2012,Rabi,Gram,62,226,3.65,East,,Low,After 2010,Low Yield
+Bihar,ARWAL,2012,Kharif,Jute,4,9,2.25,East,,Low,After 2010,Low Yield
+Bihar,MADHEPURA,2012,Kharif,Jute,5022,11375,2.27,East,,Medium,After 2010,Low Yield
+Bihar,MUNGER,2012,Rabi,Maize,307,1050,3.42,East,,Low,After 2010,Low Yield
+Bihar,JAMUI,2012,Rabi,Maize,20,68,3.4,East,,Low,After 2010,Low Yield
+Bihar,NALANDA,2012,Summer,Maize,2352,13687,5.82,East,,Medium,After 2010,High Yield
+Bihar,ARARIA,2012,Summer,Maize,17530,67718,3.86,East,,High,After 2010,Low Yield
+Bihar,KHAGARIA,2012,Autumn,Maize,17666,36185,2.05,East,,Medium,After 2010,Low Yield
+Bihar,ARARIA,2012,Rabi,Rapeseed &Mustard,2301,2032,0.88,East,,Low,After 2010,Low Yield
+Bihar,ARWAL,2012,Rabi,Rapeseed &Mustard,335,353,1.05,East,,Low,After 2010,Low Yield
+Bihar,KAIMUR (BHABUA),2012,Rabi,Rapeseed &Mustard,1622,1645,1.01,East,,Low,After 2010,Low Yield
+Bihar,BANKA,2012,Winter,Rice,96359,291074,3.02,East,,High,After 2010,Low Yield
+Bihar,PURBI CHAMPARAN,2012,Winter,Rice,90111,162854,1.81,East,,High,After 2010,Low Yield
+Bihar,KHAGARIA,2012,Summer,Rice,91,209,2.3,East,,Low,After 2010,Low Yield
+Bihar,NAWADA,2012,Winter,Rice,64792,187882,2.9,East,,High,After 2010,Low Yield
+Bihar,DARBHANGA,2012,Summer,Rice,2292,4609,2.01,East,,Low,After 2010,Low Yield
+Bihar,JEHANABAD,2012,Winter,Rice,54368,207869,3.82,East,,High,After 2010,Low Yield
+Bihar,MUNGER,2012,Whole Year,Sugarcane,238,16453,69.13,East,,Medium,After 2010,High Yield
+Bihar,VAISHALI,2012,Whole Year,Sugarcane,398,30949,77.76,East,,Medium,After 2010,High Yield
+Bihar,PURNIA,2012,Whole Year,Sugarcane,31,1447,46.68,East,,Low,After 2010,High Yield
+Bihar,NAWADA,2012,Rabi,Sunflower,10,15,1.5,East,,Low,After 2010,Low Yield
+Bihar,SHEOHAR,2012,Rabi,Wheat,11232,34052,3.03,East,,Medium,After 2010,Low Yield
+Bihar,SIWAN,2012,Rabi,Wheat,94839,314201,3.31,East,,High,After 2010,Low Yield
+Gujarat,BHARUCH,2012,Kharif,Cotton(lint),118900,271700,2.29,West,,High,After 2010,Low Yield
+Gujarat,TAPI,2012,Kharif,Cotton(lint),8900,11200,1.26,West,,Medium,After 2010,Low Yield
+Gujarat,SURAT,2012,Kharif,Cotton(lint),3800,7900,2.08,West,,Low,After 2010,Low Yield
+Gujarat,VALSAD,2012,Rabi,Gram,2000,2000,1,West,,Low,After 2010,Low Yield
+Gujarat,VADODARA,2012,Rabi,Gram,1300,1300,1,West,,Low,After 2010,Low Yield
+Gujarat,DOHAD,2012,Rabi,Gram,48700,47200,0.97,West,,Medium,After 2010,Low Yield
+Gujarat,AMRELI,2012,Rabi,Gram,2300,2000,0.87,West,,Low,After 2010,Low Yield
+Gujarat,SURAT,2012,Kharif,Groundnut,800,1400,1.75,West,,Low,After 2010,Low Yield
+Gujarat,BANAS KANTHA,2012,Kharif,Groundnut,39500,44300,1.12,West,,Medium,After 2010,Low Yield
+Gujarat,DANG,2012,Kharif,Maize,3600,5900,1.64,West,,Low,After 2010,Low Yield
+Gujarat,PANCH MAHALS,2012,Whole Year,Potato,100,1100,11,West,,Low,After 2010,High Yield
+Gujarat,ANAND,2012,Summer,Rice,700,2200,3.14,West,,Low,After 2010,Low Yield
+Gujarat,AHMADABAD,2012,Kharif,Rice,107800,212600,1.97,West,,High,After 2010,Low Yield
+Gujarat,DOHAD,2012,Kharif,Soyabean,32600,25700,0.79,West,,Medium,After 2010,Low Yield
+Gujarat,VADODARA,2012,Whole Year,Sugarcane,7400,45200,6.11,West,,Medium,After 2010,High Yield
+Gujarat,PATAN,2012,Rabi,Wheat,39900,136200,3.41,West,,High,After 2010,Low Yield
+Haryana,JHAJJAR,2012,Rabi,Gram,619,1000,1.62,North,,Low,After 2010,Low Yield
+Haryana,AMBALA,2012,Whole Year,Potato,1817,43700,24.05,North,,Medium,After 2010,High Yield
+Haryana,JIND,2012,Whole Year,Sugarcane,3387,195000,57.57,North,,High,After 2010,High Yield
+Karnataka,HAVERI,2012,Kharif,Arhar/Tur,1973,1160,0.59,South,,Low,After 2010,Low Yield
+Karnataka,MYSORE,2012,Summer,Cotton(lint),67,186,2.78,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2012,Rabi,Groundnut,3076,5199,1.69,South,,Low,After 2010,Low Yield
+Karnataka,GULBARGA,2012,Kharif,Groundnut,1085,610,0.56,South,,Low,After 2010,Low Yield
+Karnataka,CHAMARAJANAGAR,2012,Kharif,Groundnut,6868,3419,0.5,South,,Low,After 2010,Low Yield
+Karnataka,CHITRADURGA,2012,Summer,Onion,141,800,5.67,South,,Low,After 2010,High Yield
+Karnataka,BELLARY,2012,Summer,Onion,216,1378,6.38,South,,Low,After 2010,High Yield
+Karnataka,GADAG,2012,Rabi,Onion,614,4019,6.55,South,,Low,After 2010,High Yield
+Karnataka,RAICHUR,2012,Rabi,Onion,124,812,6.55,South,,Low,After 2010,High Yield
+Karnataka,CHIKBALLAPUR,2012,Rabi,Potato,2548,26186,10.28,South,,Medium,After 2010,High Yield
+Karnataka,BENGALURU URBAN,2012,Summer,Rice,178,639,3.59,South,,Low,After 2010,Low Yield
+Karnataka,CHAMARAJANAGAR,2012,Rabi,Rice,5933,20646,3.48,South,,Medium,After 2010,Low Yield
+Karnataka,GULBARGA,2012,Rabi,Rice,1623,2277,1.4,South,,Low,After 2010,Low Yield
+Karnataka,YADGIR,2012,Kharif,Rice,48612,64608,1.33,South,,High,After 2010,Low Yield
+Karnataka,GULBARGA,2012,Rabi,Sunflower,19047,9934,0.52,South,,Low,After 2010,Low Yield
+Karnataka,MANDYA,2012,Kharif,Sunflower,8,4,0.5,South,,Low,After 2010,Low Yield
+Kerala,KOZHIKODE,2012,Summer,Rice,631,1443,2.29,South,,Low,After 2010,Low Yield
+Madhya Pradesh,SINGRAULI,2012,Whole Year,Banana,4,29,7.25,Central,,Low,After 2010,High Yield
+Madhya Pradesh,JHABUA,2012,Kharif,Cotton(lint),21977,26335,1.2,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,SEONI,2012,Rabi,Gram,46396,39520,0.85,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,BARWANI,2012,Kharif,Groundnut,9348,14330,1.53,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,VIDISHA,2012,Kharif,Groundnut,367,704,1.92,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,SAGAR,2012,Kharif,Maize,2971,6109,2.06,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,DAMOH,2012,Kharif,Maize,1789,4679,2.62,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,GWALIOR,2012,Kharif,Maize,64,127,1.98,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,HARDA,2012,Whole Year,Onion,135,3421,25.34,Central,,Low,After 2010,High Yield
+Madhya Pradesh,DHAR,2012,Whole Year,Potato,2732,32737,11.98,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,INDORE,2012,Kharif,Rice,4,4,1,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,CHHINDWARA,2012,Kharif,Rice,13938,38372,2.75,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,SEHORE,2012,Kharif,Rice,17300,45094,2.61,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,KATNI,2012,Kharif,Rice,100509,123295,1.23,Central,,High,After 2010,Low Yield
+Madhya Pradesh,ASHOKNAGAR,2012,Kharif,Soyabean,118835,247776,2.09,Central,,High,After 2010,Low Yield
+Madhya Pradesh,CHHINDWARA,2012,Whole Year,Sugarcane,5719,388310,67.9,Central,,High,After 2010,High Yield
+Madhya Pradesh,SHIVPURI,2012,Whole Year,Sugarcane,939,18850,20.07,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,BETUL,2012,Whole Year,Sugarcane,4035,227150,56.29,Central,,High,After 2010,High Yield
+Madhya Pradesh,BETUL,2012,Rabi,Wheat,117620,263370,2.24,Central,,High,After 2010,Low Yield
+Madhya Pradesh,DEWAS,2012,Rabi,Wheat,169544,550848,3.25,Central,,High,After 2010,Low Yield
+Madhya Pradesh,KHARGONE,2012,Rabi,Wheat,101916,290562,2.85,Central,,High,After 2010,Low Yield
+Maharashtra,GONDIA,2012,Rabi,Gram,4600,2600,0.57,West,,Low,After 2010,Low Yield
+Maharashtra,NANDED,2012,Kharif,Groundnut,100,100,1,West,,Low,After 2010,Low Yield
+Maharashtra,DHULE,2012,Kharif,Maize,61800,159700,2.58,West,,High,After 2010,Low Yield
+Maharashtra,GONDIA,2012,Kharif,Maize,100,100,1,West,,Low,After 2010,Low Yield
+Maharashtra,PARBHANI,2012,Rabi,Maize,400,200,0.5,West,,Low,After 2010,Low Yield
+Maharashtra,KOLHAPUR,2012,Summer,Rice,700,1800,2.57,West,,Low,After 2010,Low Yield
+Maharashtra,AMRAVATI,2012,Kharif,Rice,3800,1500,0.39,West,,Low,After 2010,Low Yield
+Maharashtra,YAVATMAL,2012,Kharif,Soyabean,236800,389100,1.64,West,,High,After 2010,Low Yield
+Maharashtra,BHANDARA,2012,Kharif,Soyabean,7100,5700,0.8,West,,Low,After 2010,Low Yield
+Maharashtra,KOLHAPUR,2012,Whole Year,Sugarcane,142000,13739100,96.75,West,,High,After 2010,High Yield
+Maharashtra,SATARA,2012,Kharif,Sunflower,400,100,0.25,West,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2012,Autumn,Groundnut,8,5.8,0.72,East,,Low,After 2010,Low Yield
+Odisha,GAJAPATI,2012,Autumn,Maize,11103,21253.5,1.91,East,,Medium,After 2010,Low Yield
+Odisha,PURI,2012,Summer,Maize,1,3.1,3.1,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2012,Autumn,Maize,7,6.4,0.91,East,,Low,After 2010,Low Yield
+Odisha,BHADRAK,2012,Winter,Potato,6,92.7,15.45,East,,Low,After 2010,High Yield
+Odisha,KENDUJHAR,2012,Winter,Potato,189,4661.5,24.66,East,,Low,After 2010,High Yield
+Odisha,GAJAPATI,2012,Summer,Rice,67000,1000,0.01,East,,Low,After 2010,Low Yield
+Odisha,MALKANGIRI,2012,Winter,Rice,85000,169000,1.99,East,,High,After 2010,Low Yield
+Odisha,KORAPUT,2012,Summer,Wheat,4,7.1,1.78,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2012,Summer,Wheat,1,1.7,1.7,East,,Low,After 2010,Low Yield
+Punjab,SANGRUR,2012,Kharif,Arhar/Tur,400,300,0.75,North,,Low,After 2010,Low Yield
+Punjab,MANSA,2012,Rabi,Gram,100,100,1,North,,Low,After 2010,Low Yield
+Punjab,PATIALA,2012,Whole Year,Sugarcane,2000,184000,92,North,,High,After 2010,High Yield
+Punjab,MANSA,2012,Rabi,Wheat,171000,759000,4.44,North,,High,After 2010,Low Yield
+Punjab,NAWANSHAHR,2012,Rabi,Wheat,80000,382000,4.78,North,,High,After 2010,Low Yield
+Tamil Nadu,ARIYALUR,2012,Kharif,Cotton(lint),8634,15664,1.81,South,,Medium,After 2010,Low Yield
+Tamil Nadu,SALEM,2012,Rabi,Gram,41,19,0.46,South,,Low,After 2010,Low Yield
+Tamil Nadu,PUDUKKOTTAI,2012,Kharif,Groundnut,12303,24197,1.97,South,,Medium,After 2010,Low Yield
+Tamil Nadu,NAGAPATTINAM,2012,Kharif,Groundnut,1730,4968,2.87,South,,Low,After 2010,Low Yield
+Tamil Nadu,VELLORE,2012,Kharif,Groundnut,38849,82495,2.12,South,,High,After 2010,Low Yield
+Tamil Nadu,ERODE,2012,Kharif,Maize,13955,64089,4.59,South,,High,After 2010,Low Yield
+Tamil Nadu,DINDIGUL,2012,Kharif,Maize,34325,119289,3.48,South,,High,After 2010,Low Yield
+Tamil Nadu,TIRUPPUR,2012,Kharif,Rice,245,604,2.47,South,,Low,After 2010,Low Yield
+Tamil Nadu,COIMBATORE,2012,Kharif,Rice,2156,7890,3.66,South,,Low,After 2010,Low Yield
+Tamil Nadu,DHARMAPURI,2012,Whole Year,Sugarcane,16102,1299947,80.73,South,,High,After 2010,High Yield
+Tamil Nadu,KANNIYAKUMARI,2012,Whole Year,Sugarcane,1,98,98,South,,Low,After 2010,High Yield
+Tamil Nadu,ERODE,2012,Kharif,Sunflower,52,56,1.08,South,,Low,After 2010,Low Yield
+Uttar Pradesh,ETAH,2012,Kharif,Arhar/Tur,1705,2261,1.33,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AMETHI,2012,Kharif,Arhar/Tur,3965,3556,0.9,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SAHARANPUR,2012,Kharif,Arhar/Tur,1,1,1,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SIDDHARTH NAGAR,2012,Kharif,Arhar/Tur,2080,1768,0.85,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BASTI,2012,Kharif,Arhar/Tur,3147,2675,0.85,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KUSHI NAGAR,2012,Summer,Banana,435,19424,44.65,North,,Medium,After 2010,High Yield
+Uttar Pradesh,KHERI,2012,Summer,Banana,49,2188,44.65,North,,Low,After 2010,High Yield
+Uttar Pradesh,MAINPURI,2012,Rabi,Gram,921,1660,1.8,North,,Low,After 2010,Low Yield
+Uttar Pradesh,DEORIA,2012,Kharif,Groundnut,1758,2811,1.6,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2012,Kharif,Groundnut,2434,2417,0.99,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BASTI,2012,Kharif,Groundnut,1,1,1,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SONBHADRA,2012,Kharif,Groundnut,373,685,1.84,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BARABANKI,2012,Kharif,Maize,3464,2186,0.63,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2012,Rabi,Maize,5,16,3.2,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AZAMGARH,2012,Kharif,Maize,6550,11705,1.79,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,LUCKNOW,2012,Summer,Maize,130,240,1.85,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2012,Summer,Maize,148,273,1.84,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FIROZABAD,2012,Rabi,Onion,52,1196,23,North,,Low,After 2010,High Yield
+Uttar Pradesh,JHANSI,2012,Summer,Onion,27,294,10.89,North,,Low,After 2010,High Yield
+Uttar Pradesh,HAMIRPUR,2012,Summer,Onion,16,174,10.88,North,,Low,After 2010,High Yield
+Uttar Pradesh,MAHARAJGANJ,2012,Summer,Onion,285,3101,10.88,North,,Low,After 2010,High Yield
+Uttar Pradesh,KAUSHAMBI,2012,Summer,Onion,106,1153,10.88,North,,Low,After 2010,High Yield
+Uttar Pradesh,BANDA,2012,Rabi,Onion,185,4256,23.01,North,,Low,After 2010,High Yield
+Uttar Pradesh,BIJNOR,2012,Summer,Onion,9,98,10.89,North,,Low,After 2010,High Yield
+Uttar Pradesh,SANT KABEER NAGAR,2012,Rabi,Potato,1932,47048,24.35,North,,Medium,After 2010,High Yield
+Uttar Pradesh,CHANDAULI,2012,Rabi,Potato,486,8643,17.78,North,,Low,After 2010,High Yield
+Uttar Pradesh,AMROHA,2012,Rabi,Potato,3029,40337,13.32,North,,Medium,After 2010,High Yield
+Uttar Pradesh,BAGHPAT,2012,Rabi,Potato,249,5559,22.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,HAPUR,2012,Rabi,Rapeseed &Mustard,1906,2520,1.32,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FAIZABAD,2012,Rabi,Rapeseed &Mustard,3977,2945,0.74,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MAU,2012,Kharif,Rice,84412,180557,2.14,North,,High,After 2010,Low Yield
+Uttar Pradesh,ALIGARH,2012,Kharif,Rice,85311,209609,2.46,North,,High,After 2010,Low Yield
+Uttar Pradesh,MAHARAJGANJ,2012,Summer,Rice,20,49,2.45,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SAHARANPUR,2012,Kharif,Rice,54042,141428,2.62,North,,High,After 2010,Low Yield
+Uttar Pradesh,RAMPUR,2012,Kharif,Soyabean,102,144,1.41,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AZAMGARH,2012,Kharif,Sugarcane,19099,1109652,58.1,North,,High,After 2010,High Yield
+Uttar Pradesh,SHAHJAHANPUR,2012,Kharif,Sugarcane,46086,2829680,61.4,North,,High,After 2010,High Yield
+Uttar Pradesh,VARANASI,2012,Kharif,Sugarcane,4163,214578,51.54,North,,High,After 2010,High Yield
+Uttar Pradesh,BANDA,2012,Kharif,Sugarcane,481,17871,37.15,North,,Medium,After 2010,High Yield
+West Bengal,NADIA,2012,Rabi,Gram,7127,6505,0.91,East,,Low,After 2010,Low Yield
+West Bengal,COOCHBEHAR,2012,Autumn,Groundnut,325,157,0.48,East,,Low,After 2010,Low Yield
+West Bengal,NADIA,2012,Summer,Groundnut,3502,9856,2.81,East,,Low,After 2010,Low Yield
+West Bengal,HOWRAH,2012,Kharif,Jute,2369,43188,18.23,East,,Medium,After 2010,High Yield
+West Bengal,PURULIA,2012,Summer,Maize,290,476,1.64,East,,Low,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2012,Summer,Rice,114063,392066,3.44,East,,High,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2012,Winter,Rice,226641,554681,2.45,East,,High,After 2010,Low Yield
+West Bengal,DARJEELING,2012,Summer,Rice,1630,3677,2.26,East,,Low,After 2010,Low Yield
+West Bengal,DARJEELING,2012,Autumn,Rice,3478,4977,1.43,East,,Low,After 2010,Low Yield
+West Bengal,MALDAH,2012,Whole Year,Sugarcane,2070,216455,104.57,East,,High,After 2010,High Yield
+Andhra Pradesh,VISAKHAPATANAM,2013,Kharif,Arhar/Tur,1806,619,0.34,South,,Low,After 2010,Low Yield
+Andhra Pradesh,SPSR NELLORE,2013,Rabi,Gram,7429,9680,1.3,South,,Low,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2013,Rabi,Maize,1303,9713,7.45,South,,Low,After 2010,High Yield
+Andhra Pradesh,CHITTOOR,2013,Kharif,Maize,1905,7683,4.03,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VIZIANAGARAM,2013,Kharif,Maize,13410,40418,3.01,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2013,Rabi,Maize,7777,57970,7.45,South,,High,After 2010,High Yield
+Andhra Pradesh,KRISHNA,2013,Rabi,Maize,25554,197149,7.71,South,,High,After 2010,High Yield
+Andhra Pradesh,GUNTUR,2013,Rabi,Soyabean,54,87,1.61,South,,Low,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2013,Kharif,Soyabean,11,18,1.64,South,,Low,After 2010,Low Yield
+Andhra Pradesh,ANANTAPUR,2013,Kharif,Sunflower,8109,6698,0.83,South,,Low,After 2010,Low Yield
+Assam,MARIGAON,2013,Kharif,Arhar/Tur,127,109,0.86,East,,Low,After 2010,Low Yield
+Assam,MARIGAON,2013,Whole Year,Banana,2010,39860,19.83,East,,Medium,After 2010,High Yield
+Assam,NALBARI,2013,Whole Year,Banana,1280,20448,15.98,East,,Medium,After 2010,High Yield
+Assam,HAILAKANDI,2013,Whole Year,Banana,1820,20783,11.42,East,,Medium,After 2010,High Yield
+Assam,HAILAKANDI,2013,Kharif,Cotton(lint),20,8,0.4,East,,Low,After 2010,Low Yield
+Assam,GOLAGHAT,2013,Kharif,Cotton(lint),13,5,0.38,East,,Low,After 2010,Low Yield
+Assam,BAKSA,2013,Rabi,Gram,80,40,0.5,East,,Low,After 2010,Low Yield
+Assam,MARIGAON,2013,Rabi,Gram,34,16,0.47,East,,Low,After 2010,Low Yield
+Assam,DARRANG,2013,Rabi,Gram,15,11,0.73,East,,Low,After 2010,Low Yield
+Assam,UDALGURI,2013,Kharif,Jute,3809,42249,11.09,East,,Medium,After 2010,High Yield
+Assam,DHUBRI,2013,Kharif,Jute,13800,140340,10.17,East,,High,After 2010,High Yield
+Assam,KAMRUP METRO,2013,Kharif,Jute,46,473,10.28,East,,Low,After 2010,High Yield
+Assam,DARRANG,2013,Kharif,Maize,1647,9882,6,East,,Low,After 2010,High Yield
+Assam,KAMRUP,2013,Kharif,Maize,245,889,3.63,East,,Low,After 2010,Low Yield
+Assam,KOKRAJHAR,2013,Kharif,Maize,930,2753,2.96,East,,Low,After 2010,Low Yield
+Assam,LAKHIMPUR,2013,Kharif,Maize,165,565,3.42,East,,Low,After 2010,Low Yield
+Assam,NALBARI,2013,Whole Year,Onion,170,788,4.64,East,,Low,After 2010,Low Yield
+Assam,KOKRAJHAR,2013,Whole Year,Onion,443,1304,2.94,East,,Low,After 2010,Low Yield
+Assam,KARIMGANJ,2013,Whole Year,Potato,2265,10351,4.57,East,,Medium,After 2010,Low Yield
+Assam,DIMA HASAO,2013,Whole Year,Potato,1929,13788,7.15,East,,Medium,After 2010,High Yield
+Assam,DIMA HASAO,2013,Rabi,Rapeseed &Mustard,4136,1274,0.31,East,,Low,After 2010,Low Yield
+Assam,CHIRANG,2013,Winter,Rice,35250,58207,1.65,East,,High,After 2010,Low Yield
+Assam,GOLAGHAT,2013,Autumn,Rice,1915,4432,2.31,East,,Low,After 2010,Low Yield
+Assam,BAKSA,2013,Summer,Rice,2750,5885,2.14,East,,Low,After 2010,Low Yield
+Assam,UDALGURI,2013,Rabi,Wheat,1045,1490,1.43,East,,Low,After 2010,Low Yield
+Bihar,BEGUSARAI,2013,Kharif,Arhar/Tur,576,582,1.01,East,,Low,After 2010,Low Yield
+Bihar,BUXAR,2013,Kharif,Arhar/Tur,403,965,2.39,East,,Low,After 2010,Low Yield
+Bihar,MADHUBANI,2013,Rabi,Gram,32,37,1.16,East,,Low,After 2010,Low Yield
+Bihar,ARARIA,2013,Kharif,Jute,21231,159822,7.53,East,,High,After 2010,High Yield
+Bihar,MADHEPURA,2013,Rabi,Maize,18702,108546,5.8,East,,High,After 2010,High Yield
+Bihar,GOPALGANJ,2013,Rabi,Maize,4578,12425,2.71,East,,Medium,After 2010,Low Yield
+Bihar,JEHANABAD,2013,Autumn,Maize,1115,3069,2.75,East,,Low,After 2010,Low Yield
+Bihar,SITAMARHI,2013,Autumn,Maize,684,1672,2.44,East,,Low,After 2010,Low Yield
+Bihar,MUNGER,2013,Autumn,Maize,2017,3284,1.63,East,,Low,After 2010,Low Yield
+Bihar,KAIMUR (BHABUA),2013,Rabi,Rapeseed &Mustard,1747,1700,0.97,East,,Low,After 2010,Low Yield
+Bihar,PURNIA,2013,Rabi,Rapeseed &Mustard,991,1068,1.08,East,,Low,After 2010,Low Yield
+Bihar,MUNGER,2013,Rabi,Rapeseed &Mustard,502,721,1.44,East,,Low,After 2010,Low Yield
+Bihar,AURANGABAD,2013,Winter,Rice,139722,514563,3.68,East,,High,After 2010,Low Yield
+Bihar,KISHANGANJ,2013,Winter,Rice,69208,170130,2.46,East,,High,After 2010,Low Yield
+Bihar,BEGUSARAI,2013,Whole Year,Sugarcane,1394,100907,72.39,East,,High,After 2010,High Yield
+Bihar,KATIHAR,2013,Rabi,Wheat,36617,116900,3.19,East,,High,After 2010,Low Yield
+Karnataka,SHIMOGA,2013,Kharif,Cotton(lint),738,1905,2.58,South,,Low,After 2010,Low Yield
+Karnataka,MYSORE,2013,Rabi,Gram,786,421,0.54,South,,Low,After 2010,Low Yield
+Karnataka,CHAMARAJANAGAR,2013,Rabi,Maize,1458,4165,2.86,South,,Low,After 2010,Low Yield
+Karnataka,BANGALORE RURAL,2013,Summer,Maize,78,253,3.24,South,,Low,After 2010,Low Yield
+Karnataka,BENGALURU URBAN,2013,Summer,Maize,160,519,3.24,South,,Low,After 2010,Low Yield
+Karnataka,MYSORE,2013,Kharif,Onion,2,13,6.5,South,,Low,After 2010,High Yield
+Karnataka,BELGAUM,2013,Summer,Onion,2,16,8,South,,Low,After 2010,High Yield
+Karnataka,CHIKMAGALUR,2013,Kharif,Onion,5352,34538,6.45,South,,Medium,After 2010,High Yield
+Karnataka,MANDYA,2013,Kharif,Onion,55,364,6.62,South,,Low,After 2010,High Yield
+Karnataka,DHARWAD,2013,Kharif,Potato,1157,7612,6.58,South,,Low,After 2010,High Yield
+Karnataka,BIDAR,2013,Kharif,Potato,49,322,6.57,South,,Low,After 2010,High Yield
+Karnataka,BELGAUM,2013,Kharif,Rice,58597,123581,2.11,South,,High,After 2010,Low Yield
+Karnataka,BANGALORE RURAL,2013,Whole Year,Sugarcane,1,89,89,South,,Low,After 2010,High Yield
+Karnataka,BAGALKOT,2013,Whole Year,Sugarcane,86942,9002844,103.55,South,,High,After 2010,High Yield
+Karnataka,CHAMARAJANAGAR,2013,Summer,Sunflower,70,70,1,South,,Low,After 2010,Low Yield
+Karnataka,TUMKUR,2013,Summer,Sunflower,3,3,1,South,,Low,After 2010,Low Yield
+Karnataka,CHIKMAGALUR,2013,Kharif,Sunflower,4059,1747,0.43,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2013,Kharif,Sunflower,3335,1996,0.6,South,,Low,After 2010,Low Yield
+Karnataka,SHIMOGA,2013,Rabi,Sunflower,436,1004,2.3,South,,Low,After 2010,Low Yield
+Kerala,WAYANAD,2013,Whole Year,Arhar/Tur,48,72,1.5,South,,Low,After 2010,Low Yield
+Kerala,MALAPPURAM,2013,Winter,Rice,5630,12813,2.28,South,,Medium,After 2010,Low Yield
+Kerala,WAYANAD,2013,Winter,Rice,9959,26693,2.68,South,,Medium,After 2010,Low Yield
+Madhya Pradesh,HARDA,2013,Kharif,Arhar/Tur,554,566,1.02,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,CHHINDWARA,2013,Kharif,Cotton(lint),34093,38227,1.12,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,VIDISHA,2013,Rabi,Gram,197217,108151,0.55,Central,,High,After 2010,Low Yield
+Madhya Pradesh,HARDA,2013,Rabi,Gram,29059,27331,0.94,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,ASHOKNAGAR,2013,Kharif,Groundnut,420,651,1.55,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,HARDA,2013,Kharif,Groundnut,2,1,0.5,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,BURHANPUR,2013,Kharif,Maize,9176,41007,4.47,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,UJJAIN,2013,Kharif,Maize,6610,5325,0.81,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,RAJGARH,2013,Whole Year,Potato,1057,14738,13.94,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,BHIND,2013,Whole Year,Potato,803,8971,11.17,Central,,Low,After 2010,High Yield
+Madhya Pradesh,JABALPUR,2013,Whole Year,Potato,229,3254,14.21,Central,,Low,After 2010,High Yield
+Madhya Pradesh,SHEOPUR,2013,Whole Year,Potato,17,113,6.65,Central,,Low,After 2010,High Yield
+Madhya Pradesh,AGAR MALWA,2013,Whole Year,Potato,795,10679,13.43,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,MANDLA,2013,Rabi,Rapeseed &Mustard,15995,13226,0.83,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,DAMOH,2013,Rabi,Rapeseed &Mustard,613,285,0.46,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,JABALPUR,2013,Rabi,Rapeseed &Mustard,3680,3235,0.88,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,HARDA,2013,Kharif,Rice,859,1257,1.46,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,NARSINGHPUR,2013,Kharif,Rice,18364,24989,1.36,Central,,Medium,After 2010,Low Yield
+Madhya Pradesh,GUNA,2013,Kharif,Soyabean,247130,148366,0.6,Central,,High,After 2010,Low Yield
+Madhya Pradesh,ALIRAJPUR,2013,Kharif,Soyabean,16990,8793,0.52,Central,,Low,After 2010,Low Yield
+Madhya Pradesh,RAJGARH,2013,Kharif,Soyabean,342419,197576,0.58,Central,,High,After 2010,Low Yield
+Madhya Pradesh,KATNI,2013,Whole Year,Sugarcane,51,2150,42.16,Central,,Low,After 2010,High Yield
+Madhya Pradesh,NARSINGHPUR,2013,Whole Year,Sugarcane,24258,1205590,49.7,Central,,High,After 2010,High Yield
+Madhya Pradesh,KHANDWA,2013,Whole Year,Sugarcane,195,9850,50.51,Central,,Low,After 2010,High Yield
+Madhya Pradesh,HARDA,2013,Whole Year,Sugarcane,399,14770,37.02,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,BALAGHAT,2013,Whole Year,Sugarcane,912,48610,53.3,Central,,Medium,After 2010,High Yield
+Madhya Pradesh,BHOPAL,2013,Rabi,Wheat,84996,317551,3.74,Central,,High,After 2010,Low Yield
+Madhya Pradesh,DINDORI,2013,Rabi,Wheat,32144,51839,1.61,Central,,High,After 2010,Low Yield
+Madhya Pradesh,CHHATARPUR,2013,Rabi,Wheat,192585,434619,2.26,Central,,High,After 2010,Low Yield
+Madhya Pradesh,HARDA,2013,Rabi,Wheat,148321,470771,3.17,Central,,High,After 2010,Low Yield
+Maharashtra,BULDHANA,2013,Kharif,Cotton(lint),227900,639600,2.81,West,,High,After 2010,Low Yield
+Maharashtra,AURANGABAD,2013,Kharif,Cotton(lint),422600,1036100,2.45,West,,High,After 2010,Low Yield
+Maharashtra,THANE,2013,Rabi,Gram,3300,3900,1.18,West,,Low,After 2010,Low Yield
+Maharashtra,YAVATMAL,2013,Summer,Groundnut,10000,12500,1.25,West,,Medium,After 2010,Low Yield
+Maharashtra,LATUR,2013,Summer,Groundnut,3300,4800,1.45,West,,Low,After 2010,Low Yield
+Maharashtra,JALNA,2013,Summer,Maize,2300,1200,0.52,West,,Low,After 2010,Low Yield
+Maharashtra,SATARA,2013,Rabi,Maize,11700,34100,2.91,West,,Medium,After 2010,Low Yield
+Maharashtra,PUNE,2013,Rabi,Maize,19000,57000,3,West,,High,After 2010,Low Yield
+Maharashtra,GADCHIROLI,2013,Summer,Rice,3000,6400,2.13,West,,Low,After 2010,Low Yield
+Maharashtra,NANDURBAR,2013,Kharif,Rice,22500,20300,0.9,West,,Medium,After 2010,Low Yield
+Maharashtra,SANGLI,2013,Kharif,Soyabean,77100,159600,2.07,West,,High,After 2010,Low Yield
+Maharashtra,JALNA,2013,Kharif,Soyabean,74600,123600,1.66,West,,High,After 2010,Low Yield
+Maharashtra,WARDHA,2013,Kharif,Soyabean,185600,121700,0.66,West,,High,After 2010,Low Yield
+Maharashtra,SOLAPUR,2013,Rabi,Sunflower,13000,10000,0.77,West,,Low,After 2010,Low Yield
+Maharashtra,LATUR,2013,Summer,Sunflower,200,200,1,West,,Low,After 2010,Low Yield
+Maharashtra,AMRAVATI,2013,Kharif,Sunflower,100,100,1,West,,Low,After 2010,Low Yield
+Odisha,BARGARH,2013,Autumn,Groundnut,13134,14605,1.11,East,,Medium,After 2010,Low Yield
+Odisha,MAYURBHANJ,2013,Summer,Groundnut,2208,3062.5,1.39,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2013,Autumn,Maize,35,28.1,0.8,East,,Low,After 2010,Low Yield
+Odisha,GAJAPATI,2013,Autumn,Maize,11836,13520.5,1.14,East,,Medium,After 2010,Low Yield
+Odisha,SONEPUR,2013,Autumn,Maize,17,16.7,0.98,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2013,Autumn,Maize,100,171.4,1.71,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2013,Autumn,Maize,564,686.6,1.22,East,,Low,After 2010,Low Yield
+Odisha,ANUGUL,2013,Winter,Rapeseed &Mustard,446,63.3,0.14,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2013,Summer,Rice,4000,12000,3,East,,Medium,After 2010,Low Yield
+Odisha,BOUDH,2013,Summer,Rice,2000,4000,2,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2013,Autumn,Rice,44000,50000,1.14,East,,Medium,After 2010,Low Yield
+Odisha,JAJAPUR,2013,Summer,Rice,2000,6000,3,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2013,Autumn,Rice,16000,28000,1.75,East,,Medium,After 2010,Low Yield
+Odisha,ANUGUL,2013,Autumn,Rice,13000,16000,1.23,East,,Medium,After 2010,Low Yield
+Odisha,GAJAPATI,2013,Winter,Sugarcane,65,4342,66.8,East,,Low,After 2010,High Yield
+Odisha,JAJAPUR,2013,Summer,Wheat,13,17.1,1.32,East,,Low,After 2010,Low Yield
+Punjab,FIROZEPUR,2013,Kharif,Cotton(lint),1000,3000,3,North,,Low,After 2010,Low Yield
+Punjab,SANGRUR,2013,Rabi,Gram,2000,2500,1.25,North,,Low,After 2010,Low Yield
+Punjab,PATIALA,2013,Rabi,Rapeseed &Mustard,1000,1400,1.4,North,,Low,After 2010,Low Yield
+Punjab,NAWANSHAHR,2013,Kharif,Rice,56000,202000,3.61,North,,High,After 2010,Low Yield
+Punjab,KAPURTHALA,2013,Kharif,Rice,117000,451000,3.85,North,,High,After 2010,Low Yield
+Punjab,PATHANKOT,2013,Whole Year,Sugarcane,4000,234000,58.5,North,,High,After 2010,High Yield
+Punjab,HOSHIARPUR,2013,Whole Year,Sugarcane,21000,1481000,70.52,North,,High,After 2010,High Yield
+Punjab,KAPURTHALA,2013,Rabi,Wheat,111000,548000,4.94,North,,High,After 2010,Low Yield
+Tamil Nadu,TUTICORIN,2013,Whole Year,Arhar/Tur,132,128,0.97,South,,Low,After 2010,Low Yield
+Tamil Nadu,PUDUKKOTTAI,2013,Whole Year,Arhar/Tur,383,155,0.4,South,,Low,After 2010,Low Yield
+Tamil Nadu,KANCHIPURAM,2013,Whole Year,Arhar/Tur,138,133,0.96,South,,Low,After 2010,Low Yield
+Tamil Nadu,RAMANATHAPURAM,2013,Whole Year,Banana,155,6438,41.54,South,,Low,After 2010,High Yield
+Tamil Nadu,TIRUPPUR,2013,Kharif,Cotton(lint),137,393,2.87,South,,Low,After 2010,Low Yield
+Tamil Nadu,TIRUNELVELI,2013,Kharif,Cotton(lint),1105,2187,1.98,South,,Low,After 2010,Low Yield
+Tamil Nadu,TIRUNELVELI,2013,Kharif,Groundnut,388,859,2.21,South,,Low,After 2010,Low Yield
+Tamil Nadu,KANCHIPURAM,2013,Rabi,Maize,4,20,5,South,,Low,After 2010,Low Yield
+Tamil Nadu,NAMAKKAL,2013,Rabi,Maize,5314,45483,8.56,South,,Medium,After 2010,High Yield
+Tamil Nadu,PUDUKKOTTAI,2013,Kharif,Maize,5354,38549,7.2,South,,Medium,After 2010,High Yield
+Tamil Nadu,THE NILGIRIS,2013,Kharif,Potato,1098,29042,26.45,South,,Medium,After 2010,High Yield
+Tamil Nadu,PERAMBALUR,2013,Kharif,Rice,7175,36163,5.04,South,,Medium,After 2010,High Yield
+Tamil Nadu,TIRUPPUR,2013,Whole Year,Sugarcane,4713,461927,98.01,South,,High,After 2010,High Yield
+Uttar Pradesh,SITAPUR,2013,Summer,Banana,278,12104,43.54,North,,Medium,After 2010,High Yield
+Uttar Pradesh,BAHRAICH,2013,Summer,Banana,96,4180,43.54,North,,Low,After 2010,High Yield
+Uttar Pradesh,HATHRAS,2013,Summer,Maize,419,770,1.84,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2013,Summer,Maize,19734,36251,1.84,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,SHRAVASTI,2013,Kharif,Maize,19101,15930,0.83,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,GONDA,2013,Kharif,Maize,45958,51933,1.13,North,,High,After 2010,Low Yield
+Uttar Pradesh,GORAKHPUR,2013,Summer,Maize,201,369,1.84,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2013,Kharif,Maize,74878,103856,1.39,North,,High,After 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2013,Rabi,Onion,38,773,20.34,North,,Low,After 2010,High Yield
+Uttar Pradesh,MEERUT,2013,Rabi,Onion,74,1505,20.34,North,,Low,After 2010,High Yield
+Uttar Pradesh,LUCKNOW,2013,Summer,Onion,60,807,13.45,North,,Low,After 2010,High Yield
+Uttar Pradesh,FIROZABAD,2013,Rabi,Onion,87,1769,20.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,BAREILLY,2013,Rabi,Onion,252,5125,20.34,North,,Low,After 2010,High Yield
+Uttar Pradesh,BANDA,2013,Summer,Onion,2,27,13.5,North,,Low,After 2010,High Yield
+Uttar Pradesh,BAGHPAT,2013,Rabi,Onion,27,549,20.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,FAIZABAD,2013,Rabi,Onion,185,3763,20.34,North,,Low,After 2010,High Yield
+Uttar Pradesh,MAHARAJGANJ,2013,Rabi,Potato,2737,42443,15.51,North,,Medium,After 2010,High Yield
+Uttar Pradesh,HAPUR,2013,Rabi,Potato,3950,86074,21.79,North,,High,After 2010,High Yield
+Uttar Pradesh,SAHARANPUR,2013,Kharif,Rice,57786,141345,2.45,North,,High,After 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2013,Summer,Rice,1,3,3,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AMROHA,2013,Kharif,Rice,28126,59177,2.1,North,,High,After 2010,Low Yield
+Uttar Pradesh,AURAIYA,2013,Kharif,Rice,53582,176070,3.29,North,,High,After 2010,Low Yield
+Uttar Pradesh,GAUTAM BUDDHA NAGAR,2013,Kharif,Rice,13750,33660,2.45,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,KANPUR NAGAR,2013,Kharif,Rice,33584,85941,2.56,North,,High,After 2010,Low Yield
+Uttar Pradesh,HARDOI,2013,Kharif,Soyabean,2,1,0.5,North,,Low,After 2010,Low Yield
+Uttar Pradesh,CHITRAKOOT,2013,Kharif,Soyabean,64,37,0.58,North,,Low,After 2010,Low Yield
+Uttar Pradesh,HAPUR,2013,Kharif,Sugarcane,38509,2510171,65.18,North,,High,After 2010,High Yield
+Uttar Pradesh,MAU,2013,Kharif,Sugarcane,6662,341254,51.22,North,,High,After 2010,High Yield
+Uttar Pradesh,AMETHI,2013,Kharif,Sugarcane,1605,99234,61.83,North,,High,After 2010,High Yield
+Uttar Pradesh,BARABANKI,2013,Kharif,Sugarcane,9881,605073,61.24,North,,High,After 2010,High Yield
+Uttar Pradesh,FAIZABAD,2013,Kharif,Sugarcane,19239,1269312,65.98,North,,High,After 2010,High Yield
+Uttar Pradesh,MEERUT,2013,Kharif,Sugarcane,135532,9643373,71.15,North,,High,After 2010,High Yield
+Uttar Pradesh,SHAMLI,2013,Kharif,Sugarcane,65837,5045221,76.63,North,,High,After 2010,High Yield
+Uttar Pradesh,HATHRAS,2013,Rabi,Wheat,79227,308906,3.9,North,,High,After 2010,Low Yield
+Uttar Pradesh,ETAH,2013,Rabi,Wheat,134108,484935,3.62,North,,High,After 2010,Low Yield
+Uttar Pradesh,HAPUR,2013,Rabi,Wheat,42412,197216,4.65,North,,High,After 2010,Low Yield
+Uttar Pradesh,KANNAUJ,2013,Rabi,Wheat,77569,297075,3.83,North,,High,After 2010,Low Yield
+Uttar Pradesh,JHANSI,2013,Rabi,Wheat,153384,235384,1.53,North,,High,After 2010,Low Yield
+West Bengal,MEDINIPUR EAST,2013,Summer,Groundnut,16801,36859,2.19,East,,Medium,After 2010,Low Yield
+West Bengal,MEDINIPUR WEST,2013,Rabi,Groundnut,4050,7164,1.77,East,,Low,After 2010,Low Yield
+West Bengal,DARJEELING,2013,Kharif,Jute,2950,37987,12.88,East,,Medium,After 2010,High Yield
+West Bengal,PURULIA,2013,Winter,Rice,302274,730136,2.42,East,,High,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2013,Winter,Rice,219346,674772,3.08,East,,High,After 2010,Low Yield
+West Bengal,JALPAIGURI,2013,Whole Year,Sugarcane,170,17402,102.36,East,,Medium,After 2010,High Yield
+Andhra Pradesh,SPSR NELLORE,2014,Kharif,Groundnut,4707,13297,2.82,South,,Medium,After 2010,Low Yield
+Andhra Pradesh,KRISHNA,2014,Kharif,Groundnut,999,2690,2.69,South,,Low,After 2010,Low Yield
+Andhra Pradesh,PRAKASAM,2014,Rabi,Groundnut,2590,9391,3.63,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2014,Kharif,Maize,5894,9224,1.56,South,,Low,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2014,Rabi,Onion,199,4534,22.78,South,,Low,After 2010,High Yield
+Andhra Pradesh,KURNOOL,2014,Kharif,Onion,22754,436353,19.18,South,,High,After 2010,High Yield
+Andhra Pradesh,VISAKHAPATANAM,2014,Kharif,Onion,61,1120,18.36,South,,Low,After 2010,High Yield
+Andhra Pradesh,KURNOOL,2014,Rabi,Potato,7,121,17.29,South,,Low,After 2010,High Yield
+Andhra Pradesh,CHITTOOR,2014,Rabi,Potato,920,15799,17.17,South,,Medium,After 2010,High Yield
+Andhra Pradesh,SRIKAKULAM,2014,Kharif,Rice,205485,434806,2.12,South,,High,After 2010,Low Yield
+Andhra Pradesh,SRIKAKULAM,2014,Whole Year,Rice,210215,447672,2.13,South,,High,After 2010,Low Yield
+Andhra Pradesh,CHITTOOR,2014,Kharif,Sugarcane,26147,2066986,79.05,South,,High,After 2010,High Yield
+Andhra Pradesh,PRAKASAM,2014,Kharif,Sugarcane,900,64800,72,South,,High,After 2010,High Yield
+Andhra Pradesh,ANANTAPUR,2014,Rabi,Sunflower,3386,1642,0.48,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VISAKHAPATANAM,2014,Rabi,Sunflower,186,179,0.96,South,,Low,After 2010,Low Yield
+Andhra Pradesh,GUNTUR,2014,Rabi,Sunflower,86,83,0.97,South,,Low,After 2010,Low Yield
+Andhra Pradesh,EAST GODAVARI,2014,Rabi,Sunflower,379,365,0.96,South,,Low,After 2010,Low Yield
+Andhra Pradesh,VIZIANAGARAM,2014,Rabi,Sunflower,6,6,1,South,,Low,After 2010,Low Yield
+Assam,DIMA HASAO,2014,Kharif,Arhar/Tur,448,414,0.92,East,,Low,After 2010,Low Yield
+Assam,SIVASAGAR,2014,Kharif,Arhar/Tur,32,26,0.81,East,,Low,After 2010,Low Yield
+Assam,KAMRUP METRO,2014,Kharif,Arhar/Tur,39,40,1.03,East,,Low,After 2010,Low Yield
+Assam,DHUBRI,2014,Kharif,Arhar/Tur,69,64,0.93,East,,Low,After 2010,Low Yield
+Assam,CHIRANG,2014,Whole Year,Banana,872,14356,16.46,East,,Medium,After 2010,High Yield
+Assam,BONGAIGAON,2014,Whole Year,Banana,780,11279,14.46,East,,Medium,After 2010,High Yield
+Assam,DARRANG,2014,Kharif,Cotton(lint),2,1,0.5,East,,Low,After 2010,Low Yield
+Assam,KARIMGANJ,2014,Kharif,Cotton(lint),27,12,0.44,East,,Low,After 2010,Low Yield
+Assam,CACHAR,2014,Kharif,Cotton(lint),96,35,0.36,East,,Low,After 2010,Low Yield
+Assam,DHEMAJI,2014,Rabi,Gram,5,4,0.8,East,,Low,After 2010,Low Yield
+Assam,NALBARI,2014,Rabi,Gram,17,11,0.65,East,,Low,After 2010,Low Yield
+Assam,KARBI ANGLONG,2014,Rabi,Gram,465,337,0.72,East,,Low,After 2010,Low Yield
+Assam,BAKSA,2014,Kharif,Jute,540,2900,5.37,East,,Low,After 2010,High Yield
+Assam,HAILAKANDI,2014,Kharif,Jute,30,328,10.93,East,,Low,After 2010,High Yield
+Assam,DARRANG,2014,Kharif,Jute,4299,45878,10.67,East,,Medium,After 2010,High Yield
+Assam,UDALGURI,2014,Whole Year,Onion,209,602,2.88,East,,Low,After 2010,Low Yield
+Assam,DIMA HASAO,2014,Whole Year,Onion,7,24,3.43,East,,Low,After 2010,Low Yield
+Assam,CACHAR,2014,Whole Year,Potato,2102,14825,7.05,East,,Medium,After 2010,High Yield
+Assam,BARPETA,2014,Whole Year,Potato,8358,80924,9.68,East,,High,After 2010,High Yield
+Assam,KAMRUP METRO,2014,Summer,Rice,7967,23766,2.98,East,,Medium,After 2010,Low Yield
+Assam,KOKRAJHAR,2014,Winter,Rice,65450,119039,1.82,East,,High,After 2010,Low Yield
+Assam,JORHAT,2014,Whole Year,Sugarcane,833,24712,29.67,East,,Medium,After 2010,High Yield
+Assam,KARBI ANGLONG,2014,Whole Year,Sugarcane,7683,289809,37.72,East,,High,After 2010,High Yield
+Assam,KAMRUP METRO,2014,Whole Year,Sugarcane,117,4301,36.76,East,,Low,After 2010,High Yield
+Assam,NAGAON,2014,Whole Year,Sugarcane,6072,203639,33.54,East,,High,After 2010,High Yield
+Assam,SONITPUR,2014,Rabi,Wheat,400,465,1.16,East,,Low,After 2010,Low Yield
+Assam,JORHAT,2014,Rabi,Wheat,14,17,1.21,East,,Low,After 2010,Low Yield
+Bihar,LAKHISARAI,2014,Kharif,Arhar/Tur,82,128,1.56,East,,Low,After 2010,Low Yield
+Bihar,BHAGALPUR,2014,Kharif,Arhar/Tur,822,473,0.58,East,,Low,After 2010,Low Yield
+Bihar,SIWAN,2014,Kharif,Arhar/Tur,1114,1547,1.39,East,,Low,After 2010,Low Yield
+Bihar,SARAN,2014,Kharif,Arhar/Tur,789,963,1.22,East,,Low,After 2010,Low Yield
+Bihar,KATIHAR,2014,Rabi,Gram,174,167,0.96,East,,Low,After 2010,Low Yield
+Bihar,ARARIA,2014,Rabi,Gram,322,308,0.96,East,,Low,After 2010,Low Yield
+Bihar,SAMASTIPUR,2014,Kharif,Jute,132,1976,14.97,East,,Low,After 2010,High Yield
+Bihar,MADHEPURA,2014,Kharif,Jute,3537,53468,15.12,East,,High,After 2010,High Yield
+Bihar,SUPAUL,2014,Rabi,Maize,3222,10997,3.41,East,,Medium,After 2010,Low Yield
+Bihar,PATNA,2014,Autumn,Maize,4989,15289,3.06,East,,Medium,After 2010,Low Yield
+Bihar,MADHUBANI,2014,Rabi,Maize,212,600,2.83,East,,Low,After 2010,Low Yield
+Bihar,SAMASTIPUR,2014,Rabi,Maize,33998,94548,2.78,East,,High,After 2010,Low Yield
+Bihar,SUPAUL,2014,Autumn,Maize,2885,7558,2.62,East,,Low,After 2010,Low Yield
+Bihar,NALANDA,2014,Rabi,Maize,878,2321,2.64,East,,Low,After 2010,Low Yield
+Bihar,SHEIKHPURA,2014,Rabi,Maize,77,266,3.45,East,,Low,After 2010,Low Yield
+Bihar,SARAN,2014,Rabi,Rapeseed &Mustard,3608,2883,0.8,East,,Low,After 2010,Low Yield
+Bihar,GAYA,2014,Rabi,Rapeseed &Mustard,1313,2085,1.59,East,,Low,After 2010,Low Yield
+Bihar,PATNA,2014,Rabi,Rapeseed &Mustard,3137,6224,1.98,East,,Low,After 2010,Low Yield
+Bihar,BHAGALPUR,2014,Summer,Rice,536,1139,2.12,East,,Low,After 2010,Low Yield
+Bihar,MADHUBANI,2014,Summer,Rice,7230,12606,1.74,East,,Medium,After 2010,Low Yield
+Bihar,SHEOHAR,2014,Winter,Rice,18076,30595,1.69,East,,Medium,After 2010,Low Yield
+Bihar,SAMASTIPUR,2014,Summer,Rice,2768,4214,1.52,East,,Low,After 2010,Low Yield
+Bihar,GAYA,2014,Winter,Rice,104005,335997,3.23,East,,High,After 2010,Low Yield
+Bihar,PURBI CHAMPARAN,2014,Winter,Rice,96376,181633,1.88,East,,High,After 2010,Low Yield
+Bihar,MADHEPURA,2014,Autumn,Rice,17032,34849,2.05,East,,Medium,After 2010,Low Yield
+Bihar,MUNGER,2014,Autumn,Rice,24,42,1.75,East,,Low,After 2010,Low Yield
+Bihar,DARBHANGA,2014,Whole Year,Sugarcane,2486,102325,41.16,East,,High,After 2010,High Yield
+Bihar,PURNIA,2014,Rabi,Sunflower,1627,2366,1.45,East,,Low,After 2010,Low Yield
+Karnataka,BELLARY,2014,Kharif,Cotton(lint),78646,242150,3.08,South,,High,After 2010,Low Yield
+Karnataka,SHIMOGA,2014,Rabi,Gram,13,9,0.69,South,,Low,After 2010,Low Yield
+Karnataka,CHIKMAGALUR,2014,Summer,Groundnut,92,121,1.32,South,,Low,After 2010,Low Yield
+Karnataka,BIDAR,2014,Kharif,Groundnut,243,62,0.26,South,,Low,After 2010,Low Yield
+Karnataka,BANGALORE RURAL,2014,Summer,Maize,99,323,3.26,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2014,Kharif,Maize,119185,447468,3.75,South,,High,After 2010,Low Yield
+Karnataka,BANGALORE RURAL,2014,Kharif,Maize,14334,44066,3.07,South,,Medium,After 2010,Low Yield
+Karnataka,KOLAR,2014,Rabi,Maize,35,118,3.37,South,,Low,After 2010,Low Yield
+Karnataka,UDUPI,2014,Rabi,Maize,29,98,3.38,South,,Low,After 2010,Low Yield
+Karnataka,BELGAUM,2014,Kharif,Onion,10001,48132,4.81,South,,Medium,After 2010,Low Yield
+Karnataka,CHITRADURGA,2014,Rabi,Onion,1282,8496,6.63,South,,Low,After 2010,High Yield
+Karnataka,BELLARY,2014,Kharif,Potato,10,62,6.2,South,,Low,After 2010,High Yield
+Karnataka,CHAMARAJANAGAR,2014,Kharif,Potato,147,905,6.16,South,,Low,After 2010,High Yield
+Karnataka,DHARWAD,2014,Rabi,Potato,193,2973,15.4,South,,Low,After 2010,High Yield
+Karnataka,RAMANAGARA,2014,Kharif,Rapeseed &Mustard,387,102,0.26,South,,Low,After 2010,Low Yield
+Karnataka,DAVANGERE,2014,Kharif,Rice,75259,262676,3.49,South,,High,After 2010,Low Yield
+Karnataka,RAICHUR,2014,Summer,Rice,64645,171894,2.66,South,,High,After 2010,Low Yield
+Karnataka,CHITRADURGA,2014,Rabi,Rice,402,927,2.31,South,,Low,After 2010,Low Yield
+Karnataka,RAICHUR,2014,Whole Year,Sugarcane,295,26904,91.2,South,,Medium,After 2010,High Yield
+Karnataka,BAGALKOT,2014,Kharif,Sunflower,13020,8151,0.63,South,,Low,After 2010,Low Yield
+Karnataka,BELLARY,2014,Summer,Sunflower,1776,1255,0.71,South,,Low,After 2010,Low Yield
+Kerala,PATHANAMTHITTA,2014,Whole Year,Banana,2182,17091,7.83,South,,Medium,After 2010,High Yield
+Kerala,THRISSUR,2014,Summer,Rice,8051,29830,3.71,South,,Medium,After 2010,Low Yield
+Kerala,MALAPPURAM,2014,Autumn,Rice,494,1020,2.06,South,,Low,After 2010,Low Yield
+Kerala,KANNUR,2014,Summer,Rice,11,25,2.27,South,,Low,After 2010,Low Yield
+Kerala,THRISSUR,2014,Autumn,Rice,2864,6282,2.19,South,,Low,After 2010,Low Yield
+Kerala,THRISSUR,2014,Whole Year,Sugarcane,0.24,2,8.33,South,,Low,After 2010,High Yield
+Maharashtra,SOLAPUR,2014,Kharif,Arhar/Tur,18800,9000,0.48,West,,Low,After 2010,Low Yield
+Maharashtra,SATARA,2014,Kharif,Arhar/Tur,1300,400,0.31,West,,Low,After 2010,Low Yield
+Maharashtra,JALGAON,2014,Kharif,Cotton(lint),471100,768100,1.63,West,,High,After 2010,Low Yield
+Maharashtra,PUNE,2014,Summer,Groundnut,8400,19100,2.27,West,,Medium,After 2010,Low Yield
+Maharashtra,SOLAPUR,2014,Summer,Groundnut,4000,5900,1.48,West,,Low,After 2010,Low Yield
+Maharashtra,SOLAPUR,2014,Kharif,Groundnut,1800,1000,0.56,West,,Low,After 2010,Low Yield
+Maharashtra,WARDHA,2014,Summer,Groundnut,5900,10200,1.73,West,,Medium,After 2010,Low Yield
+Maharashtra,BEED,2014,Summer,Groundnut,1600,1000,0.62,West,,Low,After 2010,Low Yield
+Maharashtra,NASHIK,2014,Summer,Maize,200,200,1,West,,Low,After 2010,Low Yield
+Maharashtra,JALGAON,2014,Summer,Maize,9400,23500,2.5,West,,Medium,After 2010,Low Yield
+Maharashtra,BEED,2014,Summer,Maize,1300,600,0.46,West,,Low,After 2010,Low Yield
+Maharashtra,NAGPUR,2014,Kharif,Rice,78800,95500,1.21,West,,High,After 2010,Low Yield
+Maharashtra,SATARA,2014,Kharif,Soyabean,53300,90800,1.7,West,,High,After 2010,Low Yield
+Maharashtra,BEED,2014,Whole Year,Sugarcane,37600,1723500,45.84,West,,High,After 2010,High Yield
+Maharashtra,LATUR,2014,Whole Year,Sugarcane,46400,2354600,50.75,West,,High,After 2010,High Yield
+Maharashtra,SOLAPUR,2014,Kharif,Sunflower,4500,2100,0.47,West,,Low,After 2010,Low Yield
+Maharashtra,SOLAPUR,2014,Rabi,Sunflower,16000,9900,0.62,West,,Low,After 2010,Low Yield
+Maharashtra,OSMANABAD,2014,Kharif,Sunflower,14300,3500,0.24,West,,Low,After 2010,Low Yield
+Maharashtra,PARBHANI,2014,Rabi,Wheat,22300,18800,0.84,West,,Medium,After 2010,Low Yield
+Odisha,DHENKANAL,2014,Autumn,Groundnut,121,139.9,1.16,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2014,Autumn,Groundnut,9595,8270.9,0.86,East,,Low,After 2010,Low Yield
+Odisha,JHARSUGUDA,2014,Autumn,Groundnut,171,408.7,2.39,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2014,Winter,Maize,2,9.2,4.6,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2014,Autumn,Maize,51473,131770.9,2.56,East,,High,After 2010,Low Yield
+Odisha,BALESHWAR,2014,Winter,Potato,307,4403,14.34,East,,Low,After 2010,High Yield
+Odisha,NUAPADA,2014,Winter,Rapeseed &Mustard,157,12.7,0.08,East,,Low,After 2010,Low Yield
+Odisha,BOUDH,2014,Autumn,Rice,5000,7000,1.4,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2014,Summer,Rice,3000,8000,2.67,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2014,Autumn,Rice,47000,67000,1.43,East,,High,After 2010,Low Yield
+Punjab,NAWANSHAHR,2014,Rabi,Rapeseed &Mustard,1000,1200,1.2,North,,Low,After 2010,Low Yield
+Punjab,FATEHGARH SAHIB,2014,Kharif,Rice,86000,374000,4.35,North,,High,After 2010,Low Yield
+Uttar Pradesh,KAUSHAMBI,2014,Kharif,Arhar/Tur,8962,5232,0.58,North,,Low,After 2010,Low Yield
+Uttar Pradesh,MATHURA,2014,Kharif,Arhar/Tur,2067,2296,1.11,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SHAHJAHANPUR,2014,Kharif,Arhar/Tur,145,105,0.72,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FAIZABAD,2014,Summer,Banana,16,722,45.12,North,,Low,After 2010,High Yield
+Uttar Pradesh,SHAHJAHANPUR,2014,Rabi,Gram,67,20,0.3,North,,Low,After 2010,Low Yield
+Uttar Pradesh,HATHRAS,2014,Rabi,Gram,4,1,0.25,North,,Low,After 2010,Low Yield
+Uttar Pradesh,SONBHADRA,2014,Rabi,Gram,10941,10424,0.95,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,SULTANPUR,2014,Rabi,Gram,2699,852,0.32,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BULANDSHAHR,2014,Kharif,Groundnut,1,1,1,North,,Low,After 2010,Low Yield
+Uttar Pradesh,CHITRAKOOT,2014,Kharif,Groundnut,18,8,0.44,North,,Low,After 2010,Low Yield
+Uttar Pradesh,LUCKNOW,2014,Kharif,Groundnut,60,51,0.85,North,,Low,After 2010,Low Yield
+Uttar Pradesh,JHANSI,2014,Kharif,Maize,1152,772,0.67,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AMBEDKAR NAGAR,2014,Kharif,Maize,394,286,0.73,North,,Low,After 2010,Low Yield
+Uttar Pradesh,CHANDAULI,2014,Kharif,Maize,10,16,1.6,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KUSHI NAGAR,2014,Kharif,Maize,2551,6204,2.43,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AURAIYA,2014,Kharif,Maize,8219,19808,2.41,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,BARABANKI,2014,Summer,Maize,299,532,1.78,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KAUSHAMBI,2014,Kharif,Maize,77,137,1.78,North,,Low,After 2010,Low Yield
+Uttar Pradesh,CHITRAKOOT,2014,Kharif,Maize,14,25,1.79,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BASTI,2014,Summer,Maize,200,356,1.78,North,,Low,After 2010,Low Yield
+Uttar Pradesh,AMETHI,2014,Summer,Onion,435,3791,8.71,North,,Low,After 2010,High Yield
+Uttar Pradesh,AZAMGARH,2014,Rabi,Onion,51,780,15.29,North,,Low,After 2010,High Yield
+Uttar Pradesh,SITAPUR,2014,Rabi,Onion,12,184,15.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,ALIGARH,2014,Rabi,Onion,47,719,15.3,North,,Low,After 2010,High Yield
+Uttar Pradesh,SAMBHAL,2014,Summer,Onion,52,786,15.12,North,,Low,After 2010,High Yield
+Uttar Pradesh,BUDAUN,2014,Summer,Onion,122,1845,15.12,North,,Low,After 2010,High Yield
+Uttar Pradesh,ETAWAH,2014,Summer,Onion,33,473,14.33,North,,Low,After 2010,High Yield
+Uttar Pradesh,SONBHADRA,2014,Rabi,Potato,1016,34096,33.56,North,,Medium,After 2010,High Yield
+Uttar Pradesh,SHRAVASTI,2014,Rabi,Potato,465,10490,22.56,North,,Medium,After 2010,High Yield
+Uttar Pradesh,DEORIA,2014,Rabi,Potato,1547,21741,14.05,North,,Medium,After 2010,High Yield
+Uttar Pradesh,GAUTAM BUDDHA NAGAR,2014,Rabi,Potato,165,3366,20.4,North,,Low,After 2010,High Yield
+Uttar Pradesh,KANNAUJ,2014,Rabi,Potato,44678,985329,22.05,North,,High,After 2010,High Yield
+Uttar Pradesh,HATHRAS,2014,Rabi,Rapeseed &Mustard,8832,11029,1.25,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,BIJNOR,2014,Rabi,Rapeseed &Mustard,2422,2141,0.88,North,,Low,After 2010,Low Yield
+Uttar Pradesh,JALAUN,2014,Rabi,Rapeseed &Mustard,11680,3591,0.31,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2014,Rabi,Rapeseed &Mustard,20675,13191,0.64,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,LUCKNOW,2014,Kharif,Rice,54126,125843,2.33,North,,High,After 2010,Low Yield
+Uttar Pradesh,LALITPUR,2014,Kharif,Soyabean,50181,35980,0.72,North,,Medium,After 2010,Low Yield
+Uttar Pradesh,HAMIRPUR,2014,Kharif,Soyabean,79,57,0.72,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2014,Kharif,Soyabean,20,14,0.7,North,,Low,After 2010,Low Yield
+Uttar Pradesh,KANPUR DEHAT,2014,Kharif,Sugarcane,2304,132740,57.61,North,,High,After 2010,High Yield
+Uttar Pradesh,SONBHADRA,2014,Kharif,Sugarcane,219,14406,65.78,North,,Medium,After 2010,High Yield
+Uttar Pradesh,GHAZIABAD,2014,Kharif,Sugarcane,11136,750076,67.36,North,,High,After 2010,High Yield
+Uttar Pradesh,HARDOI,2014,Kharif,Sugarcane,37032,2226216,60.12,North,,High,After 2010,High Yield
+Uttar Pradesh,ALIGARH,2014,Kharif,Sugarcane,6478,387877,59.88,North,,High,After 2010,High Yield
+Uttar Pradesh,RAE BARELI,2014,Summer,Sunflower,2,4,2,North,,Low,After 2010,Low Yield
+Uttar Pradesh,BARABANKI,2014,Summer,Sunflower,30,51,1.7,North,,Low,After 2010,Low Yield
+Uttar Pradesh,FARRUKHABAD,2014,Rabi,Wheat,77049,180327,2.34,North,,High,After 2010,Low Yield
+Uttar Pradesh,BAHRAICH,2014,Rabi,Wheat,165865,394095,2.38,North,,High,After 2010,Low Yield
+Uttar Pradesh,SAMBHAL,2014,Rabi,Wheat,143456,283613,1.98,North,,High,After 2010,Low Yield
+Uttar Pradesh,BALRAMPUR,2014,Rabi,Wheat,90246,189697,2.1,North,,High,After 2010,Low Yield
+Uttar Pradesh,BIJNOR,2014,Rabi,Wheat,116552,315040,2.7,North,,High,After 2010,Low Yield
+West Bengal,BIRBHUM,2014,Rabi,Gram,6781,9423,1.39,East,,Low,After 2010,Low Yield
+West Bengal,24 PARAGANAS NORTH,2014,Rabi,Gram,440,495,1.12,East,,Low,After 2010,Low Yield
+West Bengal,PURULIA,2014,Rabi,Groundnut,30,25,0.83,East,,Low,After 2010,Low Yield
+West Bengal,PURULIA,2014,Autumn,Groundnut,711,694,0.98,East,,Low,After 2010,Low Yield
+West Bengal,BARDHAMAN,2014,Kharif,Jute,10776,222022,20.6,East,,High,After 2010,High Yield
+West Bengal,DARJEELING,2014,Kharif,Jute,3372,47047,13.95,East,,Medium,After 2010,High Yield
+West Bengal,BIRBHUM,2014,Kharif,Jute,323,6702,20.75,East,,Low,After 2010,High Yield
+West Bengal,COOCHBEHAR,2014,Rabi,Maize,12750,82875,6.5,East,,High,After 2010,High Yield
+West Bengal,JALPAIGURI,2014,Rabi,Potato,38063,1199861,31.52,East,,High,After 2010,High Yield
+West Bengal,COOCHBEHAR,2014,Rabi,Potato,36600,1211720,33.11,East,,High,After 2010,High Yield
+West Bengal,PURULIA,2014,Rabi,Rapeseed &Mustard,1885,1508,0.8,East,,Low,After 2010,Low Yield
+West Bengal,HOOGHLY,2014,Autumn,Rice,6157,18096,2.94,East,,Medium,After 2010,Low Yield
+West Bengal,DARJEELING,2014,Winter,Rice,27135,56945,2.1,East,,High,After 2010,Low Yield
+West Bengal,MURSHIDABAD,2014,Kharif,Sunflower,69,74,1.07,East,,Low,After 2010,Low Yield
+West Bengal,24 PARAGANAS NORTH,2014,Kharif,Sunflower,350,403,1.15,East,,Low,After 2010,Low Yield
+West Bengal,24 PARAGANAS SOUTH,2014,Kharif,Sunflower,4723,5894,1.25,East,,Low,After 2010,Low Yield
+West Bengal,24 PARAGANAS SOUTH,2014,Rabi,Wheat,3868,11375,2.94,East,,Medium,After 2010,Low Yield
+Odisha,DHENKANAL,2015,Summer,Groundnut,2597,3428,1.32,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Winter,Groundnut,443,383.2,0.87,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Autumn,Groundnut,200,191.8,0.96,East,,Low,After 2010,Low Yield
+Odisha,NAYAGARH,2015,Summer,Groundnut,2,2.5,1.25,East,,Low,After 2010,Low Yield
+Odisha,ANUGUL,2015,Winter,Groundnut,4,2.5,0.62,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2015,Summer,Groundnut,152,287.1,1.89,East,,Low,After 2010,Low Yield
+Odisha,BOUDH,2015,Winter,Groundnut,22,19.1,0.87,East,,Low,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Autumn,Groundnut,82,63.5,0.77,East,,Low,After 2010,Low Yield
+Odisha,JAGATSINGHAPUR,2015,Summer,Groundnut,720,928.8,1.29,East,,Low,After 2010,Low Yield
+Odisha,KENDRAPARA,2015,Summer,Groundnut,992,1226.1,1.24,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2015,Summer,Groundnut,1288,1088.4,0.85,East,,Low,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Winter,Groundnut,185,404.6,2.19,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Winter,Groundnut,64,32.8,0.51,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2015,Summer,Groundnut,35,21.5,0.61,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2015,Autumn,Groundnut,290,127.9,0.44,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Summer,Groundnut,8,12.5,1.56,East,,Low,After 2010,Low Yield
+Odisha,KANDHAMAL,2015,Autumn,Groundnut,125,113.5,0.91,East,,Low,After 2010,Low Yield
+Odisha,GAJAPATI,2015,Autumn,Groundnut,25,22.7,0.91,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Autumn,Groundnut,4128,3529.4,0.85,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Winter,Groundnut,9,4.3,0.48,East,,Low,After 2010,Low Yield
+Odisha,KORAPUT,2015,Autumn,Groundnut,519,527.3,1.02,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2015,Autumn,Groundnut,534,331.6,0.62,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Summer,Groundnut,1191,1425.6,1.2,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Autumn,Groundnut,8176,5731.4,0.7,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2015,Summer,Groundnut,641,804.5,1.26,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Summer,Groundnut,34,24.3,0.71,East,,Low,After 2010,Low Yield
+Odisha,GANJAM,2015,Summer,Groundnut,1996,2882.2,1.44,East,,Low,After 2010,Low Yield
+Odisha,JHARSUGUDA,2015,Autumn,Groundnut,15,33.5,2.23,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Summer,Groundnut,282,231.5,0.82,East,,Low,After 2010,Low Yield
+Odisha,BOUDH,2015,Autumn,Groundnut,14,7.2,0.51,East,,Low,After 2010,Low Yield
+Odisha,GAJAPATI,2015,Summer,Groundnut,94,120.6,1.28,East,,Low,After 2010,Low Yield
+Odisha,SONEPUR,2015,Summer,Groundnut,503,644.8,1.28,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Autumn,Groundnut,477,205.6,0.43,East,,Low,After 2010,Low Yield
+Odisha,ANUGUL,2015,Autumn,Groundnut,1259,1440.3,1.14,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Autumn,Groundnut,2,1.4,0.7,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Winter,Groundnut,39,9.7,0.25,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Autumn,Groundnut,19,48.5,2.55,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Autumn,Jute,156,253,1.62,East,,Low,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Autumn,Jute,186,301.1,1.62,East,,Low,After 2010,Low Yield
+Odisha,KENDRAPARA,2015,Autumn,Jute,77,155.8,2.02,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2015,Autumn,Jute,248,515.8,2.08,East,,Low,After 2010,Low Yield
+Odisha,SONEPUR,2015,Winter,Maize,10,86.1,8.61,East,,Low,After 2010,High Yield
+Odisha,NAYAGARH,2015,Winter,Maize,3,2.9,0.97,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Autumn,Maize,34,33.9,1,East,,Low,After 2010,Low Yield
+Odisha,MALKANGIRI,2015,Winter,Maize,8,8.3,1.04,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Summer,Maize,3,6.9,2.3,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Autumn,Maize,539,1214.1,2.25,East,,Low,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Summer,Maize,3,0.3,0.1,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Autumn,Maize,22,20.7,0.94,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Winter,Maize,2,3.3,1.65,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2015,Autumn,Maize,11,35.9,3.26,East,,Low,After 2010,Low Yield
+Odisha,DHENKANAL,2015,Autumn,Maize,35,41.1,1.17,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Summer,Maize,26,34.3,1.32,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Autumn,Maize,1224,1208.5,0.99,East,,Low,After 2010,Low Yield
+Odisha,KANDHAMAL,2015,Summer,Maize,1,2.1,2.1,East,,Low,After 2010,Low Yield
+Odisha,NAYAGARH,2015,Summer,Maize,1,1.3,1.3,East,,Low,After 2010,Low Yield
+Odisha,GAJAPATI,2015,Winter,Maize,21,57.4,2.73,East,,Low,After 2010,Low Yield
+Odisha,NAYAGARH,2015,Autumn,Maize,317,568.5,1.79,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Winter,Maize,1,4.4,4.4,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2015,Summer,Maize,6,11.8,1.97,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Winter,Maize,40,96.1,2.4,East,,Low,After 2010,Low Yield
+Odisha,MALKANGIRI,2015,Autumn,Maize,593,709.3,1.2,East,,Low,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Autumn,Maize,1238,2053.1,1.66,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Winter,Maize,2,2.7,1.35,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Autumn,Maize,3707,6107.7,1.65,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Summer,Maize,4,8.3,2.08,East,,Low,After 2010,Low Yield
+Odisha,GANJAM,2015,Winter,Maize,8,17.1,2.14,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Winter,Maize,4,5.7,1.42,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2015,Winter,Maize,3,2.1,0.7,East,,Low,After 2010,Low Yield
+Odisha,DHENKANAL,2015,Summer,Maize,4,5.7,1.42,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Summer,Maize,12,27,2.25,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Autumn,Maize,694,1127.6,1.62,East,,Low,After 2010,Low Yield
+Odisha,KORAPUT,2015,Autumn,Maize,2882,6097.6,2.12,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2015,Winter,Maize,1,4.2,4.2,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Autumn,Maize,1468,1376.4,0.94,East,,Low,After 2010,Low Yield
+Odisha,ANUGUL,2015,Summer,Maize,10,15.4,1.54,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Autumn,Maize,258,358.2,1.39,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Winter,Maize,3,12.9,4.3,East,,Low,After 2010,Low Yield
+Odisha,JHARSUGUDA,2015,Autumn,Maize,14,50.5,3.61,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Summer,Maize,91,154.5,1.7,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Winter,Potato,126,1166.8,9.26,East,,Low,After 2010,High Yield
+Odisha,CUTTACK,2015,Winter,Potato,517,6711.7,12.98,East,,Low,After 2010,High Yield
+Odisha,KHORDHA,2015,Winter,Potato,108,1393.7,12.9,East,,Low,After 2010,High Yield
+Odisha,SONEPUR,2015,Winter,Potato,71,595.6,8.39,East,,Low,After 2010,High Yield
+Odisha,PURI,2015,Winter,Potato,274,3064.7,11.19,East,,Low,After 2010,High Yield
+Odisha,MAYURBHANJ,2015,Winter,Potato,48,400.1,8.34,East,,Low,After 2010,High Yield
+Odisha,ANUGUL,2015,Winter,Potato,430,4421.7,10.28,East,,Low,After 2010,High Yield
+Odisha,JAGATSINGHAPUR,2015,Winter,Potato,201,3029.7,15.07,East,,Low,After 2010,High Yield
+Odisha,BALANGIR,2015,Winter,Potato,10,66.1,6.61,East,,Low,After 2010,High Yield
+Odisha,GANJAM,2015,Winter,Potato,64,791.2,12.36,East,,Low,After 2010,High Yield
+Odisha,BOUDH,2015,Winter,Potato,37,262,7.08,East,,Low,After 2010,High Yield
+Odisha,KANDHAMAL,2015,Winter,Potato,233,1439.5,6.18,East,,Low,After 2010,High Yield
+Odisha,KENDUJHAR,2015,Winter,Potato,95,968.4,10.19,East,,Low,After 2010,High Yield
+Odisha,JHARSUGUDA,2015,Winter,Potato,53,450.7,8.5,East,,Low,After 2010,High Yield
+Odisha,NABARANGPUR,2015,Winter,Potato,59,650.7,11.03,East,,Low,After 2010,High Yield
+Odisha,KORAPUT,2015,Winter,Potato,1345,12013.5,8.93,East,,Medium,After 2010,High Yield
+Odisha,GAJAPATI,2015,Winter,Potato,10,77.5,7.75,East,,Low,After 2010,High Yield
+Odisha,SUNDARGARH,2015,Winter,Potato,411,2824.4,6.87,East,,Low,After 2010,High Yield
+Odisha,BALESHWAR,2015,Winter,Potato,224,3044.4,13.59,East,,Low,After 2010,High Yield
+Odisha,NUAPADA,2015,Winter,Potato,4,34.8,8.7,East,,Low,After 2010,High Yield
+Odisha,DHENKANAL,2015,Winter,Rapeseed &Mustard,1,0.2,0.2,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Winter,Rapeseed &Mustard,96,9.1,0.09,East,,Low,After 2010,Low Yield
+Odisha,GANJAM,2015,Winter,Rapeseed &Mustard,124,23.1,0.19,East,,Low,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Winter,Rapeseed &Mustard,373,142.9,0.38,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Winter,Rapeseed &Mustard,795,145.5,0.18,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Winter,Rapeseed &Mustard,405,111.4,0.28,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2015,Winter,Rapeseed &Mustard,3,1.2,0.4,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Winter,Rapeseed &Mustard,230,65.8,0.29,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Winter,Rapeseed &Mustard,952,119,0.12,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Winter,Rapeseed &Mustard,15,3.7,0.25,East,,Low,After 2010,Low Yield
+Odisha,NAYAGARH,2015,Winter,Rapeseed &Mustard,202,21.8,0.11,East,,Low,After 2010,Low Yield
+Odisha,JAGATSINGHAPUR,2015,Winter,Rapeseed &Mustard,1,0.3,0.3,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2015,Winter,Rapeseed &Mustard,32,7.7,0.24,East,,Low,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Winter,Rapeseed &Mustard,755,277.8,0.37,East,,Low,After 2010,Low Yield
+Odisha,KANDHAMAL,2015,Winter,Rapeseed &Mustard,806,63.7,0.08,East,,Low,After 2010,Low Yield
+Odisha,KENDRAPARA,2015,Winter,Rapeseed &Mustard,84,17.2,0.2,East,,Low,After 2010,Low Yield
+Odisha,KORAPUT,2015,Winter,Rapeseed &Mustard,55,7.1,0.13,East,,Low,After 2010,Low Yield
+Odisha,SONEPUR,2015,Winter,Rapeseed &Mustard,91,13.3,0.15,East,,Low,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Winter,Rice,45000,54000,1.2,East,,High,After 2010,Low Yield
+Odisha,BHADRAK,2015,Summer,Rice,2000,5000,2.5,East,,Low,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Winter,Rice,93000,116000,1.25,East,,High,After 2010,Low Yield
+Odisha,BARGARH,2015,Autumn,Rice,62000,24000,0.39,East,,Medium,After 2010,Low Yield
+Odisha,SONEPUR,2015,Winter,Rice,86000,209000,2.43,East,,High,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Winter,Rice,114000,156000,1.37,East,,High,After 2010,Low Yield
+Odisha,SONEPUR,2015,Summer,Rice,29000,113000,3.9,East,,High,After 2010,Low Yield
+Odisha,BOUDH,2015,Winter,Rice,55000,52000,0.95,East,,High,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Winter,Rice,142000,152000,1.07,East,,High,After 2010,Low Yield
+Odisha,KENDRAPARA,2015,Autumn,Rice,2000,4000,2,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Winter,Rice,33000,30000,0.91,East,,Medium,After 2010,Low Yield
+Odisha,KHORDHA,2015,Winter,Rice,98000,138000,1.41,East,,High,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Autumn,Rice,25000,18000,0.72,East,,Medium,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Summer,Rice,29000,93000,3.21,East,,High,After 2010,Low Yield
+Odisha,JAGATSINGHAPUR,2015,Autumn,Rice,1000,2000,2,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Autumn,Rice,14000,17000,1.21,East,,Medium,After 2010,Low Yield
+Odisha,BALANGIR,2015,Summer,Rice,1000,3000,3,East,,Low,After 2010,Low Yield
+Odisha,CUTTACK,2015,Winter,Rice,118000,239000,2.03,East,,High,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Autumn,Rice,49000,28000,0.57,East,,Medium,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Summer,Rice,3000,6000,2,East,,Low,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Summer,Rice,1000,4000,4,East,,Low,After 2010,Low Yield
+Odisha,JAGATSINGHAPUR,2015,Winter,Rice,79000,202000,2.56,East,,High,After 2010,Low Yield
+Odisha,SAMBALPUR,2015,Winter,Rice,91000,98000,1.08,East,,High,After 2010,Low Yield
+Odisha,GAJAPATI,2015,Summer,Rice,1000,1000,1,East,,Low,After 2010,Low Yield
+Odisha,KHORDHA,2015,Summer,Rice,1000,4000,4,East,,Low,After 2010,Low Yield
+Odisha,NUAPADA,2015,Summer,Rice,6000,18000,3,East,,Medium,After 2010,Low Yield
+Odisha,ANUGUL,2015,Autumn,Rice,12000,12000,1,East,,Medium,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Autumn,Rice,16000,18000,1.12,East,,Medium,After 2010,Low Yield
+Odisha,KORAPUT,2015,Winter,Rice,84000,163000,1.94,East,,High,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Winter,Rice,192000,283000,1.47,East,,High,After 2010,Low Yield
+Odisha,RAYAGADA,2015,Summer,Rice,2000,4000,2,East,,Low,After 2010,Low Yield
+Odisha,MALKANGIRI,2015,Summer,Rice,3000,7000,2.33,East,,Low,After 2010,Low Yield
+Odisha,MALKANGIRI,2015,Autumn,Rice,10000,9000,0.9,East,,Low,After 2010,Low Yield
+Odisha,BALANGIR,2015,Autumn,Rice,74000,49000,0.66,East,,Medium,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Winter,Rice,157000,185000,1.18,East,,High,After 2010,Low Yield
+Odisha,SONEPUR,2015,Autumn,Rice,17000,9000,0.53,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Winter,Rice,172000,267000,1.55,East,,High,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Summer,Rice,1000,1000,1,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Summer,Rice,16000,41000,2.56,East,,Medium,After 2010,Low Yield
+Odisha,GAJAPATI,2015,Winter,Rice,36000,35000,0.97,East,,Medium,After 2010,Low Yield
+Odisha,NUAPADA,2015,Autumn,Rice,27000,9000,0.33,East,,Low,After 2010,Low Yield
+Odisha,PURI,2015,Summer,Rice,27000,76000,2.81,East,,High,After 2010,Low Yield
+Odisha,BARGARH,2015,Summer,Rice,73000,301000,4.12,East,,High,After 2010,Low Yield
+Odisha,KANDHAMAL,2015,Autumn,Rice,4000,2000,0.5,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2015,Autumn,Rice,21000,17000,0.81,East,,Medium,After 2010,Low Yield
+Odisha,MALKANGIRI,2015,Winter,Rice,86000,120000,1.4,East,,High,After 2010,Low Yield
+Odisha,JAJAPUR,2015,Summer,Rice,1000,2000,2,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Autumn,Rice,41000,29000,0.71,East,,Medium,After 2010,Low Yield
+Odisha,CUTTACK,2015,Autumn,Rice,2000,3000,1.5,East,,Low,After 2010,Low Yield
+Odisha,SUNDARGARH,2015,Autumn,Rice,80000,71000,0.89,East,,High,After 2010,Low Yield
+Odisha,CUTTACK,2015,Summer,Rice,1000,2000,2,East,,Low,After 2010,Low Yield
+Odisha,KENDUJHAR,2015,Winter,Sugarcane,34,2298.4,67.6,East,,Low,After 2010,High Yield
+Odisha,NABARANGPUR,2015,Winter,Sugarcane,614,40578.6,66.09,East,,Medium,After 2010,High Yield
+Odisha,ANUGUL,2015,Winter,Sugarcane,10,570.2,57.02,East,,Low,After 2010,High Yield
+Odisha,KALAHANDI,2015,Winter,Sugarcane,112,6256,55.86,East,,Low,After 2010,High Yield
+Odisha,GAJAPATI,2015,Winter,Sugarcane,122,6856.4,56.2,East,,Low,After 2010,High Yield
+Odisha,BOUDH,2015,Winter,Sugarcane,4,228.8,57.2,East,,Low,After 2010,High Yield
+Odisha,BARGARH,2015,Winter,Sugarcane,282,22230.1,78.83,East,,Medium,After 2010,High Yield
+Odisha,JAGATSINGHAPUR,2015,Winter,Sugarcane,196,12204.3,62.27,East,,Medium,After 2010,High Yield
+Odisha,BALESHWAR,2015,Winter,Sugarcane,508,27161.2,53.47,East,,Medium,After 2010,High Yield
+Odisha,JAJAPUR,2015,Winter,Sugarcane,831,32748,39.41,East,,Medium,After 2010,High Yield
+Odisha,GANJAM,2015,Winter,Sugarcane,1073,81130.6,75.61,East,,High,After 2010,High Yield
+Odisha,DHENKANAL,2015,Winter,Sugarcane,518,32845.9,63.41,East,,Medium,After 2010,High Yield
+Odisha,KORAPUT,2015,Winter,Sugarcane,2261,159642.4,70.61,East,,High,After 2010,High Yield
+Odisha,CUTTACK,2015,Winter,Sugarcane,861,61182.7,71.06,East,,High,After 2010,High Yield
+Odisha,KENDRAPARA,2015,Winter,Sugarcane,66,3073.7,46.57,East,,Low,After 2010,High Yield
+Odisha,MAYURBHANJ,2015,Winter,Sugarcane,13,967.2,74.4,East,,Low,After 2010,High Yield
+Odisha,PURI,2015,Winter,Sugarcane,10,521,52.1,East,,Low,After 2010,High Yield
+Odisha,NAYAGARH,2015,Winter,Sugarcane,537,26467.7,49.29,East,,Medium,After 2010,High Yield
+Odisha,NUAPADA,2015,Winter,Sugarcane,2,60,30,East,,Low,After 2010,High Yield
+Odisha,KHORDHA,2015,Winter,Sugarcane,354,23965.8,67.7,East,,Medium,After 2010,High Yield
+Odisha,RAYAGADA,2015,Winter,Sugarcane,81,4168.8,51.47,East,,Low,After 2010,High Yield
+Odisha,JHARSUGUDA,2015,Winter,Sugarcane,8,448.5,56.06,East,,Low,After 2010,High Yield
+Odisha,BHADRAK,2015,Summer,Wheat,4,4.6,1.15,East,,Low,After 2010,Low Yield
+Odisha,DEOGARH,2015,Summer,Wheat,2,3.9,1.95,East,,Low,After 2010,Low Yield
+Odisha,MAYURBHANJ,2015,Summer,Wheat,58,83.4,1.44,East,,Low,After 2010,Low Yield
+Odisha,BARGARH,2015,Summer,Wheat,9,19.1,2.12,East,,Low,After 2010,Low Yield
+Odisha,DHENKANAL,2015,Summer,Wheat,8,9.1,1.14,East,,Low,After 2010,Low Yield
+Odisha,BOUDH,2015,Summer,Wheat,1,1.6,1.6,East,,Low,After 2010,Low Yield
+Odisha,KALAHANDI,2015,Summer,Wheat,1,0.1,0.1,East,,Low,After 2010,Low Yield
+Odisha,NABARANGPUR,2015,Summer,Wheat,20,26.1,1.31,East,,Low,After 2010,Low Yield
+Odisha,BALESHWAR,2015,Summer,Wheat,3,2,0.67,East,,Low,After 2010,Low Yield
