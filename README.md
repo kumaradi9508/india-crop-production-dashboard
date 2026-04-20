@@ -1,10 +1,13 @@
 📊 Analysis of Crop Production in India (Dashboard using MS Excel)
 
+
 📌 Introduction to the Project
 
 In this project, we will be analyzing the data associated with crop production in India using Microsoft Excel. This project aims to make insightful findings from the agricultural data available.
 
+
 The dashboard provided in the project allows us to investigate the data from various aspects, such as by state, crop, season, and region, thereby enhancing our knowledge of agriculture.
+
 
 
 🎯 Goals and Objectives
@@ -16,6 +19,7 @@ The dashboard provided in the project allows us to investigate the data from var
    &#x20;   - Investigate seasonal and regional differences
 
    &#x20;   - Create a dashboard in Excel
+
 
 
 🛠 Technology and Methods Used
@@ -78,7 +82,7 @@ The dashboard provided in the project allows us to investigate the data from var
 
 🖼 Dashboard Snapshot
 
- !\[Dashboard](https://github.com/kumaradi9508/india-crop-production-dashboard/blob/f4652738f5bc623577ba799f5aeb5fc8f660855a/images/dashboard.png)
+ ![Dashboard](images/dashboard.png)
 
 
 
